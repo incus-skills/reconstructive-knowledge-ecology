@@ -39,3 +39,7 @@ See [the latest continuation trace](docs/continuation/2026-12-16-candidate-affor
 - [x] Translate the two historical LLM Wiki perturbations into an OE₁/OE₂ interface-perturbation matrix without adopting their ontology.
 - [x] Reconstruct the candidate acquisition/evidence interface boundary and its information requirements.
 - [ ] Reconstruct the transformation boundary between captured source representations and extracted evidence segments.
+
+- [x] Reconstruct the transformation boundary between captured source representations and extracted evidence segments.
+- [x] Establish a Markdown evidence-segmentation pilot using the two independent historical perturbations.
+- [ ] Select and inspect a second source-format pilot with materially different native structure.
