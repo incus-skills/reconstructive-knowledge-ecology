@@ -43,3 +43,10 @@ Until that is answered, do not implement source replacement, re-ingestion or del
 - What exact provenance links must survive from source material through reconstruction, synthesis and operational context?
 - Which relationships require explicit contracts, and what evidence would establish their adequacy?
 - Does any candidate have an independent boundary that justifies a submodule?
+
+
+## Historical perturbations now available
+
+Two earlier LLM Wiki proposals are preserved as independent perturbations. Read [the comparative reconstruction](../investigations/2026-12-16-prior-llmwiki-proposals-as-independent-perturbations.md) and, where needed, the [first source](../../sources/perturbations/2026-12-16/MFHIS_llmwiki.md) and [second source](../../sources/perturbations/2026-12-16/MFHIS_llmwiki2.md). Do not assume the second supersedes the first. Their use of OE, Tree, EOP, LPL and loci differs and must remain provenance-qualified.
+
+The next action is to map candidate capabilities onto OE₁ interface boundaries and OE₂ representation needs, without selecting components or importing a source ontology.
