@@ -145,3 +145,25 @@ Enter through:
 - [Source authority and mutation boundaries](../investigations/2026-12-16-source-authority-mutation-boundaries.md)
 
 Do not restart the repository foundation or promote provisional observations into architecture. Resume after the operator decision above.
+
+
+## Additional source perturbations introduced — 2026-12-16
+
+The user identified two prior proposals in Library folder `/llmwiki`. Both were read in full, materialized for SHA-256 calculation and registered separately in the repository:
+- [PERT-LLMWIKI-01](../../sources/perturbations/2026-12-16/MFHIS_llmwiki.md), 61,893 bytes, SHA-256 `d09702c44adcd813b826de94e1e2689ac3ee389beff7f41e54ac6ab6a7c2c730`.
+- [PERT-LLMWIKI-02](../../sources/perturbations/2026-12-16/MFHIS_llmwiki2.md), 38,060 bytes, SHA-256 `c46bdb8899708bc9257f318439c4e5143e7b53c30c772efbfef3718998493714`.
+
+The Library metadata exposes adjacent creation times, but not an authorial revision chain. They are independent perturbations, not “old” and “new canonical” versions. Their comparative reconstruction is in [the perturbation investigation](../investigations/2026-12-16-prior-llmwiki-proposals-as-independent-perturbations.md).
+
+Important differences retained:
+- PERT-01 proposes LLMWiki as a reconstructive observational surface, assigns EOP a programming-context role, treats OE as observational examination of recurring structures, and frames loci as situated occurrences.
+- PERT-02 makes a more explicit MFHIS/Tree/OE distinction, treats Tree as projection/traversal, leaves EOP unresolved, frames LPL as emergent compression, treats loci as observational collections, and distinguishes provenance, TLR lineage and RSR reconstructive sufficiency.
+- PERT-01 explicitly rejects preservation/continuity/handoff while accepting context loss; PERT-02 foregrounds persistence and reconstructability. This requires distinguishing complete observer continuity from preserving evidence and reconstructive conditions.
+
+Neither source's use of “OE” is imported as the current project definition. Current OE₁ remains the design ecology; OE₂ is the information ecology produced through its operation. The two source proposals are perturbations that can inform interface questions, not authorities that redefine the current project.
+
+The source immutability decision remains open. PERT-02's proposed immutable source layer is a historical design position, not operator approval for the current project.
+
+### Next bounded action
+
+Construct an interface-perturbation matrix mapping candidate affordances from both source proposals onto (a) OE₁ design interfaces/contracts, (b) OE₂ representation/reconstruction needs, and (c) MFHIS methodological constraints. Keep unresolved terminology and record relationships visible. Do not select components, establish a canonical ontology or implement source immutability as part of this action.
