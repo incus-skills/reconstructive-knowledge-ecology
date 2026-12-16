@@ -167,3 +167,16 @@ The source immutability decision remains open. PERT-02's proposed immutable sour
 ### Next bounded action
 
 Construct an interface-perturbation matrix mapping candidate affordances from both source proposals onto (a) OE₁ design interfaces/contracts, (b) OE₂ representation/reconstruction needs, and (c) MFHIS methodological constraints. Keep unresolved terminology and record relationships visible. Do not select components, establish a canonical ontology or implement source immutability as part of this action.
+
+
+## Interface perturbation matrix completed
+
+The two proposals were mapped into candidate OE₁ interface questions, OE₂ representation/reconstruction needs and methodological constraints in [the interface perturbation matrix](../investigations/2026-12-16-interface-perturbation-matrix.md). The matrix explicitly preserves the OE₁ design ecology / OE₂ information ecology distinction, the conflicting EOP placements, the occurrence/collection ambiguity for loci, and the difference between reorientation and continuity.
+
+## Acquisition/evidence boundary completed
+
+[Acquisition and evidence interface boundary](../investigations/2026-12-16-acquisition-evidence-interface-boundary.md) records source-defined affordances for Obsidian, LLM Wiki, Git/Git LFS, Hermes and memory providers. It identifies candidate information that an acquisition/evidence interface may need to expose, while leaving component ownership, source immutability, persistence, overwrite and deletion policy undecided.
+
+## Next bounded action
+
+Reconstruct the transformation boundary between captured source representations and extracted evidence segments. Establish how source-relative locations, ordering/branch structure, transformation metadata and omissions can be represented. Do not select an extraction component or finalise a schema until these affordances and limitations are evidenced.
