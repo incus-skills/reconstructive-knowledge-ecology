@@ -11,7 +11,7 @@
 
 Both source files were found in the user's Library folder `/llmwiki` and read in full. They were separately materialized for byte-level digest calculation.
 
-| Source handle | Library path | Library file ID | Uploaded/created at | Size | SHA-256 |
+| Source handle | Library path | Library file ID | Library created_at | Size | SHA-256 |
 |---|---|---|---|---:|---|
 | PERT-LLMWIKI-01 | `/llmwiki/MFHIS_llmwiki.md` | `file_00000000e81c82439dac6e5710b40ce5` | 2026-12-16 21:57:22 UTC | 61,893 bytes | `d09702c44adcd813b826de94e1e2689ac3ee389beff7f41e54ac6ab6a7c2c730` |
 | PERT-LLMWIKI-02 | `/llmwiki/MFHIS_llmwiki2.md` | `file_000000001cdc81f4b67986468da30a37` | 2026-12-16 21:57:53 UTC | 38,060 bytes | `c46bdb8899708bc9257f318439c4e5143e7b53c30c772efbfef3718998493714` |
