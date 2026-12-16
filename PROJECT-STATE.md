@@ -62,3 +62,13 @@ Before specifying source mutation permissions or implementing a source registry,
 - Continuation ingress: [docs/continuation/README.md](docs/continuation/README.md)
 - Latest trace: [2026-12-16 candidate affordance reconnaissance](docs/continuation/2026-12-16-candidate-affordance-reconnaissance.md)
 - Next bounded action: confirm the captured-source immutability rule, then refine the source authority/mutation contract.
+
+
+## Historical LLM Wiki perturbations
+
+Two prior proposals from the Library folder `/llmwiki` have been registered as independent source perturbations, not as a sequential revision chain:
+- [PERT-LLMWIKI-01](sources/perturbations/2026-12-16/MFHIS_llmwiki.md)
+- [PERT-LLMWIKI-02](sources/perturbations/2026-12-16/MFHIS_llmwiki2.md)
+- [Comparative perturbation reconstruction](docs/investigations/2026-12-16-prior-llmwiki-proposals-as-independent-perturbations.md)
+
+Their distinct conceptual placements and tensions are preserved. In particular, neither proposal's use of “OE” replaces the current OE₁ design ecology / OE₂ information ecology distinction. EOP remains unresolved; the source immutability policy remains an operator decision.
