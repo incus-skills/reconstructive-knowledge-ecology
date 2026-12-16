@@ -163,3 +163,10 @@ No one candidate has been shown to implement all these relationships. OE-specifi
 ## Next bounded action
 
 Inspect the current LLM Wiki source-summary and derived-page structures against this relationship hypothesis. Determine the smallest source/revision/provenance extension or OE-owned mapping that would be required to prevent basename collisions and preserve traceability through synthesis. Do not edit LLM Wiki or approve an adapter contract until the required identity model is independently established.
+
+
+## Source persistence and mutation boundary
+
+The comparison of Obsidian, LLM Wiki raw storage and Git/Git LFS is recorded in [Source persistence surfaces](2026-12-16-source-persistence-surfaces.md). The candidate authority and mutation model is recorded in [Source authority and mutation boundaries](2026-12-16-source-authority-mutation-boundaries.md).
+
+The key unresolved policy is whether acquired source revisions remain addressable and immutable after capture, with any changed bytes creating a new revision rather than overwriting the prior representation.
