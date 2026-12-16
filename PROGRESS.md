@@ -35,3 +35,7 @@ See [the latest continuation trace](docs/continuation/2026-12-16-candidate-affor
 
 - [x] Retrieve and register both prior LLM Wiki proposals as separate perturbations, preserving their distinct source identities and comparing their conceptual placements against the current OE.
 - [ ] Map the candidate capabilities from both perturbations onto current OE₁ interface boundaries and OE₂ representation needs.
+
+- [x] Translate the two historical LLM Wiki perturbations into an OE₁/OE₂ interface-perturbation matrix without adopting their ontology.
+- [x] Reconstruct the candidate acquisition/evidence interface boundary and its information requirements.
+- [ ] Reconstruct the transformation boundary between captured source representations and extracted evidence segments.
