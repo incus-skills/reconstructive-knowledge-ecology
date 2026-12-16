@@ -32,3 +32,6 @@ This decision affects source identity, LLM Wiki ingestion, Obsidian editing, Git
 No software has been installed, no runtime integration or interoperability test has been performed, no interface contract has been approved and no submodule has been created.
 
 See [the latest continuation trace](docs/continuation/2026-12-16-candidate-affordance-reconnaissance.md).
+
+- [x] Retrieve and register both prior LLM Wiki proposals as separate perturbations, preserving their distinct source identities and comparing their conceptual placements against the current OE.
+- [ ] Map the candidate capabilities from both perturbations onto current OE₁ interface boundaries and OE₂ representation needs.
