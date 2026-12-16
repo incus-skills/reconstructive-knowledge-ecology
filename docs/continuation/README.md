@@ -20,3 +20,5 @@ Continuation records preserve the current observer position, the evidence traver
 - [Source authority and mutation boundaries](../investigations/2026-12-16-source-authority-mutation-boundaries.md)
 
 Enter through the record appropriate to the current observer position. Read the referenced source records when a claim or decision depends on them.
+
+- [Prior LLM Wiki proposals as independent perturbations](../investigations/2026-12-16-prior-llmwiki-proposals-as-independent-perturbations.md)
