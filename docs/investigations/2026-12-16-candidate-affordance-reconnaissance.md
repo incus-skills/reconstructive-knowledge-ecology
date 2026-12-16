@@ -168,3 +168,26 @@ The existing deferred submodule decision remains unchanged.
 - No performance, reliability or reconstruction-sufficiency validation.
 - No diagram authoring.
 - No component selection, contract approval or submodule creation.
+
+
+## Further source-level investigation: LLM Wiki file and source-authority boundary
+
+At upstream commit `32da49bf97743431a8cb3ff46e0e31c7fc629b18`, the source implementation clarifies the documented workflow:
+
+- The VS Code extension copies an external selected file into `.wiki/raw/` using its basename. A file already inside the workspace is used in place.
+- The core ingestion path reads the raw file, detects an existing summary by a slug derived from the basename, and writes a summary page under `wiki/sources/`. The summary records `source_path`, type/extension, byte size, ingestion/creation dates and a preview of the first 500 characters. It also updates `index.md` and appends to `log.md`.
+- The source list exposes name, relative path, size, modification time and extension. The inspected ingestion and source-list code does not record a content hash.
+- Duplicate detection and summary naming use the source basename rather than its full relative path. **Inference:** two raw files with the same basename can collide in the summary namespace; this was not exercised in a running installation.
+- The smart-ingest workflow is explicitly more than mechanical extraction: the LLM analyses the source, creates entity/concept pages, crosslinks and enriches existing pages. Its worked example includes model-supplied knowledge beyond the source. These outputs must therefore not be treated as direct source evidence without further provenance controls.
+- Entity/concept pages can list source-summary dependencies. Cleanup removes a source summary and deletes derived entity/concept pages only when all recorded summary dependencies are gone. The cleanup mechanism relies on summary-page paths, not content-addressed source identity.
+- The Obsidian reference appears in the upstream architecture diagram as a read-only Markdown reader. A repository-wide source search at this commit found no Obsidian-specific implementation; the diagram does not establish an actual Obsidian integration or enforce read-only access.
+
+**Inspected source files:** `packages/vscode/src/commands.ts`, `packages/vscode/src/extension.ts`, `packages/core/src/ingest.ts`, `packages/core/src/sources.ts`, `packages/core/src/fix.ts`, `packages/core/src/ingest-context.ts`, `docs/workflows/smart-ingest.md`, `docs/mcp-tools.md`, `ARCHITECTURE.md`.
+
+**Implications for the OE investigation:** the raw directory, source-summary layer, generated knowledge pages and agent-supplied enrichments are distinct states. The current implementation's source links are summary-page dependencies, not demonstrated claim-level lineage or content-hash revision identity. The OE must not assume that the LLM Wiki source model alone satisfies its reconstruction requirements.
+
+This remains documentary source analysis; no Obsidian or LLM Wiki instance was installed or tested.
+
+## Harness memory-provider boundary
+
+The separate record [Harness memory-provider boundary](2026-12-16-memory-provider-boundary.md) investigates Hermes's provider contract, its standalone-plugin distribution policy and Holographic as one non-selected provider sample. The generic memory candidate remains a context-supply capability, not a named provider.
