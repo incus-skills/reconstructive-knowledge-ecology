@@ -57,3 +57,10 @@ The next action is to map candidate capabilities onto OE₁ interface boundaries
 The two prior LLM Wiki proposals are registered as independent perturbations. Their candidate capabilities are mapped in [the interface perturbation matrix](../investigations/2026-12-16-interface-perturbation-matrix.md). The acquisition/evidence boundary is documented in [the acquisition/evidence interface investigation](../investigations/2026-12-16-acquisition-evidence-interface-boundary.md).
 
 Next bounded action: reconstruct the transformation boundary between captured source representations and extracted evidence segments, especially source-relative location, source-specific structure, transformation provenance and partial-capture limitations. This can proceed without deciding captured-source immutability or selecting a persistence component.
+
+
+## Transformation and segmentation position
+
+The [transformation/evidence-segmentation boundary](../investigations/2026-12-16-transformation-evidence-segmentation-boundary.md) records that the inspected LLM Wiki ingestion path is not a source-aware segmentation pipeline. The two prior proposals have been used for a [Markdown evidence-segmentation pilot](../investigations/2026-12-16-markdown-evidence-segmentation-pilot.md), with section locators tied to the repository blob revisions.
+
+A second pilot should use a materially different source-native structure. A branching conversation export is a candidate, but no such artifact is currently registered in the investigated source set. Operator input is needed to identify the next actual source format/artifact; do not manufacture a branching structure from Markdown.
