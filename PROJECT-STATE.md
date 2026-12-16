@@ -72,3 +72,10 @@ Two prior proposals from the Library folder `/llmwiki` have been registered as i
 - [Comparative perturbation reconstruction](docs/investigations/2026-12-16-prior-llmwiki-proposals-as-independent-perturbations.md)
 
 Their distinct conceptual placements and tensions are preserved. In particular, neither proposal's use of “OE” replaces the current OE₁ design ecology / OE₂ information ecology distinction. EOP remains unresolved; the source immutability policy remains an operator decision.
+
+
+## Interface perturbation work
+
+The two prior LLM Wiki proposals have been translated into an [interface perturbation matrix](docs/investigations/2026-12-16-interface-perturbation-matrix.md). The first bounded interface investigation, [acquisition and evidence boundary](docs/investigations/2026-12-16-acquisition-evidence-interface-boundary.md), reconstructs candidate affordances and candidate information to expose without selecting an owner, storage substrate or mutation policy.
+
+The next investigative boundary is transformation from captured source representations to extracted evidence segments. The captured-source immutability decision remains open and is not required to investigate what transformation provenance and source-relative location must be exposed.
