@@ -136,3 +136,8 @@ All inspected providers are distributed as independent repositories and referenc
 ## Next bounded action
 
 Inspect the source-reference semantics of the most relevant provider candidates, beginning with OpenViking's resource/context identifiers and CortexLayer's page-link model, and determine whether either can point to LLM Wiki source/knowledge records without collapsing source evidence into operational memory. Keep all candidate roles provisional.
+
+
+## Further source-reference investigation
+
+See [Provider source-reference semantics](2026-12-16-provider-source-reference-semantics.md) for deeper inspection of OpenViking resource URIs and memory references, CortexLayer page IDs and recall behaviour, and the unresolved deletion/reference lifecycle.
