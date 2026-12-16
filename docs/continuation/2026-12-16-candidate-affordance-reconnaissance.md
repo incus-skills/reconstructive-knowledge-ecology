@@ -180,3 +180,18 @@ The two proposals were mapped into candidate OE₁ interface questions, OE₂ re
 ## Next bounded action
 
 Reconstruct the transformation boundary between captured source representations and extracted evidence segments. Establish how source-relative locations, ordering/branch structure, transformation metadata and omissions can be represented. Do not select an extraction component or finalise a schema until these affordances and limitations are evidenced.
+
+
+## Transformation/evidence-segmentation boundary completed
+
+[Transformation and evidence-segmentation boundary](../investigations/2026-12-16-transformation-evidence-segmentation-boundary.md) records the inspected LLM Wiki mechanical ingest and smart-ingest behaviours, and the current absence of a demonstrated source-relative segmentation contract across the candidates examined. It distinguishes mechanical source summary, contextual keyword discovery and LLM-generated synthesis.
+
+## Markdown pilot completed
+
+[Markdown evidence-segmentation pilot](../investigations/2026-12-16-markdown-evidence-segmentation-pilot.md) uses PERT-LLMWIKI-01 and PERT-LLMWIKI-02 as two independent Markdown sources. It establishes provisional section locators bound to the exact repository blob revisions. This is a pilot locator proposal only; no parser or resolver was implemented or tested.
+
+## Operator input required for next bounded action
+
+A second pilot must use an actual source with materially different native structure. A branching conversation export would test branch/turn/parent relationships, while Git history would test file revision/change lineage. The current investigated source set contains no registered branching conversation export, and no source should be fabricated from the linear Markdown pilot.
+
+**Which actual source format should be the second pilot?** If a branching conversation export is available, it is the most direct test of the interactional reconstruction concerns raised by PERT-LLMWIKI-01. The captured-source immutability decision remains separately unresolved; this pilot choice does not decide it.
