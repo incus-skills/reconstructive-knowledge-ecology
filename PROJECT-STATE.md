@@ -79,3 +79,10 @@ Their distinct conceptual placements and tensions are preserved. In particular, 
 The two prior LLM Wiki proposals have been translated into an [interface perturbation matrix](docs/investigations/2026-12-16-interface-perturbation-matrix.md). The first bounded interface investigation, [acquisition and evidence boundary](docs/investigations/2026-12-16-acquisition-evidence-interface-boundary.md), reconstructs candidate affordances and candidate information to expose without selecting an owner, storage substrate or mutation policy.
 
 The next investigative boundary is transformation from captured source representations to extracted evidence segments. The captured-source immutability decision remains open and is not required to investigate what transformation provenance and source-relative location must be exposed.
+
+
+## Transformation boundary and pilot position
+
+The [transformation/evidence-segmentation boundary](docs/investigations/2026-12-16-transformation-evidence-segmentation-boundary.md) has been reconstructed from current candidate source evidence. LLM Wiki's inspected ingest path creates a source summary and contextual keyword query; it does not establish source-relative evidence segmentation. Its smart-ingest workflow adds LLM-generated synthesis, which must remain distinct from source extraction.
+
+The two historical proposals now form a [Markdown evidence-segmentation pilot](docs/investigations/2026-12-16-markdown-evidence-segmentation-pilot.md), with revision-bound section locators. This does not test branching or other structurally distinct source formats. The next step requires selecting an actual second-format artifact; no branching conversation export is currently registered in this investigation.
