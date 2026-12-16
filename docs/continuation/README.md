@@ -22,3 +22,6 @@ Continuation records preserve the current observer position, the evidence traver
 Enter through the record appropriate to the current observer position. Read the referenced source records when a claim or decision depends on them.
 
 - [Prior LLM Wiki proposals as independent perturbations](../investigations/2026-12-16-prior-llmwiki-proposals-as-independent-perturbations.md)
+
+- [Interface perturbation matrix](../investigations/2026-12-16-interface-perturbation-matrix.md)
+- [Acquisition and evidence interface boundary](../investigations/2026-12-16-acquisition-evidence-interface-boundary.md)
