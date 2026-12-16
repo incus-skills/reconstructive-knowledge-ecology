@@ -137,3 +137,10 @@ The OE source record must remain independent of mutable paths and component-loca
 ## Next bounded action
 
 Reconstruct the authority and mutation boundaries across the source lifecycle: who may acquire, modify, re-ingest, supersede, move or delete each source representation, and which system records each event. Do not choose a persistence substrate until those authority and retention constraints are established.
+
+
+### Hidden-folder interaction with Obsidian
+
+The `.wiki/` directory used by LLM Wiki is hidden. If Obsidian opens the containing workspace as its vault, the normal Vault API does not expose that folder; access would require the Adapter API or opening `.wiki/` itself as the vault root. The architecture diagram's “Obsidian read-only” depiction does not establish which arrangement is intended or configured.
+
+See [Source authority and mutation boundaries](2026-12-16-source-authority-mutation-boundaries.md) for the proposed distinction between live editable notes and captured source revisions.
