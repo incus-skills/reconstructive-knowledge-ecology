@@ -998,3 +998,409 @@ It should retain the difference between:
 It should never imply that an imported or normalized representation is identical to the original.
 
 ### **14.3 Reconstruction layer**
+
+This layer supports:
+
+- Chunking.
+- Forward and reverse inspection.
+- Evidence extraction.
+- Distinction identification.
+- Relation and gradient observation.
+- Topology examination.
+- Pressure identification.
+- Alternative interpretations.
+- Reconstruction records.
+
+The reconstruction method should be independent of any one source adapter.
+
+### **14.4 Structural record layer**
+
+This layer stores observations, distinctions, relations, loci, reconstructions and other records.
+
+The records should be versioned and linked through explicit, provenance-aware relationships.
+
+A graph database may eventually be useful, but the proposal does not require one at the outset. Markdown and structured metadata may be sufficient for the first implementation.
+
+### **14.5 Presentation layer**
+
+The interface should provide source, reconstruction, Tree, OE and reorientation views.
+
+These are different views of related records, not separate authoritative copies of the same information.
+
+### **14.6 Validation layer**
+
+Validation should check:
+
+- Source references resolve.
+- Provenance is retained.
+- Record relationships are structurally valid.
+- Mermaid diagrams conform to the diagram policy.
+- Intended-structure references exist where required.
+- Changes to records are versioned.
+- Interpretations are not silently substituted for source evidence.
+
+Validation should not automatically decide whether an interpretation is true.
+
+## **15. Proposed implementation structure**
+
+The following is an initial repository layout proposal. It is not intended as a mandatory ontology or final directory hierarchy.
+
+```
+llmwiki-mfhis/
+├── README.md
+├── SKILL.md
+├── policy/
+│   ├── source-provenance.md
+│   ├── reconstruction-records.md
+│   └── diagram-policy-reference.md
+├── sources/
+│   ├── adapters/
+│   ├── manifests/
+│   └── imported/
+├── evidence/
+│   ├── segments/
+│   ├── extraction-records/
+│   └── provenance/
+├── observations/
+│   ├── records/
+│   └── observer-positions/
+├── tree/
+│   ├── records/
+│   ├── relationships/
+│   └── views/
+├── oe/
+│   ├── observations/
+│   ├── recurrence-records/
+│   └── reconstructions/
+├── eop/
+│   ├── programming-context/
+│   ├── operational-observations/
+│   └── loci/
+├── lpl/
+│   └── provisional-material/
+├── loci/
+│   ├── records/
+│   └── comparisons/
+├── reconstructions/
+│   ├── records/
+│   ├── alternatives/
+│   └── reorientations/
+├── diagrams/
+│   ├── source/
+│   └── intended-structures/
+├── validation/
+│   ├── reports/
+│   └── scripts/
+└── index/
+    ├── source-index.md
+    ├── distinction-index.md
+    └── locus-index.md
+```
+
+The separation between `eop/loci/` and `loci/` is deliberately provisional. It may prove unnecessary or may encode a meaningful distinction between EOP-specific loci and loci that are examined across the broader observational environment. That should be established through use, not assumed from the directory structure.
+
+Likewise, `lpl/` is deliberately a provisional holding area rather than an established subsystem.
+
+## **16. Data model and example records**
+
+The system needs a machine-readable representation of its records, but the schema should not force every record to contain every possible field.
+
+A minimal example of a reconstruction record:
+
+```
+{
+  "record_id": "reconstruction-0001",
+  "record_type": "reconstruction",
+  "status": "provisional",
+  "observer_position": {
+    "observer_id": "observer-0001",
+    "context": "New interpretive engagement"
+  },
+  "sources": [
+    {
+      "source_id": "source-0001",
+      "segment_ids": [
+        "segment-0004",
+        "segment-0005"
+      ]
+    }
+  ],
+  "observations": [
+    "observation-0001",
+    "observation-0002"
+  ],
+  "candidate_distinctions": [
+    "distinction-0001"
+  ],
+  "relations": [],
+  "gradients": [],
+  "pressures": [],
+  "loci": [
+    "locus-0001"
+  ],
+  "reconstruction": {
+    "description": "A provisional account of the observed structure.",
+    "evidence_basis": "Source-grounded observations from the identified segments.",
+    "limitations": [
+      "The source does not establish whether this structure generalizes."
+    ]
+  },
+  "alternative_interpretations": [],
+  "unresolved_questions": [
+    "Does the observed distinction recur under a different observer position?"
+  ],
+  "created_at": "2026-11-26T00:00:00Z"
+}
+```
+
+This example demonstrates the separation of source, observation and reconstruction. It does not establish the final schema.
+
+A source record should not contain an observer's reconstructed meaning as though it were a property of the source itself.
+
+## **17. Governance and authority**
+
+A system of this kind needs explicit authority boundaries because the wiki's own organization can create apparent authority.
+
+### **17.1 Source authority**
+
+Source material establishes what was present in the source.
+
+It does not automatically establish the correctness of an interpretation.
+
+### **17.2 Observational authority**
+
+An observation record establishes what an observer reports seeing and from which position.
+
+It does not automatically establish a universal pattern.
+
+### **17.3 Reconstructive authority**
+
+A reconstruction establishes an account supported by its stated evidence and reasoning.
+
+It remains open to challenge, alternative reconstruction and reorientation.
+
+### **17.4 Methodological authority**
+
+MFHIS and the relevant OE disciplines govern how observations and reconstructions are approached.
+
+The system should apply these disciplines without turning them into a rigid checklist that substitutes for observation.
+
+### **17.5 Provisional material**
+
+EOP, LPL and loci should retain their distinct levels of establishment.
+
+In particular:
+
+- EOP should be treated as programming context and a field of operational observation.
+- LPL should remain provisional until its status is established through further work.
+- Loci should retain situated evidence rather than becoming generic topic labels.
+
+### **17.6 Change governance**
+
+Changes to records should preserve history.
+
+The system should distinguish:
+
+- Correction of an extraction error.
+- Revision of an interpretation.
+- Addition of new evidence.
+- Reclassification of a record.
+- A change in observer position.
+- An authorized change to the governing method.
+
+These are different events and should not all appear as ordinary page edits.
+
+## **18. Evaluation strategy**
+
+The adaptation should be developed incrementally and evaluated through actual reconstruction work.
+
+The first evaluation should not ask whether the system can produce an attractive knowledge graph. It should ask whether the environment makes reconstruction more transparent, traceable and open to renewed engagement.
+
+### **Phase 1 — Source and provenance**
+
+Test whether the system can ingest different source forms while accurately recording:
+
+- Source identity.
+- Source structure.
+- Available metadata.
+- Transformations.
+- Missing context.
+- Provenance limitations.
+
+Success means that the system does not present an imported or transformed representation as the original source.
+
+### **Phase 2 — Interactional reconstruction**
+
+Use selected conversation sources.
+
+Test whether the system can reconstruct:
+
+- The development of distinctions.
+- Changes in interpretation.
+- Branching alternatives.
+- Pressure and resistance.
+- The emergence of operational necessity.
+- The limits of the available evidence.
+
+Compare reconstruction records with the originating source.
+
+Do not score the system solely on summary quality.
+
+### **Phase 3 — Tree and loci**
+
+Test whether the system can represent:
+
+- Multiple interpretations.
+- Shared source origins.
+- Divergent reconstructions.
+- Situated occurrences.
+- Recurrence across loci.
+- Alternative paths of re-entry.
+
+The evaluation should identify where a hierarchical or graph representation loses important structure.
+
+### **Phase 4 — OE and EOP**
+
+Use programming-related material to examine whether recurring operational structures can be reconstructed without confusing:
+
+- Topic recurrence.
+- Terminology reuse.
+- Source-specific patterns.
+- Genuine operational constraints.
+
+The evaluation should also test whether the programming context can inform OE without turning OE into a programming-only discipline.
+
+### **Phase 5 — Reorientation**
+
+Give a new observer access to a reconstruction and its evidence.
+
+Ask them to:
+
+- Identify what is source-grounded.
+- Identify what was reconstructed.
+- Examine the observer position.
+- Find unresolved questions.
+- Develop an alternative interpretation.
+- Reconstruct the material from their own position.
+
+The key outcome is not agreement with the original reconstruction. It is whether the environment enables a new, evidence-grounded engagement without pretending to preserve the originating context.
+
+### **Phase 6 — Iterative refinement**
+
+Use the results to revise:
+
+- Source adapters.
+- Chunking methods.
+- Record structures.
+- Tree relationships.
+- Locus representation.
+- Retrieval mechanisms.
+- Reconstruction views.
+
+Do not treat the initial schema as fixed merely because the software implementation has been completed.
+
+## **19. Risks and failure modes**
+
+| Risk                       | How it arises                                                      | Mitigation                                                              |
+| -------------------------- | ------------------------------------------------------------------ | ----------------------------------------------------------------------- |
+| Summary collapse           | Interactional development becomes a final summary                  | Preserve turn/segment evidence and reconstruction records separately    |
+| Provenance loss            | Imported material loses source identity                            | Record source revisions, transformations and limitations                |
+| Observer-position erasure  | A reconstruction appears observer-independent                      | Require observer-position information where available                   |
+| Semantic gravitation       | Repeated terminology becomes a presumed ontology                   | Preserve candidate distinctions and competing interpretations           |
+| Premature canonicalization | Pages make provisional ideas appear established                    | Explicit status and authority fields                                    |
+| Hierarchical flattening    | The Tree becomes a topic taxonomy                                  | Preserve branching and non-hierarchical relationships                   |
+| Recurrence inflation       | Repeated mentions are treated as necessity                         | Record the conditions and differences of each occurrence                |
+| Locus reduction            | Loci become generic tags                                           | Preserve situated context and source evidence                           |
+| EOP overreach              | Programming examples are forced into a universal scheme            | Treat EOP as programming context, not a mandatory classification        |
+| LPL institutionalization   | Provisional material is given false project authority              | Keep LPL provisional and evidence-facing                                |
+| Diagram overreach          | Graphs imply relations not supported by evidence                   | Apply policy revision 2.2 and independent intended-structure validation |
+| Retrieval substitution     | A retrieved page replaces inspection of the source                 | Keep source access and reconstruction views linked                      |
+| False continuity           | A record is treated as a faithful handoff of the original observer | State context loss and support reorientation                            |
+
+## **20. What should not be built yet**
+
+The proposal deliberately excludes several potentially attractive developments from the initial implementation.
+
+### **20.1 A universal MFHIS ontology**
+
+The system should not encode every MFHIS term as a fixed class with mandatory relationships.
+
+The discipline should guide observation. Its use should not be confused with proof that the resulting conceptual structure is complete.
+
+### **20.2 An automated operational-necessity classifier**
+
+A classifier might eventually help identify candidate recurrence or pressure.
+
+It should not decide that something is operationally necessary merely from frequency, co-occurrence or language similarity.
+
+### **20.3 A fully federated graph**
+
+A federated graph across all domains may become useful, but it would introduce questions of conflicting routes, relationship composition and graph consistency.
+
+The initial implementation should establish the value and limits of local records and relationships first.
+
+### **20.4 A universal memory or continuity mechanism**
+
+The proposal does not aim to recreate the complete context of an earlier session.
+
+A later observer should be able to reconstruct and reorient, not merely continue as though no observer change had occurred.
+
+### **20.5 A mandatory workflow for every observation**
+
+Not every source segment needs a full MFHIS reconstruction.
+
+The system should support proportionate examination. An observation can remain small, partial or unresolved.
+
+## **21. Recommended development sequence**
+
+The implementation should proceed in a sequence that tests the source and reconstruction model before investing in complex graph infrastructure.
+
+| Stage                     | Work                                                          | Evidence required to proceed                            |
+| ------------------------- | ------------------------------------------------------------- | ------------------------------------------------------- |
+| 0. Source audit           | Identify actual LLMWiki concept and available source formats  | Source description, provenance and capability limits    |
+| 1. Minimal source layer   | Import and inspect a small set of sources                     | Reproducible source and segment references              |
+| 2. Reconstruction records | Implement observation, distinction and reconstruction records | Source-grounded records with explicit observer position |
+| 3. Tree representation    | Support branching and alternative reconstructions             | No forced hierarchy or silent merging                   |
+| 4. Loci                   | Record situated occurrences and compare them                  | Context and provenance remain attached                  |
+| 5. OE                     | Examine recurrence, pressure and operational necessity        | Recurrence distinguished from necessity                 |
+| 6. EOP context            | Apply the method to programming-related sources               | Programming context remains distinct from broader OE    |
+| 7. LPL material           | Accommodate provisional records when relevant                 | No unsupported canonicalization                         |
+| 8. Reorientation          | Support renewed engagement by another observer                | New reconstruction can be traced to evidence            |
+| 9. Broader integration    | Refine adapters, indexes and views                            | Demonstrated need from actual use                       |
+
+The first implementation should be deliberately modest: source access, evidence segmentation, observation records, reconstruction records and provenance.
+
+The Tree, OE, EOP and loci should then be developed through actual reconstruction work rather than imposed as a finished schema.
+
+## **22. Proposed initial deliverables**
+
+The first useful release should contain:
+
+1. A source-access and provenance specification.
+2. A minimal source adapter for the actual LLMWiki source format.
+3. A reconstruction-record format.
+4. A distinction and observation record format.
+5. A minimal Tree representation supporting branches and alternatives.
+6. A locus record format.
+7. A small source-to-reconstruction workflow.
+8. Mermaid diagrams for the process and any genuinely state-dependent lifecycle.
+9. A semantic validation procedure using an independent intended-structure reference.
+10. A documented set of limitations and unresolved design questions.
+
+It should not yet contain a complete MFHIS ontology, a mature EOP taxonomy, or a canonical LPL model.
+
+## **23. Final architectural statement**
+
+The proposal is to adapt LLMWiki into a **reconstructive observational environment**, not a conventional knowledge-preservation system.
+
+MFHIS supplies the observational and reconstructive discipline. The Tree provides a way to retain branching structures, alternatives and paths of re-entry. OE provides the field in which recurring structures, pressures and operational necessities can be examined. EOP provides programming context for relevant observations. LPL remains provisional. Loci retain the situated occurrences through which structures become visible.
+
+The environment connects these activities without collapsing their differences.
+
+Its primary purpose is not to store everything that was known, nor to produce a definitive account of what happened.
+
+It is to support a new observer in examining what was available, reconstructing what can be established, recognizing what has been transformed or lost, and discovering what becomes visible from a renewed position.
+
+> **The wiki is not the knowledge. The graph is not the topology. The reconstruction is not the source. The record is a surface through which another observer can re-enter the material and reconstruct it anew.**
+
+That is the governing distinction for the adaptation.
