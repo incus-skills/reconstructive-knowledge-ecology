@@ -99,3 +99,19 @@ A sidecar or adapter could avoid changing LLM Wiki itself, but its persistence, 
 ## Next bounded action
 
 Investigate an OE-owned source identity and acquisition record independently of LLM Wiki's current schema. Establish the minimum record fields and lifecycle for stable source identity/revision, then determine how LLM Wiki paths and derived pages could be mapped to it. Do not patch upstream LLM Wiki or create a production schema in this pass.
+
+
+## Additional ingestion and write-path findings
+
+The VS Code extension's `ensureInRaw()` copies an external selected file to `raw/<basename>` using `copyFile`, without a unique identity or collision check. This operation can overwrite an existing raw file before the core ingestion duplicate check runs. If the corresponding source-summary page already exists, the core ingestion path can then skip the file as already ingested. This creates a possible mismatch between the current raw bytes and the existing source summary/derived-page lineage. This is an implementation-derived risk, not a runtime failure reproduced here.
+
+The inspected MCP write tools also expose a limitation in source dependency updates:
+- `wiki_create_entity` and `wiki_create_concept` can accept existing source-summary page paths.
+- `wiki_update_page.addSources` is ignored when the target page has no non-empty `sources` array.
+- The relevant `upsertDerivedPage` path similarly adds a source to a new page or an already source-linked page, but does not create the dependency array for a pre-existing page without one.
+
+The inspected tests cover source-summary dependency cleanup, multiple dependencies and raw-path/URL handling. A relevant fixture still contains a raw-path source reference, while cleanup intentionally ignores raw paths. No same-basename collision test was found in the specific test files inspected. Tests were not run.
+
+## Cross-reference
+
+See [Source persistence surfaces](2026-12-16-source-persistence-surfaces.md) for the Obsidian hidden-folder boundary and Git/Git LFS comparison, and [Source authority and mutation boundaries](2026-12-16-source-authority-mutation-boundaries.md) for the proposed mutation controls.
