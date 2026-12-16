@@ -13,5 +13,10 @@ Continuation records preserve the current observer position, the evidence traver
 - [Agent-context requirements](../investigations/2026-12-16-agent-context-requirements.md)
 - [Memory-provider comparison](../investigations/2026-12-16-memory-provider-comparison.md)
 - [Provider source-reference semantics](../investigations/2026-12-16-provider-source-reference-semantics.md)
+- [Source-to-context lineage hypothesis](../investigations/2026-12-16-source-to-context-lineage-hypothesis.md)
+- [LLM Wiki source identity gap](../investigations/2026-12-16-llmwiki-source-identity-gap.md)
+- [Source identity/acquisition record hypothesis](../investigations/2026-12-16-source-identity-record-hypothesis.md)
+- [Source persistence surfaces](../investigations/2026-12-16-source-persistence-surfaces.md)
+- [Source authority and mutation boundaries](../investigations/2026-12-16-source-authority-mutation-boundaries.md)
 
 Enter through the record appropriate to the current observer position. Read the referenced source records when a claim or decision depends on them.
