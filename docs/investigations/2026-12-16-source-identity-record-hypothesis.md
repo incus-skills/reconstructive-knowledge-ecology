@@ -166,3 +166,8 @@ The parent OE repository should own the semantic requirements and mappings. Whet
 ## Next bounded action
 
 Compare the candidate source-persistence surfaces—Obsidian vault files, LLM Wiki's `.wiki/raw/` collection and Git-backed storage—against this identity/acquisition hypothesis. Establish which affordances each actually provides for revision history, byte integrity, metadata, retention and recovery. Do not select a source store or create a registry until those boundaries are evidenced.
+
+
+## Authority and mutation boundary
+
+The source identity model depends on who may acquire, revise, supersede, move or delete each representation. See [Source authority and mutation boundaries](2026-12-16-source-authority-mutation-boundaries.md). The captured-source immutability rule remains an operator decision and is not assumed by this hypothesis.
