@@ -4,19 +4,19 @@
 
 - **OE:** Reconstructive Knowledge Ecology.
 - **Repository:** `incus-skills/reconstructive-knowledge-ecology`.
-- **Observer position:** reconstructing the initial OE establishment and investigating source-defined candidate affordances, source-authority boundaries and the role of operational agent context.
-- **Traversal status:** active; no completeness judgement.
-- **Record status:** updated after three bounded documentary investigations.
+- **Observer position:** reconstructing the source identity, persistence and authority relationships through which candidate components may support OE₂ reconstruction and operational agent context.
+- **Traversal status:** active; one operator policy decision is now required before the next bounded action.
+- **Record status:** current continuation trace after source identity, persistence and mutation-boundary investigations.
 
 ## Repository state observed
 
 - Default branch: `main`.
 - Starting main commit: `bb9bd852bdfd65adb37d7daf26473ad3a68c28cb`.
 - Working branch: `investigation/candidate-affordance-reconnaissance`, created from that main commit.
-- The working branch has been verified as ahead of main and not behind it.
-- GitHub search returned no open pull requests and no open issues for this repository at ingress.
-- The first bounded update added the candidate investigation and continuation ingress, then refreshed project state, progress and operational ingress.
-- Subsequent bounded updates added LLM Wiki source-authority findings, the Hermes memory-provider investigation, submodule evidence and updated ingress/state records.
+- Last observed branch head before this trace update: `4a52c8c313b09f9e544d04a256fa023af0de1620`.
+- At that point the branch was **40 commits ahead of main and 0 behind**, with 17 changed/added files in the compare result.
+- GitHub search returned no open pull requests and no open issues for this repository at the latest check.
+- The work was committed to the working branch; main was not modified.
 - **Local checkout limitation:** the connected GitHub surface exposes remote repository state, not the user's local working tree. Local uncommitted changes, local HEAD, local remotes and local test state have not been inspected.
 
 ## Ingress traversed
@@ -56,18 +56,23 @@ Source-level observations were recorded for Obsidian, Microsoft LLM Wiki, Hermes
 
 ### 2. Obsidian–LLM Wiki file and source-authority boundary
 
-The upstream LLM Wiki implementation was inspected at `32da49bf97743431a8cb3ff46e0e31c7fc629b18`.
+LLM Wiki was inspected at `32da49bf97743431a8cb3ff46e0e31c7fc629b18`.
 
 Findings:
-- external selected files are copied into `.wiki/raw/` using the basename;
+- external files are copied into `.wiki/raw/` using their basename, with overwrite behaviour and no unique identity;
 - source-summary identity is generated from a slug of the basename;
-- the summary records path, extension/type, byte size, dates and a short preview;
-- the inspected path does not record a content hash;
+- the summary records path, extension/type, byte size, dates and a short preview, not a demonstrated content hash or immutable source revision;
+- derived page dependencies are page-level source-summary paths;
+- existing pages without a non-empty `sources` array cannot be given new dependencies through the inspected `addSources` path;
+- cleanup recognises source-summary paths, while raw paths and URLs are treated differently;
 - generated wiki pages can include LLM synthesis beyond direct source extraction;
-- derived-page cleanup follows source-summary page dependencies;
-- the Obsidian read-only depiction is not an implemented Obsidian-specific integration in the inspected repository.
+- Obsidian is depicted as a read-only Markdown reader, but no Obsidian-specific implementation was found in the inspected LLM Wiki repository.
 
-The same-basenamed-file collision is an inference from source code, not a runtime failure observed in a deployment. No Obsidian/LLM Wiki instance was installed or tested.
+The collision and overwrite risks are source-code-derived, not runtime failures reproduced in an installation. Relevant tests were read but not run.
+
+Records:
+- [LLM Wiki source identity gap](../investigations/2026-12-16-llmwiki-source-identity-gap.md)
+- [Source persistence surfaces](../investigations/2026-12-16-source-persistence-surfaces.md)
 
 ### 3. Hermes memory-provider boundary and one provider sample
 
@@ -76,56 +81,67 @@ Record:
 
 Hermes was inspected at `5a5164914337892860a8c7b85c8712f85b888fb3`. Its maintainers require new memory providers to be standalone plugin repositories; the host supplies the `MemoryProvider` contract and catalogue pinning mechanism. Holographic was inspected at catalogue pin `c059ef7376e8bddcd37cec529fe55fca4328f76d` as one sample, not a selected provider.
 
-The provider sample has local-by-default fact memory, fact versions, valid/recorded time and provenance fields. Its own documentation distinguishes where a fact was written from who said it, and marks experience outcomes as agent reports rather than human confirmations. Its forgetting guarantee does not extend to copies held by other systems.
+The sample has local-by-default fact memory, fact versions, valid/recorded time and operational origin fields. Its origin metadata is not an external source citation. Its experience journal is an agent report, not a human confirmation. Its forgetting guarantee does not extend to copies held by other systems.
 
-Prior project conversation records the generic memory candidate as a placeholder with a working role of retrievable context and operational agent memory, distinct from Wiki knowledge and not a complete historical archive. No specific provider was named. This is retained as a working formulation, not a final contract.
+Prior project conversation records the generic memory candidate as a placeholder with a working role of retrievable context and operational agent memory, distinct from Wiki knowledge and not a complete historical archive. No specific provider was named.
+
+### 4. Agent-context requirements and provider comparison
+
+Records:
+- [Agent-context requirements](../investigations/2026-12-16-agent-context-requirements.md)
+- [Memory-provider comparison](../investigations/2026-12-16-memory-provider-comparison.md)
+- [Provider source-reference semantics](../investigations/2026-12-16-provider-source-reference-semantics.md)
+
+A provisional AC-01–AC-12 requirement set was derived for non-authoritative agent context. Seven Hermes catalogue entries were compared at documentation level. OpenViking exposes resource URIs and memory references, but revision identity and deletion propagation remain unresolved. CortexLayer uses a hosted page-linked backend, but ordinary recall returns text/snippets rather than page identifiers. No provider was selected.
+
+### 5. Source-to-context lineage and source identity
+
+Records:
+- [Source-to-context lineage hypothesis](../investigations/2026-12-16-source-to-context-lineage-hypothesis.md)
+- [Source identity/acquisition record hypothesis](../investigations/2026-12-16-source-identity-record-hypothesis.md)
+
+The investigation distinguished logical source identity, acquired source revision and acquisition event. It also separated source artifact, reconstruction, knowledge synthesis, context projection, retrieval event and agent action/feedback. These are provisional relationships, not an adopted schema.
+
+### 6. Source persistence and mutation authority
+
+Records:
+- [Source persistence surfaces](../investigations/2026-12-16-source-persistence-surfaces.md)
+- [Source authority and mutation boundaries](../investigations/2026-12-16-source-authority-mutation-boundaries.md)
+
+Obsidian affords local file editing and plugin access; its normal Vault API does not expose hidden `.wiki/` folders. LLM Wiki provides a raw-file collection but has basename overwrite/identity risks. Git provides content-addressed tracked-file revisions and commit snapshots; Git LFS places large-file content outside the Git object database. None of these surfaces alone establishes the full source acquisition and authority model.
+
+A candidate authority model distinguishes source authority, custody authority, editorial authority, operational authority and retention/deletion authority.
 
 ## Current reconstruction
 
-The strongest concrete source-defined surfaces now visible are:
-- Obsidian's local Markdown vault and file/plugin APIs;
-- LLM Wiki's raw-source, source-summary, generated-wiki and schema layers, plus its MCP operations;
-- Hermes's agent/tool execution environment and memory-provider host contract;
-- an independent memory-provider distribution path through Hermes's catalogue.
+The repository's component choices remain provisional. The design ecology must be specified through the interfaces, relationships and contracts between participating components; the component affordances are not themselves the design.
 
-The distinction between source material, generated/synthesised knowledge and operational agent context is now explicit in the candidate register. Holographic demonstrates one way to store and retrieve versioned facts with operational provenance, but it does not establish a complete source archive or claim-level link to LLM Wiki.
+The source persistence boundary cannot yet be specified because the captured-source mutation policy is unresolved. That policy affects source identity, LLM Wiki ingestion, Obsidian editing, Git versioning, retention and deletion.
+
+No component has been installed or integrated. No runtime interoperability, security, performance or deletion test has been performed. No diagram has been authored. No submodule has been admitted.
 
 ## Submodule position
 
-No candidate is admitted as a Git submodule. Hermes's standalone-provider policy and exact catalogue SHA pins support using a provider as an external plugin dependency if one is later selected. They do not establish a need to vendor the provider source into the OE repository. The OE parent remains authoritative for its own integration contracts, configuration, tests and provenance.
+No candidates are admitted as Git submodules. Hermes's provider ecosystem already distributes independent plugin repositories through its catalogue with exact commit pins. The OE parent remains authoritative for semantic contracts, integration configuration, tests and provenance. No concrete need to vendor provider source has been established.
 
-## Unresolved matters
+## Operator decision required
 
-- Is LLM Wiki's source/wiki/schema ownership arrangement adequate for OE₂ reconstruction?
-- What content classes may enter operational agent memory?
-- What source/knowledge references must accompany recalled context?
-- How are human statement, human confirmation, agent inference and source-supported claims distinguished?
-- What scope, retention, correction, forgetting, export and failure guarantees are required?
-- Which provider model best supports those requirements?
-- What evidence would establish reconstructive sufficiency for particular OE₂ observer positions?
-- Does any component eventually meet the full submodule-admission conditions?
+Before specifying source mutation permissions or implementing a source registry, the project requires a decision on the following:
+
+**Should captured source revisions be immutable after acquisition, with any changed bytes creating a new revision while the earlier captured representation remains addressable, rather than allowing in-place overwrite?**
+
+This is a policy decision, not a question that can safely be inferred from Obsidian, LLM Wiki or Git defaults. Until answered, retain the source authority/mutation model as provisional and do not implement overwrite, re-ingestion or deletion policy.
 
 ## Next bounded action
 
-Derive the **requirements and interface boundary for a non-authoritative agent-context mechanism** before selecting a provider.
-
-The requirements pass should distinguish:
-1. eligible context and excluded material;
-2. the relationship between a memory item and its source/knowledge record;
-3. human statement, confirmation, agent inference and source-derived claims;
-4. retrieval scope and observer/profile/session boundaries;
-5. versioning, correction, retention, forgetting and external copies;
-6. provider unavailability, stale context and incomplete provenance;
-7. the role of Hermes's host contract versus the OE's own relational contract.
-
-Then compare the available provider options against those requirements. This action is sufficiently determined by the repository and prior project working formulation; no additional operator input is required to begin it. Do not install or select a provider during the requirements pass.
+After the operator decision, refine the source authority/mutation contract and the source identity/acquisition record accordingly. Then determine the minimum source registry and adapter needed to map source IDs/revisions to Obsidian paths, LLM Wiki raw/source-summary/derived-page paths and any Git object identities.
 
 ## Handoff state
 
 Enter through:
 - [Operational ingress](../ingress/operational.md)
 - [Continuation index](README.md)
-- [Candidate affordance reconnaissance](../investigations/2026-12-16-candidate-affordance-reconnaissance.md)
-- [Harness memory-provider boundary](../investigations/2026-12-16-memory-provider-boundary.md)
+- [Source identity/acquisition record hypothesis](../investigations/2026-12-16-source-identity-record-hypothesis.md)
+- [Source authority and mutation boundaries](../investigations/2026-12-16-source-authority-mutation-boundaries.md)
 
-Do not restart the repository foundation or promote documentary observations into architecture. Continue from the next bounded action above.
+Do not restart the repository foundation or promote provisional observations into architecture. Resume after the operator decision above.
