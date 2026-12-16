@@ -5,7 +5,7 @@
 - Project: Reconstructive Knowledge Ecology.
 - Repository: incus-skills/reconstructive-knowledge-ecology.
 - Type: Operational Ecology.
-- State: initial establishment complete; preliminary source-level candidate affordance reconnaissance recorded; architecture and component selection remain under investigation.
+- State: initial establishment complete; preliminary source-level candidate investigations recorded; architecture and component selection remain under investigation.
 
 ## External anchor
 
@@ -21,9 +21,15 @@ Investigate and develop a design ecology whose component affordances, interfaces
 
 Obsidian, LLM Wiki, Hermes and a harness memory plugin remain candidates. A reconstruction foundation is recorded as a capability area under investigation, not yet a named component.
 
-A first documentary reconnaissance has identified source-defined affordances for Obsidian's local Markdown vault and file/plugin APIs, LLM Wiki's raw-source/wiki/schema layers and MCP server, and Hermes's agent/tool execution surfaces and memory-provider extension contract. These observations are recorded in [candidate affordance reconnaissance](docs/investigations/2026-12-16-candidate-affordance-reconnaissance.md). They are not evidence of an OE deployment, tested interoperability, approved responsibilities or interface contracts.
+A prior project working formulation treats the generic harness memory candidate as retrievable context and operational agent memory for Hermes, distinct from Wiki knowledge and not a complete historical archive. It should not become authoritative storage for OE source evidence. No specific provider was previously identified.
 
-The identity of the intended harness memory provider remains unresolved. No candidate has been installed or integrated. No submodules have been admitted.
+Source-level investigations have now examined:
+- Obsidian's local Markdown vault and file/plugin APIs.
+- LLM Wiki's raw-source, source-summary, generated-wiki and schema layers, including its MCP surface and source-cleanup behaviour.
+- Hermes's agent/tool execution environment and memory-provider extension contract.
+- Holographic as one independent Hermes memory-provider sample, not a selected provider.
+
+The investigations distinguish source-defined capabilities from deployed behaviour, and candidate relationships from validated contracts. No candidate has been installed or integrated. No interface contract has been approved.
 
 ## Methodological anchors
 
@@ -34,8 +40,15 @@ The identity of the intended harness memory provider remains unresolved. No cand
 
 These are reference terrains, not templates to copy mechanically. Preserve provenance and distinguish source definitions from this OE's applications.
 
+## Submodule position
+
+No submodules have been admitted. Hermes's provider ecosystem uses independently maintained plugin repositories pinned through its own human-reviewed catalogue. This is evidence that the provider can be external to the harness; it is not, by itself, a reason to vendor it as an OE submodule. See [submodule admission](docs/components/submodule-admission.md).
+
 ## Continuation
 
 - Continuation ingress: [docs/continuation/README.md](docs/continuation/README.md)
 - Latest trace: [2026-12-16 candidate affordance reconnaissance](docs/continuation/2026-12-16-candidate-affordance-reconnaissance.md)
-- Next bounded action: investigate the Obsidian–LLM Wiki file and source-authority boundary before defining any relationship contract.
+- Supporting records:
+  - [Candidate affordance reconnaissance](docs/investigations/2026-12-16-candidate-affordance-reconnaissance.md)
+  - [Harness memory-provider boundary](docs/investigations/2026-12-16-memory-provider-boundary.md)
+- Next bounded action: derive the requirements and interface boundary for a non-authoritative agent-context mechanism, then compare provider options against those requirements.
