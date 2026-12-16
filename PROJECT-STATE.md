@@ -28,8 +28,10 @@ Source-level investigations have examined:
 - LLM Wiki's raw-source, source-summary, generated-wiki and schema layers, including MCP operations and source-cleanup behaviour.
 - Hermes's agent/tool execution environment and memory-provider extension contract.
 - Holographic as one independent Hermes memory-provider sample, not a selected provider.
+- A preliminary comparison of seven Hermes memory-provider catalogue entries.
+- OpenViking resource URIs and resource-to-memory references, and CortexLayer's page-linked backend adapter and recall output.
 
-The [agent-context requirements analysis](docs/investigations/2026-12-16-agent-context-requirements.md) records provisional criteria for content classes, provenance, source references, scope, versioning, deletion, failure visibility and host/provider separation. These are candidate requirements, not an adopted interface contract.
+The [agent-context requirements analysis](docs/investigations/2026-12-16-agent-context-requirements.md) records provisional criteria for content classes, provenance, source references, scope, versioning, deletion, failure visibility and host/provider separation. The [provider source-reference investigation](docs/investigations/2026-12-16-provider-source-reference-semantics.md) records the remaining reference and deletion semantics. These are candidate requirements and interface hypotheses, not adopted contracts.
 
 No candidate has been installed or integrated. No interface contract has been approved.
 
@@ -54,4 +56,6 @@ No submodules have been admitted. Hermes's provider ecosystem uses independently
   - [Candidate affordance reconnaissance](docs/investigations/2026-12-16-candidate-affordance-reconnaissance.md)
   - [Harness memory-provider boundary](docs/investigations/2026-12-16-memory-provider-boundary.md)
   - [Agent-context requirements](docs/investigations/2026-12-16-agent-context-requirements.md)
-- Next bounded action: compare memory-provider candidates against the provisional agent-context requirements, without selecting or installing one.
+  - [Memory-provider comparison](docs/investigations/2026-12-16-memory-provider-comparison.md)
+  - [Provider source-reference semantics](docs/investigations/2026-12-16-provider-source-reference-semantics.md)
+- Next bounded action: reconstruct the relationship between source/knowledge records and operational context items independently of provider choice.
