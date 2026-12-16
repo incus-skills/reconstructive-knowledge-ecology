@@ -14,15 +14,21 @@
 - [x] Derive provisional requirements and interface boundary for non-authoritative agent context.
 - [x] Preliminary comparison of seven Hermes memory-provider catalogue entries.
 - [x] Inspect OpenViking resource-reference and CortexLayer page-link semantics at pinned commits.
-- [ ] Reconstruct source/knowledge-to-context relationship requirements independently of provider choice.
-- [ ] Define and validate candidate interface contracts.
+- [x] Reconstruct source-to-context lineage and provisional source identity/acquisition semantics.
+- [x] Compare Obsidian, LLM Wiki raw and Git/Git LFS persistence affordances.
+- [x] Reconstruct candidate source authority and mutation boundaries.
+- [ ] Confirm captured-source immutability rule with operator.
+- [ ] Refine source identity/registry and mutation contract after that decision.
+- [ ] Validate candidate interfaces and relationships.
 - [ ] Establish evidence and reconstruction requirements for OE₂.
 - [ ] Evaluate whether any candidate warrants a submodule.
 
 ## Current stopping point
 
-The provider comparison is recorded in [the memory-provider comparison](docs/investigations/2026-12-16-memory-provider-comparison.md). OpenViking exposes resource URIs and memory references, but revision identity and deletion propagation remain unresolved. CortexLayer uses a hosted page-linked backend, but ordinary recall returns text/snippets rather than page identifiers. Neither has demonstrated an end-to-end source/revision link to LLM Wiki.
+The source-persistence comparison and candidate authority/mutation model are recorded. The key unresolved policy is whether a captured source revision is immutable after acquisition, with changed bytes creating a new revision rather than overwriting the earlier captured representation.
+
+This decision affects source identity, LLM Wiki ingestion, Obsidian editing, Git versioning, retention and deletion. It is not silently inferred from candidate defaults.
 
 No software has been installed, no runtime integration or interoperability test has been performed, no interface contract has been approved and no submodule has been created.
 
-The next traversal is to reconstruct the relationship between source/knowledge records and operational context items independently of provider choice. See [the latest continuation trace](docs/continuation/2026-12-16-candidate-affordance-reconnaissance.md).
+See [the latest continuation trace](docs/continuation/2026-12-16-candidate-affordance-reconnaissance.md).
