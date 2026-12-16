@@ -25,3 +25,6 @@ Enter through the record appropriate to the current observer position. Read the 
 
 - [Interface perturbation matrix](../investigations/2026-12-16-interface-perturbation-matrix.md)
 - [Acquisition and evidence interface boundary](../investigations/2026-12-16-acquisition-evidence-interface-boundary.md)
+
+- [Transformation and evidence-segmentation boundary](../investigations/2026-12-16-transformation-evidence-segmentation-boundary.md)
+- [Markdown evidence-segmentation pilot](../investigations/2026-12-16-markdown-evidence-segmentation-pilot.md)
