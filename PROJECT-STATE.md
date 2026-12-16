@@ -5,7 +5,7 @@
 - Project: Reconstructive Knowledge Ecology.
 - Repository: incus-skills/reconstructive-knowledge-ecology.
 - Type: Operational Ecology.
-- State: initial establishment complete; preliminary source-level candidate investigations recorded; architecture and component selection remain under investigation.
+- State: initial establishment complete; candidate and interface-boundary investigations recorded; architecture and component selection remain under investigation.
 
 ## External anchor
 
@@ -23,13 +23,15 @@ Obsidian, LLM Wiki, Hermes and a harness memory plugin remain candidates. A reco
 
 A prior project working formulation treats the generic harness memory candidate as retrievable context and operational agent memory for Hermes, distinct from Wiki knowledge and not a complete historical archive. It should not become authoritative storage for OE source evidence. No specific provider was previously identified.
 
-Source-level investigations have now examined:
+Source-level investigations have examined:
 - Obsidian's local Markdown vault and file/plugin APIs.
-- LLM Wiki's raw-source, source-summary, generated-wiki and schema layers, including its MCP surface and source-cleanup behaviour.
+- LLM Wiki's raw-source, source-summary, generated-wiki and schema layers, including MCP operations and source-cleanup behaviour.
 - Hermes's agent/tool execution environment and memory-provider extension contract.
 - Holographic as one independent Hermes memory-provider sample, not a selected provider.
 
-The investigations distinguish source-defined capabilities from deployed behaviour, and candidate relationships from validated contracts. No candidate has been installed or integrated. No interface contract has been approved.
+The [agent-context requirements analysis](docs/investigations/2026-12-16-agent-context-requirements.md) records provisional criteria for content classes, provenance, source references, scope, versioning, deletion, failure visibility and host/provider separation. These are candidate requirements, not an adopted interface contract.
+
+No candidate has been installed or integrated. No interface contract has been approved.
 
 ## Methodological anchors
 
@@ -42,7 +44,7 @@ These are reference terrains, not templates to copy mechanically. Preserve prove
 
 ## Submodule position
 
-No submodules have been admitted. Hermes's provider ecosystem uses independently maintained plugin repositories pinned through its own human-reviewed catalogue. This is evidence that the provider can be external to the harness; it is not, by itself, a reason to vendor it as an OE submodule. See [submodule admission](docs/components/submodule-admission.md).
+No submodules have been admitted. Hermes's provider ecosystem uses independently maintained plugin repositories pinned through its own human-reviewed catalogue. This is evidence that a provider can be external to the harness; it is not, by itself, a reason to vendor it as an OE submodule. See [submodule admission](docs/components/submodule-admission.md).
 
 ## Continuation
 
@@ -51,4 +53,5 @@ No submodules have been admitted. Hermes's provider ecosystem uses independently
 - Supporting records:
   - [Candidate affordance reconnaissance](docs/investigations/2026-12-16-candidate-affordance-reconnaissance.md)
   - [Harness memory-provider boundary](docs/investigations/2026-12-16-memory-provider-boundary.md)
-- Next bounded action: derive the requirements and interface boundary for a non-authoritative agent-context mechanism, then compare provider options against those requirements.
+  - [Agent-context requirements](docs/investigations/2026-12-16-agent-context-requirements.md)
+- Next bounded action: compare memory-provider candidates against the provisional agent-context requirements, without selecting or installing one.
