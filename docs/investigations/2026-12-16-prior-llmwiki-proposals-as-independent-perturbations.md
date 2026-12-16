@@ -177,3 +177,12 @@ Do not update the source immutability policy from these documents. First map the
 - unresolved domain terms and record relationships.
 
 The next output should be an interface-perturbation matrix, not a component selection, ontology or implementation plan.
+
+
+## Repository preservation
+
+The two captured source texts are preserved separately in the working branch:
+- [PERT-LLMWIKI-01 — MFHIS_llmwiki.md](../../sources/perturbations/2026-12-16/MFHIS_llmwiki.md)
+- [PERT-LLMWIKI-02 — MFHIS_llmwiki2.md](../../sources/perturbations/2026-12-16/MFHIS_llmwiki2.md)
+
+The source files are retained as separate captures. The SHA-256 values above refer to the Library materialized bytes. The repository copies were reconstructed from complete line-ranged Library reads; no claim is made that Git's blob hash is the same as the source SHA-256. No canonical revision relationship is asserted.
