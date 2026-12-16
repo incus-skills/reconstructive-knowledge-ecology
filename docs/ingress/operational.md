@@ -50,3 +50,10 @@ Until that is answered, do not implement source replacement, re-ingestion or del
 Two earlier LLM Wiki proposals are preserved as independent perturbations. Read [the comparative reconstruction](../investigations/2026-12-16-prior-llmwiki-proposals-as-independent-perturbations.md) and, where needed, the [first source](../../sources/perturbations/2026-12-16/MFHIS_llmwiki.md) and [second source](../../sources/perturbations/2026-12-16/MFHIS_llmwiki2.md). Do not assume the second supersedes the first. Their use of OE, Tree, EOP, LPL and loci differs and must remain provenance-qualified.
 
 The next action is to map candidate capabilities onto OE₁ interface boundaries and OE₂ representation needs, without selecting components or importing a source ontology.
+
+
+## Current interface investigation
+
+The two prior LLM Wiki proposals are registered as independent perturbations. Their candidate capabilities are mapped in [the interface perturbation matrix](../investigations/2026-12-16-interface-perturbation-matrix.md). The acquisition/evidence boundary is documented in [the acquisition/evidence interface investigation](../investigations/2026-12-16-acquisition-evidence-interface-boundary.md).
+
+Next bounded action: reconstruct the transformation boundary between captured source representations and extracted evidence segments, especially source-relative location, source-specific structure, transformation provenance and partial-capture limitations. This can proceed without deciding captured-source immutability or selecting a persistence component.
