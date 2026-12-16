@@ -11,16 +11,16 @@
 - [x] Preliminary source-level candidate reconnaissance recorded.
 - [x] Investigate the Obsidian–LLM Wiki file and source-authority boundary (documentary pass).
 - [x] Investigate Hermes memory-provider host boundary and one provider implementation (documentary pass only).
-- [ ] Derive requirements and an interface boundary for non-authoritative agent context.
-- [ ] Compare memory-provider candidates against those requirements.
+- [x] Derive provisional requirements and interface boundary for non-authoritative agent context.
+- [ ] Compare memory-provider candidates against AC-01 through AC-12.
 - [ ] Identify candidate relationships and interface contracts.
 - [ ] Establish evidence and reconstruction requirements for OE₂.
 - [ ] Evaluate whether any candidate warrants a submodule.
 
 ## Current stopping point
 
-The candidate reconnaissance and two deeper documentary passes are recorded. LLM Wiki's source-summary and derivative-page model has not been validated against OE₂ reconstruction needs. Hermes's memory-provider mechanism is understood at the host-contract level; Holographic is one inspected provider sample, not a selection. The intended memory role remains context supply, not authoritative source storage or a complete historical archive.
+The agent-context requirements pass is recorded in [the provisional requirements investigation](docs/investigations/2026-12-16-agent-context-requirements.md). It distinguishes the knowledge/source environment, agent-context mechanism and harness. The criteria are not yet an adopted contract.
 
-No software has been installed, no runtime integration or interoperability test has been performed, no interface contract has been approved and no submodule has been created.
+Holographic remains one inspected provider sample. Other catalogue candidates have not been compared at implementation level. No software has been installed, no runtime integration or interoperability test has been performed, no interface contract has been approved and no submodule has been created.
 
-The next traversal is to derive the minimum requirements and interface boundary for a non-authoritative agent-context mechanism, then compare available providers. See [the latest continuation trace](docs/continuation/2026-12-16-candidate-affordance-reconnaissance.md).
+The next traversal is a source-level comparison of memory-provider candidates against AC-01 through AC-12. See [the latest continuation trace](docs/continuation/2026-12-16-candidate-affordance-reconnaissance.md).
