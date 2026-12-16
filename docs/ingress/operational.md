@@ -2,7 +2,7 @@
 
 ## Current position
 
-The initial repository foundation is established. A preliminary source-level reconnaissance of the candidate register has been recorded. The investigation is now moving from component descriptions toward the actual file, source-authority and transformation relationships through which candidate affordances might participate.
+The initial repository foundation is established. Preliminary source-level candidate investigations now cover Obsidian, LLM Wiki, Hermes and one sample Hermes memory provider. The investigation is moving from candidate descriptions toward the relationships and contracts required to preserve OE₂ without collapsing source evidence, synthesised knowledge and operational agent context.
 
 ## External anchor
 
@@ -10,31 +10,33 @@ Investigate and develop a design ecology whose component affordances, interfaces
 
 ## Observer position
 
-The present observer is investigating candidate component affordances and possible relationships from upstream source documentation and repository records. No candidate is an approved part of the OE architecture. Documentary claims are not treated as evidence of an installed or tested OE configuration.
+The present observer is reconstructing candidate affordances and source-defined behaviours from upstream documentation and implementation. No candidate is an approved part of the OE architecture. Documentary claims are not treated as evidence of an installed or tested OE configuration.
 
 ## Current reconstruction
 
 OE₁ is the design ecology. OE₂ is the information ecology arising through OE₁'s operation. Design resides in interfaces, relationships and contracts; components provide affordances. Their operation affords representation and reconstruction of OE₂.
 
-The first candidate reconnaissance identifies:
-- Obsidian's local Markdown vault and file/plugin APIs;
-- LLM Wiki's human-owned raw sources, LLM-maintained wiki, co-evolved schema and MCP interface;
+The candidate investigations identify:
+- Obsidian's local Markdown vault and file/plugin APIs.
+- LLM Wiki's human-owned raw sources, source-summary pages, generated knowledge pages, co-evolved schema and MCP interface. Its current source-summary identity and lineage behaviour require further OE-level evaluation.
 - Hermes's agent/tool execution environment and host-defined memory-provider extension contract.
+- A generic harness memory capability intended, in the prior project working formulation, to supply retrievable operational context without becoming authoritative knowledge storage or the complete historical archive.
+- Holographic as one provider sample with local-by-default fact storage and explicit fact history/provenance, not a selected implementation.
 
-These are source-defined capabilities and candidate relationship surfaces, not validated integrations or approved responsibilities. See [the reconnaissance record](../investigations/2026-12-16-candidate-affordance-reconnaissance.md).
+See [candidate affordance reconnaissance](../investigations/2026-12-16-candidate-affordance-reconnaissance.md) and [memory-provider boundary investigation](../investigations/2026-12-16-memory-provider-boundary.md).
 
 ## Next investigative movement
 
-Investigate the Obsidian–LLM Wiki file and source-authority boundary. Establish how LLM Wiki identifies, stores, updates, removes and traces raw sources and derived pages; establish what its Obsidian read-only depiction means operationally; and compare these with Obsidian's vault and plugin/file APIs. Record candidate relationship semantics and evidence gaps without approving an interface contract.
+Derive the requirements and interface boundary for a non-authoritative agent-context mechanism. Establish what context it may retain, how recalled items point back to OE₂ source/knowledge records, how human statement/confirmation and agent inference remain distinct, what scope and lifecycle are required, and what deletion/retention and failure behaviour must be visible.
 
-Do not install or connect either application merely to complete this documentary pass. Do not create submodules at this stage.
+Then compare the available memory-provider options against those requirements. Do not select a provider merely because it implements the Hermes ABC. Do not install or integrate a candidate during this requirements pass.
 
 ## Unresolved
 
 - What distinctions must remain reconstructable in OE₂, and from which observer positions?
-- What role and authority are intended for Obsidian?
-- Is LLM Wiki's source/wiki/schema ownership arrangement compatible with the reconstruction requirements?
-- Which harness memory provider is intended, and is Hermes its host?
+- Is LLM Wiki's source/wiki/schema ownership arrangement adequate for those requirements?
+- What exact provenance links must survive from source material through synthesis into operational agent context?
+- Which memory scopes, retention, correction, forgetting and export guarantees are required?
+- What authority and persistence boundaries exist between human-authored notes, source material, synthesised knowledge and operational memory?
 - Which relationships require explicit contracts, and what evidence would establish their adequacy?
-- What are the appropriate authority and persistence boundaries?
 - Does any candidate have an independent boundary that justifies a submodule?
