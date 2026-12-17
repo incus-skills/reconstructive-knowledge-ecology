@@ -86,3 +86,15 @@ The next investigative boundary is transformation from captured source represent
 The [transformation/evidence-segmentation boundary](docs/investigations/2026-12-16-transformation-evidence-segmentation-boundary.md) has been reconstructed from current candidate source evidence. LLM Wiki's inspected ingest path creates a source summary and contextual keyword query; it does not establish source-relative evidence segmentation. Its smart-ingest workflow adds LLM-generated synthesis, which must remain distinct from source extraction.
 
 The two historical proposals now form a [Markdown evidence-segmentation pilot](docs/investigations/2026-12-16-markdown-evidence-segmentation-pilot.md), with revision-bound section locators. This does not test branching or other structurally distinct source formats. The next step requires selecting an actual second-format artifact; no branching conversation export is currently registered in this investigation.
+
+
+## Alternative approach reconnaissance — 2026-12-17
+
+A preliminary GitHub survey has examined alternative LLM-Wiki/Obsidian/Hermes architectures and skills as design perturbations, not templates. The [alternative knowledge-ecology investigation](docs/investigations/2026-12-17-alternative-knowledge-ecology-approaches.md) records r0b0tlab LLM Wiki Brain, claude-obsidian and its Hermes port, hlonety's agent-neutral skill, dsh-obsidian-second-brain and ace-wiki. The investigation extracts candidate interface concerns around evidence/derived representations, transaction-mediated mutation, provenance ledgers, portable capability adapters, retrieval/evaluation, propagation and human governance. No graph ontology, LLM-Wiki pattern, component, schema or source-mutation policy has been selected. The captured-source immutability decision remains open.
+
+The current design investigation must treat component affordances as a substrate for OE₁ interface and contract design. Graphs, Markdown wikis, indexes, context packets, ledgers and agent skills are possible representations or mechanisms with different roles and authority; none defines OE₂ by default.
+
+## Current continuation
+
+- [Alternative knowledge-ecology approaches as interface-design perturbations](docs/investigations/2026-12-17-alternative-knowledge-ecology-approaches.md)
+- Next bounded action: compare the inspected approaches at the interface/contract level, then deepen selected mechanisms against their source code and tests. Do not let this work silently resolve captured-source immutability.
