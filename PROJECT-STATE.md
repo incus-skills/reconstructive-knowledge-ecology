@@ -5,7 +5,7 @@
 - Project: Reconstructive Knowledge Ecology.
 - Repository: incus-skills/reconstructive-knowledge-ecology.
 - Type: Operational Ecology.
-- State: initial establishment complete; candidate, source identity and interface-boundary investigations recorded; architecture and component selection remain under investigation.
+- State: initial establishment complete; candidate and source-boundary reconnaissance recorded; current architectural position now includes topology-aware retrieval/context construction and prospective candidate assessment. Architecture and component selection remain under investigation.
 
 ## External anchor
 
@@ -14,10 +14,26 @@ Investigate and develop a design ecology whose component affordances, interfaces
 ## Recursive distinction
 
 - **OE₁ — design ecology:** design resides in interfaces, relationships and contracts; participating components provide affordances.
-- **OE₂ — information ecology:** arises through OE₁'s operation and has its own state-space topology, load-bearing structure and cognitive trajectory.
+- **OE₂ — information ecology:** arises through OE₁'s operation and has its own accumulating state-space topology, load-bearing structure and cognitive trajectory.
 - OE₁'s component operation provides affordances for representing and reconstructing OE₂. They are recursively related, not identical.
 
-## Candidates
+The collection is expected to exceed any one context window. The context budget limits a task-specific projection, not the size of the underlying ecology.
+
+## Current reconstructive position
+
+Search identifies one or more entry points into OE₂; a result is not assumed to be a self-sufficient context. Context is assembled from seed nodes by purpose-relative traversal:
+
+- **Backward:** antecedents, source evidence, prior reasoning, dependencies and conditions.
+- **Forward:** subsequent developments, consequences, refinements, decisions and unresolved trajectories.
+- **Lateral:** related, parallel, alternative, contrasting and contradictory structures.
+
+A fixed hop count may constrain retrieval but cannot establish reconstructive sufficiency. The assembled projection must preserve provenance and disclose material omissions, inaccessible paths and unresolved gaps. Sufficiency is assessed against the task's RSR requirements.
+
+Candidate sources and processed structures are assessed against the existing topology for correspondence, novelty, independent convergence, contradiction, divergence, structural contribution and reconstructive value. Integration may be whole, partial, provisional or withheld at contribution level; source identity and provenance remain addressable. Similarity is not evidential agreement. The existing topology is an evaluative reference, not an unquestionable authority.
+
+These are current architectural positions and investigation requirements, not an adopted graph ontology, schema, storage design or component decomposition.
+
+## Candidates and prior investigations
 
 Obsidian, LLM Wiki, Hermes and a harness memory plugin remain candidates. A reconstruction foundation is recorded as a capability area under investigation, not yet a named component.
 
@@ -30,6 +46,7 @@ Source-level investigations have examined:
 - Holographic as one independent Hermes memory-provider sample, not a selected provider.
 - A preliminary comparison of seven Hermes memory-provider catalogue entries, including deeper source-reference inspection of OpenViking and CortexLayer.
 - Git/Git LFS as potential persistence/versioning affordances, not selected components.
+- Alternative LLM-Wiki/Obsidian/Hermes architectures and skills as design perturbations, not templates.
 
 The following provisional records are maintained:
 - [Agent-context requirements](docs/investigations/2026-12-16-agent-context-requirements.md)
@@ -37,8 +54,17 @@ The following provisional records are maintained:
 - [Source identity/acquisition record hypothesis](docs/investigations/2026-12-16-source-identity-record-hypothesis.md)
 - [Source persistence surfaces](docs/investigations/2026-12-16-source-persistence-surfaces.md)
 - [Source authority and mutation boundaries](docs/investigations/2026-12-16-source-authority-mutation-boundaries.md)
+- [Alternative knowledge-ecology approaches](docs/investigations/2026-12-17-alternative-knowledge-ecology-approaches.md)
 
 These are investigations and hypotheses, not adopted schemas or interface contracts. No candidate has been installed or integrated.
+
+## Practical implementation threads
+
+The project began with investigating **DeepSeek conversation export import into an Obsidian vault**. This remains outstanding and is the first practical investigation to resume. The actual export specimen must be inspected before designing a parser or asserting which structures are preserved.
+
+An **OE-owned DSH-free implementation** has not yet begun. Here DSH-free means not depending on or simply porting dsh-obsidian-second-brain. DSH remains a design perturbation, not a required runtime or canonical architecture. This is the next implementation-facing target after the DeepSeek/import boundary has been examined sufficiently to ground it.
+
+See [the adaptive outstanding investigations register](docs/investigations/2026-12-17-outstanding-investigations.md) for priorities, dependencies, acceptance evidence and supersession rules.
 
 ## Submodule position
 
@@ -53,48 +79,13 @@ No submodules have been admitted. Hermes's provider ecosystem uses independently
 
 These are reference terrains, not templates to copy mechanically. Preserve provenance and distinguish source definitions from this OE's applications.
 
-## Current operator decision
+## Unresolved operator decision
 
-Before specifying source mutation permissions or implementing a source registry, the project requires an operator decision on whether captured source revisions are immutable after acquisition. See the latest continuation trace.
+Before specifying general source mutation permissions or implementing a source registry, the project still requires an operator decision on whether captured source revisions are immutable after acquisition. Historical proposals and candidate defaults do not answer this question. Non-destructive inspection of actual exports may proceed without silently resolving it.
 
 ## Continuation
 
 - Continuation ingress: [docs/continuation/README.md](docs/continuation/README.md)
-- Latest trace: [2026-12-16 candidate affordance reconnaissance](docs/continuation/2026-12-16-candidate-affordance-reconnaissance.md)
-- Next bounded action: confirm the captured-source immutability rule, then refine the source authority/mutation contract.
-
-
-## Historical LLM Wiki perturbations
-
-Two prior proposals from the Library folder `/llmwiki` have been registered as independent source perturbations, not as a sequential revision chain:
-- [PERT-LLMWIKI-01](sources/perturbations/2026-12-16/MFHIS_llmwiki.md)
-- [PERT-LLMWIKI-02](sources/perturbations/2026-12-16/MFHIS_llmwiki2.md)
-- [Comparative perturbation reconstruction](docs/investigations/2026-12-16-prior-llmwiki-proposals-as-independent-perturbations.md)
-
-Their distinct conceptual placements and tensions are preserved. In particular, neither proposal's use of “OE” replaces the current OE₁ design ecology / OE₂ information ecology distinction. EOP remains unresolved; the source immutability policy remains an operator decision.
-
-
-## Interface perturbation work
-
-The two prior LLM Wiki proposals have been translated into an [interface perturbation matrix](docs/investigations/2026-12-16-interface-perturbation-matrix.md). The first bounded interface investigation, [acquisition and evidence boundary](docs/investigations/2026-12-16-acquisition-evidence-interface-boundary.md), reconstructs candidate affordances and candidate information to expose without selecting an owner, storage substrate or mutation policy.
-
-The next investigative boundary is transformation from captured source representations to extracted evidence segments. The captured-source immutability decision remains open and is not required to investigate what transformation provenance and source-relative location must be exposed.
-
-
-## Transformation boundary and pilot position
-
-The [transformation/evidence-segmentation boundary](docs/investigations/2026-12-16-transformation-evidence-segmentation-boundary.md) has been reconstructed from current candidate source evidence. LLM Wiki's inspected ingest path creates a source summary and contextual keyword query; it does not establish source-relative evidence segmentation. Its smart-ingest workflow adds LLM-generated synthesis, which must remain distinct from source extraction.
-
-The two historical proposals now form a [Markdown evidence-segmentation pilot](docs/investigations/2026-12-16-markdown-evidence-segmentation-pilot.md), with revision-bound section locators. This does not test branching or other structurally distinct source formats. The next step requires selecting an actual second-format artifact; no branching conversation export is currently registered in this investigation.
-
-
-## Alternative approach reconnaissance — 2026-12-17
-
-A preliminary GitHub survey has examined alternative LLM-Wiki/Obsidian/Hermes architectures and skills as design perturbations, not templates. The [alternative knowledge-ecology investigation](docs/investigations/2026-12-17-alternative-knowledge-ecology-approaches.md) records r0b0tlab LLM Wiki Brain, claude-obsidian and its Hermes port, hlonety's agent-neutral skill, dsh-obsidian-second-brain and ace-wiki. The investigation extracts candidate interface concerns around evidence/derived representations, transaction-mediated mutation, provenance ledgers, portable capability adapters, retrieval/evaluation, propagation and human governance. No graph ontology, LLM-Wiki pattern, component, schema or source-mutation policy has been selected. The captured-source immutability decision remains open.
-
-The current design investigation must treat component affordances as a substrate for OE₁ interface and contract design. Graphs, Markdown wikis, indexes, context packets, ledgers and agent skills are possible representations or mechanisms with different roles and authority; none defines OE₂ by default.
-
-## Current continuation
-
-- [Alternative knowledge-ecology approaches as interface-design perturbations](docs/investigations/2026-12-17-alternative-knowledge-ecology-approaches.md)
-- Next bounded action: compare the inspected approaches at the interface/contract level, then deepen selected mechanisms against their source code and tests. Do not let this work silently resolve captured-source immutability.
+- Latest trace: [2026-12-17 reconstructive context and investigation priorities](docs/continuation/2026-12-17-reconstructive-context-and-investigation-priorities.md)
+- Live register: [outstanding investigations and adaptive priorities](docs/investigations/2026-12-17-outstanding-investigations.md)
+- Next bounded action: resume the actual DeepSeek export acquisition/serialization inspection; do not invent an export specimen or design its parser before inspection.
