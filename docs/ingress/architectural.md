@@ -9,3 +9,8 @@ Obsidian, LLM Wiki, Hermes and a harness memory plugin are candidates only. Inve
 The parent repository owns this OE's design records. A submodule is considered only when independent authority and lifecycle, a meaningful boundary and contract, revision identity, and a concrete commit-pinning requirement are evidenced.
 
 Adopt the Canonical Diagram Policy as a reference for diagrams. Mermaid source is canonical. Diagrams must express explicit relationship semantics and be checked against an independently established intended structure.
+
+
+## Alternative approaches as design perturbations
+
+Do not infer architecture from a component list, deployment diagram, graph model or named product pattern. Investigate multiple implementations and skills for the affordances they provide and the relationships/contracts those affordances imply. Preserve differences in authority, lifecycle, representation and operational semantics. A graph, wiki, ledger, index, retrieval service, context packet or skill may be one mechanism within OE₁'s operation; none is presumed to define OE₂. See [alternative knowledge-ecology approaches](../investigations/2026-12-17-alternative-knowledge-ecology-approaches.md).
