@@ -2,7 +2,9 @@
 
 ## Current position
 
-The initial repository foundation and several source-level investigations are established. The current observer is reconstructing source identity, persistence and mutation authority before specifying the source acquisition interface or selecting a persistence substrate.
+The repository has moved from initial candidate and source-boundary reconnaissance into a broader reconstructive architecture investigation. The practical work that initiated the project—DeepSeek export import into an Obsidian vault—remains outstanding and is the first implementation-facing investigation to resume. An OE-owned DSH-free implementation has not yet begun and remains the next implementation-facing target.
+
+Use the [adaptive outstanding investigations register](../investigations/2026-12-17-outstanding-investigations.md) for current priorities, dependencies, acceptance evidence and supersession/disposition history. Use the [latest continuation trace](../continuation/2026-12-17-reconstructive-context-and-investigation-priorities.md) to recover the current observer position.
 
 ## External anchor
 
@@ -10,64 +12,44 @@ Investigate and develop a design ecology whose component affordances, interfaces
 
 ## Observer position
 
-The present observer is reconstructing candidate affordances, source-defined behaviours and authority boundaries. No candidate is an approved part of the OE architecture. Documentary claims are not treated as evidence of an installed or tested OE configuration.
+OE₁ is the design ecology. Design resides in interfaces, relationships and contracts; components provide affordances. OE₂ is the information ecology produced through OE₁'s operation. The component affordances are a substrate for representing and reconstructing OE₂; they do not prescribe a graph/node ontology, LLM Wiki or any candidate product as the default.
 
-## Current reconstruction
+The current observer is reconstructing how an accumulated information ecology can support task-relative retrieval, context construction and prospective assessment of new contributions. No candidate is an approved part of the OE architecture. Documentary claims are not treated as evidence of an installed or tested configuration.
 
-OE₁ is the design ecology. OE₂ is the information ecology arising through OE₁'s operation. Design resides in interfaces, relationships and contracts; components provide affordances. Their operation affords representation and reconstruction of OE₂.
+## Current reconstruction: retrieval and context
 
-The source investigations show that:
-- Obsidian affords local file editing and plugin-mediated access, but a vault does not itself establish immutable source revisions.
-- LLM Wiki provides raw-source collection and derived knowledge pages, but uses basename-derived summary paths and page-level source dependencies.
-- Git provides content-addressed file objects and commit snapshots for tracked files; Git LFS places large-file content outside the Git object database.
-- The source/context relationship requires identities independent of mutable paths and provider-local IDs.
-- The memory-provider role remains a non-authoritative operational context mechanism, not a source archive.
+The collection is expected to exceed any one context window. Search identifies one or more entry points into the existing topology; it does not necessarily return a self-sufficient context.
 
-See [source identity/acquisition hypothesis](../investigations/2026-12-16-source-identity-record-hypothesis.md), [source persistence surfaces](../investigations/2026-12-16-source-persistence-surfaces.md) and [source authority/mutation boundaries](../investigations/2026-12-16-source-authority-mutation-boundaries.md).
+A bounded context is assembled from seed nodes through purpose-relative traversal:
+- **Backward:** antecedents, source evidence, prior reasoning, dependencies and conditions.
+- **Forward:** subsequent developments, consequences, refinements, decisions and unresolved trajectories.
+- **Lateral:** related, parallel, alternative, contrasting and contradictory structures.
 
-## Next investigative movement
+The context budget limits the assembled projection, not the underlying ecology. Fixed hop counts may be useful constraints but do not establish reconstructive sufficiency. Context assembly must preserve provenance and expose material omissions, inaccessible paths and unresolved gaps. Sufficiency is assessed against the task's RSR requirements.
 
-A source authority/mutation model has been reconstructed, but one operator decision is necessary before refining its contract or implementing a source registry:
+## Current reconstruction: candidate additions
 
-**Should captured source revisions be immutable after acquisition, with any changed bytes creating a new revision while the earlier captured representation remains addressable, rather than allowing in-place overwrite?**
+Candidate sources and processed structures are compared against the existing topology for correspondence, novelty, independent convergence, contradiction, divergence, structural contribution and reconstructive value.
 
-Until that is answered, do not implement source replacement, re-ingestion or deletion policy. Continue to preserve the candidate model as provisional.
+Integration need not be source-level or all-or-nothing. Contributions may be included wholly or partially, retained provisionally, or not integrated, while source identity and provenance remain addressable. Similarity is not evidential agreement; the existing topology is a comparison surface, not an unquestionable authority.
 
-## Unresolved
+## Practical threads
 
-- Which source classes require byte-preserving snapshots?
-- What constitutes stable source identity and revision identity?
-- Who may acquire, edit, re-ingest, supersede, move or delete each representation?
-- What retention and deletion policy applies across Obsidian, LLM Wiki raw, Git, LFS/object storage, Wiki pages and agent memory?
-- Which source persistence surface, if any, should be authoritative for acquired bytes?
-- What exact provenance links must survive from source material through reconstruction, synthesis and operational context?
-- Which relationships require explicit contracts, and what evidence would establish their adequacy?
-- Does any candidate have an independent boundary that justifies a submodule?
+- **DeepSeek → Obsidian:** first practical investigation to resume. Inspect an actual export specimen and its serialization before designing import/parser behaviour or claiming which relationships are preserved.
+- **OE-owned DSH-free implementation:** not yet begun. DSH-free means not depending on or simply porting dsh-obsidian-second-brain; DSH is a design perturbation, not a required runtime.
+- **Source-format distinctions:** flattened session transcripts, scientific papers and provider-native exports remain distinct source terrains and processing concerns.
 
+## Unresolved governance
 
-## Historical perturbations now available
+The captured-source immutability rule remains an operator decision. Do not infer it from candidate defaults or historical proposals. Non-destructive inspection of a source specimen can proceed without resolving the general overwrite/re-ingestion/deletion policy.
 
-Two earlier LLM Wiki proposals are preserved as independent perturbations. Read [the comparative reconstruction](../investigations/2026-12-16-prior-llmwiki-proposals-as-independent-perturbations.md) and, where needed, the [first source](../../sources/perturbations/2026-12-16/MFHIS_llmwiki.md) and [second source](../../sources/perturbations/2026-12-16/MFHIS_llmwiki2.md). Do not assume the second supersedes the first. Their use of OE, Tree, EOP, LPL and loci differs and must remain provenance-qualified.
+Other unresolved matters include stable source/revision identity, custody and editorial authority, source-relative evidence location, retrieval/traversal semantics, context sufficiency, candidate integration governance, and evaluation.
 
-The next action is to map candidate capabilities onto OE₁ interface boundaries and OE₂ representation needs, without selecting components or importing a source ontology.
+## Related records
 
-
-## Current interface investigation
-
-The two prior LLM Wiki proposals are registered as independent perturbations. Their candidate capabilities are mapped in [the interface perturbation matrix](../investigations/2026-12-16-interface-perturbation-matrix.md). The acquisition/evidence boundary is documented in [the acquisition/evidence interface investigation](../investigations/2026-12-16-acquisition-evidence-interface-boundary.md).
-
-Next bounded action: reconstruct the transformation boundary between captured source representations and extracted evidence segments, especially source-relative location, source-specific structure, transformation provenance and partial-capture limitations. This can proceed without deciding captured-source immutability or selecting a persistence component.
-
-
-## Transformation and segmentation position
-
-The [transformation/evidence-segmentation boundary](../investigations/2026-12-16-transformation-evidence-segmentation-boundary.md) records that the inspected LLM Wiki ingestion path is not a source-aware segmentation pipeline. The two prior proposals have been used for a [Markdown evidence-segmentation pilot](../investigations/2026-12-16-markdown-evidence-segmentation-pilot.md), with section locators tied to the repository blob revisions.
-
-A second pilot should use a materially different source-native structure. A branching conversation export is a candidate, but no such artifact is currently registered in the investigated source set. Operator input is needed to identify the next actual source format/artifact; do not manufacture a branching structure from Markdown.
-
-
-## Alternative approach reconnaissance — 2026-12-17
-
-The user clarified that component affordances are a substrate for the informational OE, not a commitment to graph/node representation or default LLM-Wiki. A preliminary GitHub survey is recorded in [alternative knowledge-ecology approaches](../investigations/2026-12-17-alternative-knowledge-ecology-approaches.md). It treats existing architectures and skills as design perturbations whose direct affordances can inform OE₁ interfaces, relationships and contracts. It does not adopt their ontologies or select components.
-
-The first sample exposes candidate patterns for layered evidence/knowledge/index representations; transaction-mediated mutation and concurrency control; separate source and claim provenance; portable capability adapters; retrieval/context evaluation; and bounded propagation with human governance. The next action is comparative interface/contract reconstruction followed by deeper implementation inspection of selected patterns. The source-format investigations remain distinct terrain concerns. The captured-source immutability decision remains open.
+- [Outstanding investigations](../investigations/2026-12-17-outstanding-investigations.md)
+- [Alternative knowledge-ecology approaches](../investigations/2026-12-17-alternative-knowledge-ecology-approaches.md)
+- [Source identity/acquisition hypothesis](../investigations/2026-12-16-source-identity-record-hypothesis.md)
+- [Source authority and mutation boundaries](../investigations/2026-12-16-source-authority-mutation-boundaries.md)
+- [Transformation/evidence-segmentation boundary](../investigations/2026-12-16-transformation-evidence-segmentation-boundary.md)
+- [Markdown evidence-segmentation pilot](../investigations/2026-12-16-markdown-evidence-segmentation-pilot.md)
