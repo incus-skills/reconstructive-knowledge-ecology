@@ -195,3 +195,14 @@ Reconstruct the transformation boundary between captured source representations 
 A second pilot must use an actual source with materially different native structure. A branching conversation export would test branch/turn/parent relationships, while Git history would test file revision/change lineage. The current investigated source set contains no registered branching conversation export, and no source should be fabricated from the linear Markdown pilot.
 
 **Which actual source format should be the second pilot?** If a branching conversation export is available, it is the most direct test of the interactional reconstruction concerns raised by PERT-LLMWIKI-01. The captured-source immutability decision remains separately unresolved; this pilot choice does not decide it.
+
+
+## Observer correction and new investigation — 2026-12-17
+
+The user clarified that the participating components' affordances are a substrate for the informational OE, not a prescription to use graph/node representation or the default LLM-Wiki pattern. The investigation must examine alternative projects and skills both for direct affordances and for the design implications they expose in OE₁ interfaces, relationships and contracts.
+
+This corrects the previous next-step framing that treated selection of a second source-format pilot as the sole next action. Existing source terrains remain distinct: flattened session transcripts investigated through session-thread-mining; scientific papers investigated through cross-terrain-structural-chunking; and provider exports discussed as a separate serialization/acquisition concern. These do not collapse into one generic ingestion terrain.
+
+A preliminary GitHub survey and documentary inspection is recorded in [alternative knowledge-ecology approaches](../investigations/2026-12-17-alternative-knowledge-ecology-approaches.md). The sample includes r0b0tlab LLM Wiki Brain, claude-obsidian and its Hermes port, hlonety's portable skill, dsh-obsidian-second-brain and ace-wiki. These are design perturbations, not selected components. The next action is to compare their interface and contract implications, then inspect selected implementation mechanisms and tests.
+
+The earlier second-source-format pilot remains a valid later investigation, but provider-export parsing is not presumed to be the immediate next step. The source immutability decision remains separately unresolved and has not been answered by this work.
