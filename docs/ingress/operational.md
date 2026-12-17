@@ -64,3 +64,10 @@ Next bounded action: reconstruct the transformation boundary between captured so
 The [transformation/evidence-segmentation boundary](../investigations/2026-12-16-transformation-evidence-segmentation-boundary.md) records that the inspected LLM Wiki ingestion path is not a source-aware segmentation pipeline. The two prior proposals have been used for a [Markdown evidence-segmentation pilot](../investigations/2026-12-16-markdown-evidence-segmentation-pilot.md), with section locators tied to the repository blob revisions.
 
 A second pilot should use a materially different source-native structure. A branching conversation export is a candidate, but no such artifact is currently registered in the investigated source set. Operator input is needed to identify the next actual source format/artifact; do not manufacture a branching structure from Markdown.
+
+
+## Alternative approach reconnaissance — 2026-12-17
+
+The user clarified that component affordances are a substrate for the informational OE, not a commitment to graph/node representation or default LLM-Wiki. A preliminary GitHub survey is recorded in [alternative knowledge-ecology approaches](../investigations/2026-12-17-alternative-knowledge-ecology-approaches.md). It treats existing architectures and skills as design perturbations whose direct affordances can inform OE₁ interfaces, relationships and contracts. It does not adopt their ontologies or select components.
+
+The first sample exposes candidate patterns for layered evidence/knowledge/index representations; transaction-mediated mutation and concurrency control; separate source and claim provenance; portable capability adapters; retrieval/context evaluation; and bounded propagation with human governance. The next action is comparative interface/contract reconstruction followed by deeper implementation inspection of selected patterns. The source-format investigations remain distinct terrain concerns. The captured-source immutability decision remains open.
