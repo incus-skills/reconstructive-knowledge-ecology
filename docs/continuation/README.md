@@ -28,3 +28,5 @@ Enter through the record appropriate to the current observer position. Read the 
 
 - [Transformation and evidence-segmentation boundary](../investigations/2026-12-16-transformation-evidence-segmentation-boundary.md)
 - [Markdown evidence-segmentation pilot](../investigations/2026-12-16-markdown-evidence-segmentation-pilot.md)
+
+- [Alternative knowledge-ecology approaches as interface-design perturbations](../investigations/2026-12-17-alternative-knowledge-ecology-approaches.md)
