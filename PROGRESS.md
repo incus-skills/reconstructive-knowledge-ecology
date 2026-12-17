@@ -43,3 +43,18 @@ See [the latest continuation trace](docs/continuation/2026-12-16-candidate-affor
 - [x] Reconstruct the transformation boundary between captured source representations and extracted evidence segments.
 - [x] Establish a Markdown evidence-segmentation pilot using the two independent historical perturbations.
 - [ ] Select and inspect a second source-format pilot with materially different native structure.
+
+
+## Alternative approach reconnaissance — 2026-12-17
+
+- [x] Search GitHub for related LLM-Wiki / Obsidian / Hermes projects and skills.
+- [x] Inspect the r0b0tlab LLM Wiki Brain architecture and README.
+- [x] Inspect claude-obsidian's transaction, provenance and ingest skill contracts.
+- [x] Inspect a Hermes-native claude-obsidian port and its stated adaptation scope.
+- [x] Inspect agent-neutral LLM-Wiki/Obsidian skills and ace-wiki's capability/ingest/lint model.
+- [x] Record candidate interface implications and preserve non-decisions.
+- [ ] Build a comparative interface/contract matrix across the approaches.
+- [ ] Deepen selected mechanisms against implementation and tests.
+- [ ] Reconcile alternative patterns with existing OE acquisition, transformation, source-authority and agent-context investigations.
+
+This documentary pass did not install, execute or validate any candidate. The captured-source immutability operator decision remains unresolved.
