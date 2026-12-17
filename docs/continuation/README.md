@@ -4,10 +4,17 @@ Continuation records preserve the current observer position, the evidence traver
 
 ## Latest continuation
 
-- [2026-12-16 — candidate affordance reconnaissance](2026-12-16-candidate-affordance-reconnaissance.md)
+- [2026-12-17 — reconstructive context and investigation priorities](2026-12-17-reconstructive-context-and-investigation-priorities.md)
+
+## Live investigation register
+
+- [Outstanding investigations and adaptive priorities](../investigations/2026-12-17-outstanding-investigations.md)
+
+The register is deliberately adaptive. Entries may be continued, narrowed, split, deferred, superseded, merged or closed as earlier findings change scope. Superseded entries retain their provenance, disposition rationale and successor links.
 
 ## Related investigation records
 
+- [Alternative knowledge-ecology approaches as interface-design perturbations](../investigations/2026-12-17-alternative-knowledge-ecology-approaches.md)
 - [Candidate affordance reconnaissance](../investigations/2026-12-16-candidate-affordance-reconnaissance.md)
 - [Harness memory-provider boundary](../investigations/2026-12-16-memory-provider-boundary.md)
 - [Agent-context requirements](../investigations/2026-12-16-agent-context-requirements.md)
@@ -18,15 +25,10 @@ Continuation records preserve the current observer position, the evidence traver
 - [Source identity/acquisition record hypothesis](../investigations/2026-12-16-source-identity-record-hypothesis.md)
 - [Source persistence surfaces](../investigations/2026-12-16-source-persistence-surfaces.md)
 - [Source authority and mutation boundaries](../investigations/2026-12-16-source-authority-mutation-boundaries.md)
-
-Enter through the record appropriate to the current observer position. Read the referenced source records when a claim or decision depends on them.
-
 - [Prior LLM Wiki proposals as independent perturbations](../investigations/2026-12-16-prior-llmwiki-proposals-as-independent-perturbations.md)
-
 - [Interface perturbation matrix](../investigations/2026-12-16-interface-perturbation-matrix.md)
 - [Acquisition and evidence interface boundary](../investigations/2026-12-16-acquisition-evidence-interface-boundary.md)
-
 - [Transformation and evidence-segmentation boundary](../investigations/2026-12-16-transformation-evidence-segmentation-boundary.md)
 - [Markdown evidence-segmentation pilot](../investigations/2026-12-16-markdown-evidence-segmentation-pilot.md)
 
-- [Alternative knowledge-ecology approaches as interface-design perturbations](../investigations/2026-12-17-alternative-knowledge-ecology-approaches.md)
+Enter through the record appropriate to the current observer position. Read referenced source records when a claim or decision depends on them.
