@@ -13,6 +13,10 @@ Two recursive levels are foundational:
 
 OE₁ provides affordances through which OE₂ can be represented and reconstructed sufficiently to support continued AI inference. These ecologies are recursively related but must not be collapsed into one another.
 
+## Textual and cognitive structure
+
+A foundational working distinction is that **RAG provides textual structure, while A/B/C ingestion provides a pathway to cognitive-structure reconstruction**. The goal is a cognitive structure that produces an inferable continuing cognitive trajectory. RAG and cognitive structure are complementary: retrieval makes textual evidence discoverable; cognitive reconstruction preserves and makes inferable the relationships and trajectory needed to interpret it. See [Textual and cognitive structure](docs/architecture/textual-and-cognitive-structure.md).
+
 ## Candidate components
 
 Obsidian (note-taking), LLM Wiki, Hermes (agentic harness) and a harness memory plugin are candidates under investigation, not approved architecture. Reconstruction and interoperability capabilities are also under investigation. No component is presumed indispensable, and no submodule boundary is established by this list.
