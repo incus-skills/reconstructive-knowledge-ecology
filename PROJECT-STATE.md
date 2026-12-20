@@ -17,6 +17,12 @@ Investigate and develop a design ecology whose component affordances, interfaces
 - **OE₂ — information ecology:** arises through OE₁'s operation and has its own state-space topology, load-bearing structure and cognitive trajectory.
 - OE₁'s component operation provides affordances for representing and reconstructing OE₂. They are recursively related, not identical.
 
+## Textual and cognitive structure
+
+The project distinguishes **textual structure** from **cognitive structure**. RAG provides textual structure: it organises, indexes, retrieves, ranks and synthesises textual evidence. The A/B/C approach (turn-by-turn transcript representation, purposeful chunking, and C-agent ingestion) is the pathway being investigated for cognitive-structure reconstruction. Its goal is a cognitive structure that produces an inferable continuing cognitive trajectory.
+
+These structures are complementary. RAG makes evidence discoverable; cognitive structure makes the relationships and trajectory available for continued inference. Retrieved associations must not automatically be treated as established cognitive relationships, and generated synthesis must remain distinguishable from source evidence. See docs/architecture/textual-and-cognitive-structure.md.
+
 ## Candidates and reference approaches
 
 Obsidian, LLM Wiki, Hermes and a harness memory plugin are candidates. Their actual affordances, constraints, interfaces and contractual relationships have not been established.
