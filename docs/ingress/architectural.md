@@ -4,6 +4,18 @@ The design is in the interfaces between components and in the relationships and 
 
 OE₁ is the design ecology. OE₂ is the information ecology arising through OE₁'s operation. OE₁'s component operation provides affordances to represent and reconstruct OE₂. Do not collapse these levels.
 
+## Textual and cognitive structure
+
+The project distinguishes **textual structure** from **cognitive structure**:
+
+- RAG provides textual structure through segmentation, indexing, retrieval, ranking and synthesis over textual material.
+- A/B/C ingestion is the pathway being investigated for cognitive-structure reconstruction: A represents turn-by-turn flattened transcripts, B applies purposeful chunking, and C-agent ingestion reconstructs a continuing cognitive context.
+- The goal is a cognitive structure that produces an inferable continuing cognitive trajectory.
+
+RAG and cognitive structure are complementary. RAG makes textual evidence discoverable; cognitive reconstruction preserves relationships and trajectory needed to interpret evidence and continue inference. A retrieved association is not automatically an established cognitive relationship. Agent-generated synthesis is not source evidence.
+
+See [Textual and cognitive structure](../architecture/textual-and-cognitive-structure.md) for the working distinction and provenance requirements.
+
 Obsidian, LLM Wiki, Hermes and a harness memory plugin are candidates only. Investigate their actual affordances and constraints before defining relationships and contracts.
 
 The parent repository owns this OE's design records. A submodule is considered only when independent authority and lifecycle, a meaningful boundary and contract, revision identity, and a concrete commit-pinning requirement are evidenced.
