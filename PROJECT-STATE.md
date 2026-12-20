@@ -17,9 +17,13 @@ Investigate and develop a design ecology whose component affordances, interfaces
 - **OE₂ — information ecology:** arises through OE₁'s operation and has its own state-space topology, load-bearing structure and cognitive trajectory.
 - OE₁'s component operation provides affordances for representing and reconstructing OE₂. They are recursively related, not identical.
 
-## Candidates
+## Candidates and reference approaches
 
-Obsidian, LLM Wiki, Hermes and a harness memory plugin are candidates. Their actual affordances, constraints, interfaces and contractual relationships have not been established. No submodules have been admitted.
+Obsidian, LLM Wiki, Hermes and a harness memory plugin are candidates. Their actual affordances, constraints, interfaces and contractual relationships have not been established.
+
+The dsh-obsidian-export and simwai/perplexity-ai-export repositories are recorded as reference approaches to conversation/session extraction and Markdown externalisation. They are not adopted dependencies or approved components. The Perplexity source review is recorded in docs/investigations/source-ingestion/perplexity-history-export.md.
+
+No submodules have been admitted.
 
 ## Methodological anchors
 
