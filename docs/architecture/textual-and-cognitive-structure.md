@@ -2,66 +2,65 @@
 
 ## Working distinction
 
-**RAG provides textual structure. A/B chunking and C-agent ingestion provide a pathway to cognitive structure.**
+**RAG provides textual structure. The A/B transcript and C-agent ingestion provide a pathway to cognitive-structure reconstruction.**
 
-This is a foundational working distinction for the OE. It is not a claim that RAG has no cognitive value, nor that chunking alone produces cognitive structure. It distinguishes the organisation and retrieval of textual material from the reconstruction of a continuing, inferable cognitive trajectory.
+This distinction separates organisation and retrieval of textual material from an independent agent's reconstruction of an inferable cognitive trajectory through engagement with that material.
 
 ## Textual structure: RAG
 
-RAG organises a collection of textual material so that relevant passages can be found, ranked, assembled and supplied to inference.
+RAG organises a collection of textual material so relevant passages can be found, ranked, assembled and supplied to inference. Mechanisms may include segmentation, lexical indexes, semantic embeddings, hybrid retrieval, query expansion, ranking fusion, cross-encoder reranking, fact extraction and cited synthesis.
 
-Its mechanisms may include:
-- segmentation and chunking;
-- lexical indexes and semantic embeddings;
-- hybrid retrieval;
-- query expansion such as HyDE;
-- ranking fusion and cross-encoder reranking;
-- fact extraction and synthesis with source citations.
+These mechanisms provide addressability and query-dependent relationships across textual material. They can make inference substantially more effective by finding relevant evidence across large collections. However, retrieval relevance and textual proximity do not, by themselves, reconstruct a cognitive trajectory. RAG output is a derived retrieval or synthesis product and must remain traceable to its sources.
 
-These mechanisms provide addressability and query-dependent relationships across textual material. They can make inference substantially more effective by finding relevant evidence across large collections.
+## A/B: the source transcript
 
-However, retrieval relevance and textual proximity do not, by themselves, reconstruct the cognitive trajectory that produced the material. RAG output is a derived retrieval or synthesis product and must remain traceable to its sources.
+A and B identify the two sides of each turn in the flattened, turn-by-turn transcript:
 
-## Cognitive structure: A/B/C
+- **A = question** (the user/human contribution).
+- **B = answer** (the responding assistant contribution).
 
-The project's working A/B/C approach has a different objective:
+The transcript is represented as an ordered sequence of A/B turns. Flattening is an external representation of the session; it must retain turn order and, where available, source/session identity and provenance. It should not be mistaken for a complete representation of the cognitive structure that may be reconstructed from it.
 
-- **A:** turn-by-turn flattened transcripts, retaining the conversation as a sequential source record as far as the export permits.
-- **B:** chunking strategies applied to A, with the purpose of preserving or exposing meaningful conversational and conceptual organisation rather than merely creating retrieval-sized passages.
-- **C:** ingestion by an agent that reconstructs and maintains a sufficiently meaningful cognitive structure for continued inference.
+The transcript is subsequently divided into chunks for ingestion. Chunking is a means of presenting the transcript to the C agent within workable contextual units. Chunk boundaries and sequence must preserve enough continuity and lineage to reconnect each chunk to the original turn-by-turn record. Chunking alone does not produce cognitive structure.
 
-The intended result is a **cognitive structure that produces an inferable continuing cognitive trajectory**.
+## C: independent agent and observer position
 
-That trajectory is not an assertion of access to an inaccessible internal model state. It is a reconstructable representation grounded in observable interaction records: propositions, questions, challenges, revisions, dependencies, context shifts, unresolved tensions, decisions, provenance and the relations among them.
+**C is an independent agent session** that ingests the A/B transcript in chunked form. It is not simply another stage of transcript formatting, nor merely a retrieval operation.
 
-Chunking is not itself cognitive reconstruction. B provides a structured input and affordances; C performs the agentic ingestion and reconstruction work. The actual A/B schemas and C-agent operations remain to be specified and tested.
+C occupies a distinct observer position relative to the original A/B interaction. Through its own responses to the ingested material, C builds a new cognitive structure and establishes an **inferred cognitive trajectory** across the source interaction.
 
-## Complementarity
+The trajectory is therefore an inferential reconstruction made from C's distinct observer position. It is not the original participants' inaccessible internal cognitive state, and it must not be presented as an unmediated record of what they thought. C's observations, interpretations, associations, uncertainties and evolving understanding belong to C's own session and must remain distinguishable from the A/B source transcript.
 
-Textual and cognitive structures are complementary, not competing alternatives.
+The intended result is a cognitive structure that makes a continuing cognitive trajectory inferable and supports further AI inference. The C session is itself a developing record: its successive responses build and revise the reconstruction as additional transcript chunks are ingested. Continuity across C responses is therefore part of the structure to preserve, not incidental chat output.
+
+## Complementarity of RAG and cognitive reconstruction
+
+Textual and cognitive structures are complementary, not competing alternatives:
 
 - RAG makes textual evidence discoverable across the collection.
-- Cognitive structure preserves and reconstructs the relationships and trajectory needed to interpret that evidence in context.
-- RAG can retrieve evidence that informs cognitive reconstruction.
-- Cognitive structure can guide, constrain and contextualise retrieval.
-- Combined, they can make inference more effective than either textual retrieval or cognitive reconstruction operating alone.
+- A/B preserves the question/answer turn sequence of the source interaction.
+- Chunking presents that sequence to C while retaining source lineage and continuity.
+- C's independent observer position produces a new, explicit, inferential cognitive structure and trajectory.
+- RAG can retrieve evidence that informs C's reconstruction; the reconstructed trajectory can in turn guide, contextualise and constrain retrieval.
 
-Neither should silently overwrite the other. Retrieved associations are not automatically established cognitive relationships; agent-generated interpretations are not source evidence.
+Their combination can make inference more effective than either textual retrieval or cognitive reconstruction operating alone. Neither should silently overwrite the other. Retrieved associations are not automatically established cognitive relationships; C's inferences are not source evidence; and C's trajectory must not be conflated with the original A/B participants' cognitive states.
 
 ## Evidence and provenance requirements
 
 Maintain traceability between:
 1. original provider records and acquisition conditions;
-2. A transcript representations;
-3. B chunking outputs and their boundaries/lineage;
-4. C-agent ingestion events and transformations;
-5. reconstructed cognitive structures and their supporting evidence;
+2. A/B question-and-answer turns in the flattened transcript;
+3. chunk boundaries, ordering and source-turn lineage;
+4. C-agent session identity, observer position, ingestion sequence and responses;
+5. the evolving cognitive structure and inferred trajectory produced by C;
 6. RAG indexes, retrieved passages, rankings and generated synthesis.
 
-Preserve uncertainty, contradictory evidence, revisions and unresolved questions. Do not flatten a trajectory into a set of decontextualised facts.
+Preserve uncertainty, contradictory evidence, revisions, unresolved questions and the distinction between source statements and C's interpretations. Do not flatten C's evolving reconstruction into decontextualised facts.
 
 ## Provisional formulation
 
-**RAG = textual structure. A/B/C = cognitive-structure reconstruction. Cognitive structure produces an inferable continuing cognitive trajectory. RAG and cognitive structure together provide complementary affordances for more effective continued inference.**
+**RAG = textual structure. A/B = question/answer source transcript. C = independent agent ingestion from a distinct observer position, whose responses build a new cognitive structure and establish an inferred cognitive trajectory.**
 
-This is a project-level working distinction to be investigated and refined through source comparisons and operational trials, not yet a validated implementation contract.
+The goal is a cognitive structure that produces an inferable continuing cognitive trajectory. RAG and C's cognitive reconstruction provide complementary affordances for more effective continued inference.
+
+This is a project-level working distinction to be investigated and refined through operational trials, not yet a validated implementation contract.
