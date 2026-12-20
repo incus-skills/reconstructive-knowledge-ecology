@@ -15,8 +15,9 @@ Before making changes or continuing an investigation:
 - OE₁ is the design ecology; OE₂ is the information ecology produced through OE₁'s operation.
 - Design resides in interfaces, relationships and contracts; components provide affordances.
 - OE₁'s component operation affords representation and reconstruction of OE₂. Do not collapse the two levels.
-- **RAG provides textual structure; A/B/C ingestion is the pathway to cognitive-structure reconstruction.** The goal is a cognitive structure that produces an inferable continuing cognitive trajectory.
-- RAG retrieval, source evidence, cognitive reconstruction, interpretation, human-authored notes, synthesised knowledge and operational agent memory are distinct. Retrieval relevance is not proof of a cognitive relationship.
+- **RAG provides textual structure. A/B is the question/answer turn sequence in the flattened source transcript. C is an independent agent session that ingests the chunked transcript from a distinct observer position; its responses build a new cognitive structure and establish an inferred cognitive trajectory.**
+- The goal is a cognitive structure that produces an inferable continuing cognitive trajectory. Do not conflate C's inferred trajectory with the inaccessible internal cognitive states of the original A/B participants.
+- Preserve the distinction between source A/B turns, chunking and lineage, C's observer position and responses, C's evolving reconstruction, RAG retrieval, and generated synthesis. Retrieval relevance is not proof of a cognitive relationship; C's inference is not source evidence.
 - Preserve provenance, observer position, rejected alternatives, unresolved questions and reconstruction pathways. Do not flatten traces into conclusions.
 - Candidate components and responsibilities remain provisional until investigated.
 
