@@ -19,9 +19,15 @@ Investigate and develop a design ecology whose component affordances, interfaces
 
 ## Textual and cognitive structure
 
-The project distinguishes **textual structure** from **cognitive structure**. RAG provides textual structure: it organises, indexes, retrieves, ranks and synthesises textual evidence. The A/B/C approach (turn-by-turn transcript representation, purposeful chunking, and C-agent ingestion) is the pathway being investigated for cognitive-structure reconstruction. Its goal is a cognitive structure that produces an inferable continuing cognitive trajectory.
+The project distinguishes textual structure from cognitive structure.
 
-These structures are complementary. RAG makes evidence discoverable; cognitive structure makes the relationships and trajectory available for continued inference. Retrieved associations must not automatically be treated as established cognitive relationships, and generated synthesis must remain distinguishable from source evidence. See docs/architecture/textual-and-cognitive-structure.md.
+- **RAG provides textual structure:** it organises, indexes, retrieves, ranks and synthesises textual evidence.
+- **A/B is the source transcript:** A is the question and B is the answer in each turn of a flattened, turn-by-turn transcript.
+- **C is an independent agent session:** it ingests the A/B transcript in chunked form from a distinct observer position. Through its own successive responses, C builds a new cognitive structure and establishes an inferred cognitive trajectory.
+
+The goal is a cognitive structure that produces an inferable continuing cognitive trajectory. C's reconstruction is an inference from its observer position, not an unmediated record of the original participants' internal cognitive states. Preserve the A/B source, chunk lineage, C session and evolving C responses as distinct but related records.
+
+RAG and C's cognitive reconstruction are complementary. RAG makes textual evidence discoverable; C builds an inferential structure that makes relationships and trajectory available for continued inference. Retrieved associations are not automatically established cognitive relationships, and C's interpretations must remain distinguishable from source evidence. See docs/architecture/textual-and-cognitive-structure.md.
 
 ## Candidates and reference approaches
 
