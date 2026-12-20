@@ -6,13 +6,16 @@ OE₁ is the design ecology. OE₂ is the information ecology arising through OE
 
 ## Textual and cognitive structure
 
-The project distinguishes **textual structure** from **cognitive structure**:
+The project distinguishes textual structure from cognitive structure:
 
-- RAG provides textual structure through segmentation, indexing, retrieval, ranking and synthesis over textual material.
-- A/B/C ingestion is the pathway being investigated for cognitive-structure reconstruction: A represents turn-by-turn flattened transcripts, B applies purposeful chunking, and C-agent ingestion reconstructs a continuing cognitive context.
+- **RAG provides textual structure** through segmentation, indexing, retrieval, ranking and synthesis over textual material.
+- **A/B is the source transcript:** A is the question and B is the answer in each turn of a flattened, turn-by-turn transcript.
+- **C is an independent agent session** that ingests the A/B transcript in chunked form from a distinct observer position. Through its own successive responses, C builds a new cognitive structure and establishes an inferred cognitive trajectory.
 - The goal is a cognitive structure that produces an inferable continuing cognitive trajectory.
 
-RAG and cognitive structure are complementary. RAG makes textual evidence discoverable; cognitive reconstruction preserves relationships and trajectory needed to interpret evidence and continue inference. A retrieved association is not automatically an established cognitive relationship. Agent-generated synthesis is not source evidence.
+C's trajectory is an inferential reconstruction, not an unmediated record of the original participants' internal cognitive states. Preserve the A/B source, chunk lineage, C session and evolving C responses as distinct but related records.
+
+RAG and C's cognitive reconstruction are complementary. RAG makes textual evidence discoverable; C reconstructs relationships and trajectory that make evidence inferable in a continuing context. A retrieved association is not automatically an established cognitive relationship. C's inference is not source evidence.
 
 See [Textual and cognitive structure](../architecture/textual-and-cognitive-structure.md) for the working distinction and provenance requirements.
 
