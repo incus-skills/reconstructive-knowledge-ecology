@@ -15,7 +15,9 @@ OE₁ provides affordances through which OE₂ can be represented and reconstruc
 
 ## Textual and cognitive structure
 
-A foundational working distinction is that **RAG provides textual structure, while A/B/C ingestion provides a pathway to cognitive-structure reconstruction**. The goal is a cognitive structure that produces an inferable continuing cognitive trajectory. RAG and cognitive structure are complementary: retrieval makes textual evidence discoverable; cognitive reconstruction preserves and makes inferable the relationships and trajectory needed to interpret it. See [Textual and cognitive structure](docs/architecture/textual-and-cognitive-structure.md).
+A foundational working distinction is that **RAG provides textual structure**, while **C-agent ingestion provides a pathway to cognitive-structure reconstruction**. A/B denotes the question/answer turns in a flattened source transcript: A is the question, B the answer. C is an independent agent session that ingests the transcript in chunked form from a distinct observer position. Through its own successive responses, C builds a new cognitive structure and establishes an inferred cognitive trajectory.
+
+The goal is a cognitive structure that produces an inferable continuing cognitive trajectory. RAG and C's reconstruction are complementary: retrieval makes textual evidence discoverable; cognitive reconstruction makes relationships and trajectory available for continued inference. See [Textual and cognitive structure](docs/architecture/textual-and-cognitive-structure.md).
 
 ## Candidate components
 
