@@ -1,5 +1,10 @@
 # Continuation ingress
 
+## Latest continuation
+
+- [2026-12-21 — Tree Reconstruction Lab repository access](2026-12-21-tree-reconstruction-lab-repository-access.md)
+
+
 Continuation records preserve the current observer position, the evidence traversed, bounded actions, decisions, unresolved questions and the next adequate investigative movement. They are traces, not summaries that replace the underlying investigation records.
 
 ## Latest continuation
