@@ -63,7 +63,7 @@ The Tree Reconstruction Lab title identifies a conversation specimen, not a new 
 
 1. Obtain or inspect the actual Tree Reconstruction Lab repository artifacts (Markdown, Mermaid diagrams, methodology, experiments and provenance/history). The ZIP currently supplies only a directory listing and Git-operation transcript.
 2. Compare those repository artifacts with the in-session reconstruction and the provider-native graph/derived adapter index without collapsing them.
-3. Complete a side-by-side comparison of the two Markdown segmentation approaches, retaining separate locators and transformation lineage.
+3. Compare PERT-LLMWIKI-01 and PERT-LLMWIKI-02 as distinct Markdown source perturbations, retaining their conceptual differences and separate locators. The current pilot applies the same heading-path/line-range locator strategy to both; no separate segmentation algorithms have yet been evidenced.
 4. Identify an actual scientific paper specimen and formulate a reconstruction question requiring more than one convenient paragraph.
 5. Continue to ChatGPT export inspection when a real specimen is available.
 6. Reassess common capabilities and lineage contracts only after the matrix has been tested against these terrains.
