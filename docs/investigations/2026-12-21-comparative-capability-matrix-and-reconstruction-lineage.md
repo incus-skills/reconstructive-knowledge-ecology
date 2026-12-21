@@ -2,7 +2,7 @@
 
 ## Status and purpose
 
-- **Status:** Initial evidence map with a targeted Tree Reconstruction Lab repository snapshot inspection; incomplete and explicitly provisional.
+- **Status:** Initial evidence map based on the DeepSeek v3 adapter/archive and independent Markdown perturbations; incomplete and explicitly provisional. No external project repository is in scope.
 - **Investigation:** OI-02 — cross-terrain architecture and OE-owned DSH-free runtime.
 - **Purpose:** Compare existing source adapters, specimens and reconstruction/segmentation approaches before proposing common interfaces. This is an empirical inventory, not an intermediary schema, ontology or component design.
 - **Governing correction:** One source/revision may support multiple competing or complementary reconstructions. Reconstruction history is preserved independently from source, observer interpretation, inquiry-context and projection histories.
