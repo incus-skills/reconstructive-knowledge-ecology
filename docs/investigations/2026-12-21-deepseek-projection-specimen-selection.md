@@ -2,7 +2,7 @@
 
 ## Status
 
-- Status: corrected specimen selection; projection generation not yet implemented.
+- Status: corrected specimen selection; local projection draft and source-relative locator validation completed; existing portable-bundle byte inspection remains pending.
 - Investigation: OI-01 projection fidelity.
 - Source: retained DeepSeek v3 export `deepseek_data-2026-11-25.zip`.
 - Archive SHA-256: `41cbce7153ae2d171d1272a1d52f36efe8d0a7e8f12713e1fc2bbfb3c29143df`.
@@ -19,7 +19,7 @@
 - No INCOMPLETE message occurs in this session.
 - The active path contains 662 messages; 196 connected messages remain off-path alternatives.
 
-This is the primary projection specimen because it is the already-inspected, 858-message evidence base for reconstructing branching semantics. The three branch points are prompt-editing cases supported by their surrounding records. The projection must preserve source relationships and active/off-path distinctions; any semantic classification remains separately attributable as an interpretation, not a provider-native field.
+This is the primary projection specimen because it is the already-inspected, 858-message evidence base for reconstructing branching semantics. Parents 144 and 164 are prompt-editing/reframing cases supported by their surrounding records. Parent 300 is different: its children are divergent continuations with apparent topic shifts, and their semantic relationship to the immediate parent response is weak or unresolved. The source-native parent/child graph must be preserved; all semantic classifications remain provisional interpretations, not provider-native fields. See [adapter output and locator inspection](2026-12-21-deepseek-adapter-output-and-locator-inspection.md).
 
 ## Secondary edge-case specimen: 540-message session
 
@@ -77,10 +77,10 @@ Passing the mechanical questions does not establish reconstructive usefulness.
 
 ## Remaining work
 
-- Inspect the adapter's public API and derived structure output against the Docker Meta-stack specimen.
-- Construct the minimal Markdown projection and disclosure/lineage sidecar.
+- Inspect the committed adapter serializer and establish the exact `bundle.json`/`structure.json` fields and derivable source-relative locators. The actual persisted portable-bundle files remain to be located and inspected read-only.
+- Validate the local Markdown/lineage draft against the mounted source JSON; refresh its archive provenance before treating it as current.
 - Test deterministic regeneration and target-side idempotence/recovery.
 - Conduct an independent observer assessment.
 - Revise the provisional projection contract where the specimen exposes underspecification.
 
-No renderer, Obsidian integration, target layout or sidecar schema is selected by this record.
+No renderer, Obsidian integration, target layout or sidecar schema is selected by this record. The adapter-output/locator inspection records which locators are explicit in `structure.json` and which are derivable from the preserved source.
