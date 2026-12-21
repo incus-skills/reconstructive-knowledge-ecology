@@ -58,7 +58,15 @@ Preservation does not imply automatic disclosure or inclusion in downstream cont
 
 ## Export-generation boundary
 
-Two export generations are reported:
+### Explicit support policy
+
+The operator does not have access to older DeepSeek exports. Therefore the importer scope is **DeepSeek v3 and later**. Classic exports are explicitly out of scope; no legacy specimen acquisition or classic adapter is required for this project. This is a deliberate scope boundary, not a claim that classic exports are structurally unimportant.
+
+A future DeepSeek v4 (or later generation) may require a new source adapter, changes to the internal reconstruction model, or both. Compatibility must be assessed against actual exported specimens and documented differences rather than assuming forward compatibility. Unknown versions must be identified and rejected or quarantined without silently treating them as v3. Preserve the original export package and report unsupported structures.
+
+
+
+Two export generations are reported for historical context. Only v3 and later are in scope for the importer:
 
 | Concern | Classic generation | v3 generation |
 |---|---|---|
@@ -72,7 +80,7 @@ This table combines operator-supplied external findings with v3 specimen evidenc
 
 ### Provisional compatibility direction
 
-Prefer a **format-neutral internal reconstruction model with version-specific source adapters**, subject to a classic specimen and implementation feasibility review. Do not decide that both formats must be supported until their semantics and conversion losses are compared.
+Prefer a **format-neutral internal reconstruction model with version-specific source adapters**, subject to v3+ evolution and implementation feasibility review. Classic support is explicitly excluded; no classic specimen is expected or required.
 
 The internal representation should preserve:
 - source export generation and original source record;
@@ -111,10 +119,9 @@ This is a candidate presentation affordance, not the canonical information model
 1. Inspect one or more branch points in the 858-message specimen, including the exact parent and child messages, to validate regeneration versus prompt-editing patterns and the active path.
 2. Inspect all fragment types and representative payloads, especially attachment references, tool/search/link records and any unknown types. Keep array order.
 3. Inspect the ZIP archive and compare its attachment members with references in session JSON; establish what bytes are actually present and how paths resolve.
-4. Acquire or locate a classic-generation specimen. Verify mapping, current_node, message.content, reasoning_content and legacy fragment vocabulary directly.
 5. Inspect candidate implementations' source/tests, beginning with the closest tree-aware v3 and classic/v3 adapters. Record each as an independent perturbation with provenance.
-6. Only then define the minimal internal model, version adapters, projection contract and reversible import pilot.
+5. Define the minimal v3+ internal model, version-adapter boundary, projection contract and reversible import pilot. Keep a version-detection seam for a possible v4.
 
 ## Scope and supersession
 
-This investigation supersedes only the earlier assumption that the v3 message schema and branch semantics were still wholly unknown. The export-level inventory remains valid. The earlier need to inspect per-session JSON is complete for the three supplied examples; archive/attachment completeness, classic-format validation, importer design and runtime import remain outstanding. Keep OI-01 open.
+This investigation supersedes only the earlier assumption that the v3 message schema and branch semantics were still wholly unknown. The export-level inventory remains valid. The earlier need to inspect per-session JSON is complete for the three supplied examples; archive/attachment completeness, v3+ importer design and runtime import remain outstanding. Classic-format validation is out of scope by operator decision; reassess only if scope changes. Keep OI-01 open.
