@@ -118,11 +118,13 @@ A common envelope may describe source custody and lineage across terrains. Candi
 
 The envelope answers: *which source/revision is this, how was it acquired, and how can its evidence be located again?*
 
+It must also be capable of associating one source revision with **multiple independently identified reconstructions**. These may be competing, complementary, differently scoped or produced from different observer positions. The envelope records their identities and lineage relationships; it does not select one as canonical or collapse them into a single reconstructed payload.
+
 It does not dictate whether the source payload is a message graph, a flat sequence, a paper hierarchy, a figure/table collection or another terrain-specific structure. The source-native payload remains separately typed and authoritative for its own representation.
 
 ### 4.2 Terrain-specific preserved and reconstructed representations
 
-The next layer must retain native and reconstructed structures without forcing them into one graph:
+The next layer must retain native and reconstructed structures without forcing them into one graph. A source may have several concurrent reconstructions, and a reconstruction may relate to more than one source revision. Examples include a document-hierarchy view, an argument reconstruction, an evidence-dependency reconstruction, a cross-paper comparison and an observer-specific interpretation. For conversations, provider-native message topology, interactional reconstruction and cognitive-trajectory reconstruction are related but non-identical. These are addressable contributions, not successive replacements. No single reconstruction is presumed canonical merely because it is newer, more complete or used by a projection.
 
 - **Conversation:** source messages/turns, available ancestry or sequence, branches where explicit, interactional relationships and observer analyses.
 - **Scientific paper:** source document hierarchy, claims, evidence, figures/tables/equations, argument dependencies and qualifications.
@@ -154,6 +156,26 @@ It should allow a receiving observer to recover, as required by the task:
 - what was excluded and why.
 
 This is not necessarily a complete copy of the ecology or a new canonical source format. It is a bounded entry into a larger topology whose context budget constrains the selected projection, not the underlying information ecology.
+
+### 4.4 Reconstruction lineage and independent revision histories
+
+The ecology must preserve not only source provenance but also the history of its own reconstructions and interpretations. A later finding may change an interpretation without changing the source; a new source revision may alter the evidence available to a reconstruction; an inquiry may be reassembled for a different task; and a projection may be regenerated for a different consumer. These changes must not be represented as one undifferentiated version number.
+
+Keep at least these revision domains distinct:
+
+| Revision domain | What changes | What must remain traceable |
+|---|---|---|
+| Source revision | Acquired source bytes or provider-native source state | Logical source identity, exact revision, acquisition event and integrity |
+| Reconstruction revision | A derived structural account or reconstruction method/output | Input source/reconstruction revisions, method and version, derivation, observer position, evidence and uncertainty |
+| Observer interpretation revision | An observer's interpretation, challenge or assessment | Observer identity/position, evidence/context available, prior interpretation and reason for change |
+| Inquiry-context revision | Selected evidence/reconstructions and traversal assembled for a task | Task, observation point, selection/traversal, included alternatives, omissions and sufficiency rationale |
+| Projection revision | A target-specific rendering of an inquiry or selected structure | Input inquiry/reconstruction revisions, target, transformation, output identity and disclosure |
+
+These revision domains can change independently. A projection revision does not imply a new reconstruction; a reconstruction revision does not imply changed source bytes; a new source revision does not automatically invalidate every reconstruction; and a changed observer interpretation does not rewrite the source or erase the earlier interpretation.
+
+A superseded reconstruction or interpretation remains addressable with its original evidence, method, observer position, status and supersession rationale. Supersession records a relationship and disposition; it is not deletion or destructive replacement. New evidence may leave earlier reconstructions valid for their original scope while making them insufficient for a later question. Competing reconstructions may remain unresolved. The ecology must be able to explain *what changed, why it changed, which evidence or method changed, who/what made the change, and what earlier state remains usable*.
+
+This is a lineage requirement, not a commitment to append-only event storage, a specific version-control mechanism or a single lifecycle state machine. Those implementation choices remain open.
 
 ## 5. Analytical chunking, inquiry construction and projection are different operations
 
@@ -278,32 +300,37 @@ The diagram is a relationship hypothesis, not a component diagram. CTSC is shown
 10. Treat context and Markdown outputs as projections, not as the ecology or its sole surviving representation.
 11. Evaluate mechanical fidelity separately from reconstructive usefulness for continuing inquiry.
 12. Let the runtime orchestrate capabilities through explicit contracts; do not let a candidate tool or storage layout define the ontology.
+13. Permit multiple independently addressable reconstructions of the same source/revision; do not require one canonical reconstructed structure.
+14. Preserve reconstruction, interpretation, inquiry-context and projection lineage as distinct revision domains; supersession must not erase prior states or their rationale.
+15. Record the evidence, method/version, observer position, inputs and uncertainty that support each reconstruction revision.
+16. Treat cross-source comparison and observer-specific interpretation as additional reconstructions/analyses, not replacements for source-native or terrain-specific structures.
 
 ## 9. Investigation sequence and dependencies
 
-| Workstream | Immediate question | Position |
-|---|---|---|
-| Session Thread Mining | What conversation-specific structures and observer relations must remain local to the method? | Existing skill; inspect against the common boundary, do not rewrite by assumption |
-| CTSC | Which investigative capabilities are genuinely reusable across terrains? | Existing skill; retain as capability, not schema or recipe catalogue |
-| DeepSeek v3 adapter | What provider-native evidence is preserved and validated? | Implemented and tested; source-specific |
-| Tree Reconstruction Lab | Can an inquiry representation retain branch alternatives, typed fragments and incomplete state? | Specimen selected; projection experiment paused pending architecture clarification |
-| ChatGPT adapter | What structure does an actual export expose, and how does it differ from DeepSeek? | Await actual specimen |
-| Scientific-paper reconstruction | What paper-specific argument/evidence structures are load-bearing? | Requires an actual paper specimen and explicit reconstruction task |
-| Common preservation envelope | What identity, revision, locator and provenance requirements truly recur? | Candidate; derive across specimens |
-| Cross-source structural interface | Which relationships can be connected without flattening terrain-specific semantics? | Open; no universal graph selected |
-| Inquiry/context construction | How is sufficient RSR assembled from topology for a bounded observer task? | Architectural investigation |
-| Projection contract | How are selected structures rendered, disclosed, regenerated and recovered for each target? | Provisional contract exists; downstream test deferred until boundaries are clear |
-| DSH-free runtime | Which OE₁ capabilities orchestrate the above? | Not implemented; derive from evidence and contracts |
+OI-02 proceeds from empirical comparison toward candidate interfaces. It does not begin by defining a common envelope or schema.
+
+| Order | Terrain or artifact | What to inspect | Current evidence position |
+|---:|---|---|---|
+| 1 | DeepSeek v3 adapter and archive | Source records, exact source access, validation, graph/path derivation, fragment handling, bundle and provenance | Adapter and fixed archive are inspected; map each operation to preservation versus derived reconstruction |
+| 2 | Tree Reconstruction Lab | The tree/reconstruction expressed in the selected session, separately from the provider's source graph; identify what it preserves, derives, interprets and leaves unresolved | Session selected; inspect its actual reconstruction and compare it with the adapter's graph view before projection |
+| 3 | Two LLM Wiki Markdown perturbations | Their independent segmentation approaches, source-relative locators, preserved differences and transformation lineage | Both source proposals and pilot are recorded; compare their distinct segmentation/reconstruction capabilities without merging them |
+| 4 | Scientific paper | A real specimen and a bounded question requiring argument/evidence relationships across sections, figures/tables, methods or qualifications | Specimen and question still to be selected |
+| 5 | ChatGPT export | Actual provider-native serialization, source graph/mapping, typed content, branch/current-path affordances and omissions | No actual export specimen inspected; do not infer equivalence with DeepSeek |
+| 6 | Cross-terrain comparison | Shared capabilities, terrain-specific structures, incompatible assumptions, counterexamples and lineage needs | Initial DeepSeek/Markdown comparison exists; expand empirically |
+| 7 | Runtime boundary | Minimum OE₁ orchestration capabilities justified by the preceding comparisons | Remains open; no runtime package or schema selected |
+
+The comparative capability matrix is the immediate deliverable. It must distinguish direct observations, implemented operations, derived structures, interpretive reconstructions, candidate shared capabilities and untested requirements. A capability is not considered common merely because two terrains can be described using the same broad word; its semantics, evidence and failure modes must also be compared.
+
+The matrix should record, where applicable: source identity/revision; native units and ordering; native topology; source-relative locators; preservation fidelity; derived structure; alternative/competing reconstructions; observer position; provenance and method/version; revision/supersession history; uncertainty/absence; inquiry selection; projection; and recovery/audit affordances.
 
 ## 10. Next bounded action
 
-Before building the Tree Reconstruction Lab projection:
+1. Build the comparative capability matrix from the existing DeepSeek adapter/specimen, Tree Reconstruction Lab session, and the two independent Markdown perturbations. Keep the source-native DeepSeek graph distinct from any tree/reconstruction discussed or produced in the session.
+2. Inspect the Tree Reconstruction Lab session's actual reconstruction as an independently addressable analytical artifact. Record its relationship to the conversation evidence without treating it as the provider's native graph or as the sole/canonical reconstruction.
+3. Map the two Markdown segmentation approaches separately, retaining their source identity, revision-bound locators, extraction/segmentation method and differences.
+4. Add an explicit lineage analysis across source, reconstruction, observer interpretation, inquiry context and projection revisions. Identify what can be evidenced now and what remains a candidate requirement.
+5. Inspect an actual scientific paper and define a bounded cross-section argument/evidence reconstruction task.
+6. Inspect an actual ChatGPT export when available.
+7. Only after the comparison, identify shared custody/lineage capabilities and the minimum runtime orchestration boundary. Return to the Tree Reconstruction Lab inquiry/projection experiment after its input reconstruction and lineage are clear.
 
-1. Review this clarification against the current Session Thread Mining and CTSC skill text, preserving their existing boundary.
-2. Map the DeepSeek v3 adapter and Tree Reconstruction Lab specimen onto the source-preservation and provider-native reconstruction layers.
-3. Map the two existing LLM Wiki Markdown segmentation perturbations onto the documentary/source-relative evidence side, without treating them as scientific-paper argument reconstruction.
-4. Identify one actual scientific paper specimen and define a bounded question that requires relationships across sections, figures/tables or qualifications.
-5. Identify which envelope and lineage capabilities are genuinely common, and which structures remain terrain-specific.
-6. Only then return to the Tree Reconstruction Lab inquiry representation and projection test, now with a clear account of what is being projected and why.
-
-Do not create a universal intermediary schema, runtime package, Obsidian layout or new component split during this clarification. Record counterexamples and unresolved boundaries rather than forcing a premature common model.
+Do not create a universal intermediary schema, runtime package, Obsidian layout or new component split during this investigation. No operator input is currently required for the bounded documentary and specimen-inspection actions.
