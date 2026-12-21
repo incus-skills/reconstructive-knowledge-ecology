@@ -59,6 +59,7 @@ The following provisional records are maintained:
 - [DeepSeek v3 source-adapter boundary requirements](docs/investigations/2026-12-21-deepseek-v3-source-adapter-boundary-requirements.md)
 - [DeepSeek v3 adapter implementation and acceptance](docs/investigations/2026-12-21-deepseek-v3-adapter-implementation-and-acceptance.md)
 - [DSH-free runtime boundary and source-adapter separation](docs/investigations/2026-12-21-dsh-free-runtime-boundary-and-source-adapter-separation.md)
+- [Cross-source affordance comparison — DeepSeek v3 and Markdown](docs/investigations/2026-12-21-cross-source-affordance-comparison-deepseek-v3-and-markdown.md)
 - [Agent-context requirements](docs/investigations/2026-12-16-agent-context-requirements.md)
 - [Source-to-context lineage hypothesis](docs/investigations/2026-12-16-source-to-context-lineage-hypothesis.md)
 - [Source identity/acquisition record hypothesis](docs/investigations/2026-12-16-source-identity-record-hypothesis.md)
@@ -98,4 +99,4 @@ Before specifying general source mutation permissions or implementing a source r
 - Continuation ingress: [docs/continuation/README.md](docs/continuation/README.md)
 - Latest trace: [2026-12-21 DeepSeek v3+ scope and next actions](docs/continuation/2026-12-21-deepseek-v3-plus-scope-and-next-actions.md)
 - Live register: [outstanding investigations and adaptive priorities](docs/investigations/2026-12-17-outstanding-investigations.md)
-- Next bounded action: continue OI-01 by extending source-record/locator checks and designing the separate projection contract; do not add Obsidian coupling to the adapter. In parallel, inspect a second structurally distinct source terrain and derive shared runtime capabilities only where evidence supports them. The source adapter and structural layer are implemented and tested; projection fidelity, target import idempotence/recovery and the general DSH-free runtime remain open.
+- Next bounded action: continue OI-01 by extending source-record/locator checks and designing the separate projection contract; do not add Obsidian coupling to the adapter. In parallel, continue OI-02 from the first DeepSeek/Markdown comparison: inspect a ChatGPT export or scientific-document specimen when one is available, then refine shared runtime capabilities only where further evidence supports them. The source adapter and structural layer are implemented and tested; projection fidelity, target import idempotence/recovery and the general DSH-free runtime remain open.
