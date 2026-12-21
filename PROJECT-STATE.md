@@ -106,9 +106,9 @@ Before specifying general source mutation permissions or implementing a source r
 ## Continuation
 
 - Continuation ingress: [docs/continuation/README.md](docs/continuation/README.md)
-- Latest trace: [2026-12-21 DeepSeek v3+ scope and next actions](docs/continuation/2026-12-21-deepseek-v3-plus-scope-and-next-actions.md)
+- Latest trace: [2026-12-21 Tree Reconstruction Lab repository access](docs/continuation/2026-12-21-tree-reconstruction-lab-repository-access.md)
 - Live register: [outstanding investigations and adaptive priorities](docs/investigations/2026-12-17-outstanding-investigations.md)
-- Next bounded action: continue OI-01 by extending source-record/locator checks and designing the separate projection contract; do not add Obsidian coupling to the adapter. In parallel, continue OI-02 from the first DeepSeek/Markdown comparison: inspect a ChatGPT export or scientific-document specimen when one is available, then refine shared runtime capabilities only where further evidence supports them. The source reader, structural reconstruction and portable source-bundle importer are implemented and tested; projection fidelity, projection-level idempotence/recovery, attachment interpretation and the general DSH-free runtime remain open.
+- Next bounded action: obtain a Git bundle or repository snapshot of the Tree Reconstruction Lab Forgejo repository, then inspect its Markdown, Mermaid, methodology, experiments, provenance and commit lineage against the in-session reconstruction and DeepSeek provider graph. The remote identity and current access limitation are recorded in [the repository access investigation](docs/investigations/2026-12-21-tree-reconstruction-lab-repository-identity-and-access.md). The DeepSeek source reader, structural reconstruction and portable source-bundle importer are implemented and tested; projection fidelity and the general DSH-free runtime remain open.
 
 
 ## Tree Reconstruction Lab repository access boundary — 2026-12-21
