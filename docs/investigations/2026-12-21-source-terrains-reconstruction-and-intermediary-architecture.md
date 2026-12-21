@@ -4,7 +4,7 @@
 
 - **Status:** Architectural clarification; working hypothesis, not an approved schema, runtime design or implementation plan.
 - **Purpose:** Resolve the relationship among the Session Thread Mining and Cross-Terrain Structural Chunking skills, provider-native export adapters, an intermediary representation and the OE-owned DSH-free runtime.
-- **Decision for sequencing:** The initial skill-boundary review is complete. Keep the Tree Reconstruction Lab Markdown projection experiment deferred while OI-02 builds and tests the comparative capability matrix and reconstruction-lineage requirements. The selected specimen and its source audit remain valid; no source or adapter work is discarded.
+- **Decision for sequencing:** The initial skill-boundary review is complete. Resume OI-01 with the Docker Meta-stack projection pilot. The 540-message session titled “Tree Reconstruction Lab” is retained only as a secondary provider-export edge case for INCOMPLETE handling; its topical content and separate repository are out of scope. The source adapter and archive audit remain valid.
 - **Scope:** Connect the two skills in `incus-skills/skills-development` with the architecture investigation in `incus-skills/reconstructive-knowledge-ecology`. This record does not modify either skill's method or declare a cross-repository implementation dependency.
 
 ## 1. The confusion: several different things have been called an intermediary
@@ -189,7 +189,7 @@ This distinction is essential to the next implementation decision.
 
 A projection can contain analytical chunks, but it is not defined by them. Nor does a Markdown document become a faithful analytical representation merely because it has headings and links. Its lineage, omissions, transformations and unsupported relationships must be disclosed.
 
-Consequently, the provisional projection fidelity contract remains useful, but it is downstream of the architectural questions above. The Tree Reconstruction Lab specimen remains selected as a test input; the Markdown projection experiment is paused until the role of analytical representation, inquiry selection and target projection is made explicit.
+Consequently, the provisional projection fidelity contract remains useful, but it is downstream of the architectural questions above. The 858-message Docker Meta-stack session is the primary projection input. The 540-message session titled “Tree Reconstruction Lab” is secondary only for testing preservation of an INCOMPLETE source status. The projection experiment can now proceed against the already-recorded preservation, reconstruction and projection boundaries; no analysis of the session's project subject matter or separate repository is required.
 
 ## 6. The DSH-free runtime is an OE₁ capability, not the intermediary
 
@@ -312,7 +312,7 @@ OI-02 proceeds from empirical comparison toward candidate interfaces. It does no
 | Order | Terrain or artifact | What to inspect | Current evidence position |
 |---:|---|---|---|
 | 1 | DeepSeek v3 adapter and archive | Source records, exact source access, validation, graph/path derivation, fragment handling, bundle and provenance | Adapter and fixed archive are inspected; map each operation to preservation versus derived reconstruction |
-| 2 | Tree Reconstruction Lab | Compare the matching historical repository snapshot, its baseline/layer/operational artifacts and the evolving in-session reconstruction, separately from the provider graph | Historical snapshot inspected and matched to recorded Forgejo origin/master; initial [artifact lineage map](2026-12-21-tree-reconstruction-lab-artifact-lineage.md) created. Current Forgejo HEAD/worktree and primary-source test evidence remain open |
+| 2 | 540-message DeepSeek session (secondary structural specimen) | Test provider-native branch alternatives, ordered fragments and INCOMPLETE status without analysing the session's topic | Source-level structure inspected; use only as secondary edge-case evidence |
 | 3 | Two LLM Wiki Markdown perturbations | Their independent segmentation approaches, source-relative locators, preserved differences and transformation lineage | Both source proposals and pilot are recorded; compare their distinct segmentation/reconstruction capabilities without merging them |
 | 4 | Scientific paper | A real specimen and a bounded question requiring argument/evidence relationships across sections, figures/tables, methods or qualifications | Specimen and question still to be selected |
 | 5 | ChatGPT export | Actual provider-native serialization, source graph/mapping, typed content, branch/current-path affordances and omissions | No actual export specimen inspected; do not infer equivalence with DeepSeek |
@@ -325,11 +325,11 @@ The matrix should record, where applicable: source identity/revision; native uni
 
 ## 10. Next bounded action
 
-1. Trace the exact source passages and conversation fragments supporting the Tree Reconstruction Lab cross-cultural mappings; retain unsupported claims as hypotheses.
-2. Establish whether the 10/22, 11/22 and 14/24 models are alternative reconstructions, different abstraction levels or unrelated models. Do not infer equivalence from the repeated number.
-3. Trace the Tree discipline through messages 448/449, 460/464, 471 and 542, retaining corrections and negative constraints.
-4. Compare repository ecology/11–12 with message 540's recursive declaration stack and topology/05 with message 542's EOP programming-context addition.
-5. Reconcile “completed/confirmed” experiment labels with actual primary-source locators and test records.
-6. Continue with the two Markdown perturbations, a scientific paper specimen and a ChatGPT export when available.
+1. Use the 858-message Docker Meta-stack session as the primary branching specimen; inspect adapter output for source locators, source-array order, parent/child ancestry, active path, off-path alternatives and ordered fragments.
+2. Build the minimal Markdown projection and disclosure/lineage sidecar, distinguishing source-native facts, derived structure, projection-created navigation and interpretation.
+3. Test deterministic regeneration, exact input binding, target re-import, idempotence, conflict handling and recovery without modifying the source archive or portable bundle.
+4. Assess reconstructive usefulness independently of mechanical fidelity.
+5. Use the 540-message session titled “Tree Reconstruction Lab” only as a secondary source-structure test for INCOMPLETE handling. Its topic and separate repository are out of scope.
+6. After this OI-01 pilot, resume cross-terrain comparison using the two independent Markdown perturbations, an actual scientific paper and a ChatGPT export when available.
 
-The initial repository comparison and artifact-lineage map are recorded in [the Tree Reconstruction Lab snapshot inspection](2026-12-21-tree-reconstruction-lab-repository-snapshot-inspection.md) and [artifact lineage map](2026-12-21-tree-reconstruction-lab-artifact-lineage.md). Do not create a universal schema, runtime package or Tree Markdown projection during this investigation.
+Do not define a universal schema or runtime before that evidence exists.
