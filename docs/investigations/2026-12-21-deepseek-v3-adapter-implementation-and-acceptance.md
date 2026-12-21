@@ -2,12 +2,12 @@
 
 ## Status
 
-- **Status:** Initial source-fidelity and structural-reconstruction component implemented and tested against the supplied v3 archive.
+- **Status:** Source-fidelity reader, structural reconstruction and portable source-bundle importer implemented and tested against the supplied v3 archive.
 - **Implementation:** `implementations/deepseek-v3-adapter/`.
-- **Scope:** Read-only DeepSeek v3 package reader plus a separately callable structural reconstruction operation.
+- **Scope:** Read-only DeepSeek v3 package reader, separately callable structural reconstruction operation and non-destructive portable ingestion bundle.
 - **Runtime tested:** Python 3.13.5, standard library only. The code targets Python 3.11+; Python 3.11 itself has not yet been exercised.
 - **No integration:** No Obsidian, LLM Wiki, Hermes, DSH, RAG, external service or third-party runtime dependency.
-- **Not implemented:** Markdown/Obsidian projection, attachment extraction/mapping, persistent source registry, import transaction, target-side idempotence or recovery.
+- **Not implemented:** Markdown/Obsidian projection, attachment interpretation/extraction, persistent multi-source registry, cross-source runtime or target-specific projection idempotence/recovery. Portable source-bundle idempotence and staging recovery are implemented.
 
 ## 1. Repository investigation and package boundary
 
@@ -48,7 +48,7 @@ The archive acceptance test requires `DEEPSEEK_V3_FIXTURE` to point to the origi
 
 ## 4. Test coverage and observed result
 
-**19 tests passed** with the real archive supplied, using Python 3.13.5:
+**26 tests passed** with the real archive supplied, using Python 3.13.5:
 
 - Real archive hash, size, version, member/session/message counts and fragment counts.
 - Active/off-path and branch-point totals; INCOMPLETE count.
@@ -61,6 +61,7 @@ The archive acceptance test requires `DEEPSEEK_V3_FIXTURE` to point to the origi
 - Duplicate ZIP member, unsafe path and corrupted CRC rejection.
 - Extra payload member inventory rather than silent omission.
 - Repeated inspection determinism, exact raw member retrieval, detection of post-read archive mutation and confirmation that the source ZIP bytes remain unchanged.
+- Portable bundle byte-exact source copy, member inventory, deterministic structure output, same-source idempotence, different-source no-overwrite conflict, corrupted-bundle rejection, staging rollback, stale-stage recovery and real-archive bundle creation/re-import.
 
 Run:
 
@@ -78,17 +79,44 @@ PYTHONPATH=src python -m deepseek_v3_adapter /path/to/deepseek_data-2026-11-25.z
 
 The local test run also completed `compileall`. No CI workflow was added because the repository has no existing CI convention and Python-version matrix has not been established.
 
-## 5. Acceptance-layer status
+## 5. Portable source-bundle importer
+
+The source adapter now has a separate `import_bundle(source, destination)` operation. It creates a portable directory with three files:
+
+- `source.zip`: byte-for-byte copy of the original provider export.
+- `bundle.json`: bundle/adapter version, source archive identity and ordered per-member inventory (size, compressed size, CRC32 and SHA-256).
+- `structure.json`: derived session-index order, source message order, roots, parent/child relationships, branch parents, current pointers, active/off-path paths and fragment inventory.
+
+The original message/fragment payloads are not duplicated into a transformed representation; they remain in the exact copied source ZIP. The derived structure file is explicitly a separate projection of those records.
+
+The bundle writer:
+- stages beside the destination and commits by same-filesystem directory rename;
+- verifies the copied archive hash and size;
+- emits deterministic JSON without an import timestamp;
+- returns `unchanged` when an existing verified bundle has the same source hash;
+- rejects different, incomplete or corrupted destinations rather than overwriting them;
+- removes adapter-marked stale staging directories for the same destination on retry;
+- cleans up its staging directory after an ordinary failed write.
+
+The implementation assumes one writer per destination. Concurrent import coordination is not implemented. The bundle is additive and does not mutate the original source archive. This is a bounded source-preservation policy for this pilot, not a general repository-wide source-custody decision.
+
+CLI:
+
+```sh
+PYTHONPATH=src python -m deepseek_v3_adapter.bundle source.zip /path/to/new-bundle
+```
+
+## 6. Acceptance-layer status
 
 | Layer | Status | Boundary |
 |---|---|---|
 | Source fidelity | Implemented and tested | ZIP/package records, parsed source fields, message/fragment ordering, opaque unknowns and archive identity |
 | Structural reconstruction | Implemented and tested | Parent/child graph, roots, branches, current pointer, active path and off-path alternatives |
-| Projection fidelity | Not implemented | Markdown/Obsidian is a future independent consumer; transformations and omissions must be disclosed |
+| Portable ingestion | Implemented and tested | Exact source ZIP copy, separate derived structure bundle, idempotence, conflict and staging recovery |\n| Projection fidelity | Not implemented | Markdown/Obsidian is a future independent consumer; transformations and omissions must be disclosed |
 
-The repeated-inspection test establishes deterministic, read-only source inspection. It is **not** a target import idempotence test. No Markdown regeneration or source-evidence restoration test has yet been performed.
+The repeated-inspection test establishes deterministic, read-only source inspection. The portable bundle tests establish bundle-level idempotence and staging recovery; they are **not** Obsidian/Markdown projection idempotence or source-evidence regeneration tests. No Markdown regeneration or source-evidence restoration test has yet been performed.
 
-## 6. Remaining work
+## 7. Remaining work
 
 1. Add deeper source-record preservation checks where needed, including raw member access/lineage ergonomics and the full observed field inventory.
 2. Decide whether source reading should expose additional diagnostics for future v3 variants without relaxing strict validation of known required invariants.
