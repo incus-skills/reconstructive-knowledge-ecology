@@ -42,7 +42,7 @@ Keep four evidence objects separate:
 - **Repository corpus:** baseline Tree of Life and Transformer terrains, layer variants, operational graph candidates, cross-cultural projections, dialogue artifacts, protocols, methodology and provenance.
 - **Later observer reconstruction:** any new interpretation of those sources, independently attributed and versioned.
 
-The repository is not one terrain and not one canonical Tree. The Tree of Life baseline, operational graph candidates and Tree navigation discipline are different objects. Their relations remain open.
+The repository is not one terrain and not one canonical Tree. The Tree of Life baseline, operational graph candidates and Tree navigation discipline are different objects. Their relations remain open. See the initial [artifact and reconstruction lineage map](2026-12-21-tree-reconstruction-lab-artifact-lineage.md) for the repository/commit chronology, superposed layer records and unresolved graph relationships.
 
 ### Markdown segmentation qualification
 
