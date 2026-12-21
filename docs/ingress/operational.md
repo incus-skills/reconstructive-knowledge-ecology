@@ -4,7 +4,7 @@
 
 The repository has moved from documentary reconnaissance into its first tested source implementation. OI-01 remains active: the 858-message branch reconstruction and 51-session archive/member/attachment audit are complete; a standalone DeepSeek v3 source reader and separate structural reconstruction operation now pass the real archive acceptance test plus synthetic edge-case tests. The implementation is independent of DSH and Obsidian. Markdown/Obsidian projection, target-side idempotence/recovery and attachment interpretation remain unimplemented. A parallel DSH-free runtime-boundary investigation is open; the general runtime and cross-source contract are not selected.
 
-Use the [adaptive outstanding investigations register](../investigations/2026-12-17-outstanding-investigations.md) for current priorities, dependencies, acceptance evidence and supersession/disposition history. Use the [latest continuation trace](../continuation/2026-12-17-reconstructive-context-and-investigation-priorities.md) to recover the current observer position.
+Use the [adaptive outstanding investigations register](../investigations/2026-12-17-outstanding-investigations.md) for current priorities, dependencies, acceptance evidence and supersession/disposition history. Use the [latest continuation trace](../continuation/2026-12-21-deepseek-v3-plus-scope-and-next-actions.md) to recover the current observer position.
 
 ## External anchor
 
@@ -51,6 +51,8 @@ Other unresolved matters include stable source/revision identity, custody and ed
 - [Alternative knowledge-ecology approaches](../investigations/2026-12-17-alternative-knowledge-ecology-approaches.md)
 - [Source identity/acquisition hypothesis](../investigations/2026-12-16-source-identity-record-hypothesis.md)
 - [Source authority and mutation boundaries](../investigations/2026-12-16-source-authority-mutation-boundaries.md)
-- [858-message branch reconstruction and implementation perturbations](../investigations/2026-12-21-deepseek-858-branch-reconstruction-and-implementation-perturbations.md)\n- [DeepSeek v3 adapter implementation and acceptance](../investigations/2026-12-21-deepseek-v3-adapter-implementation-and-acceptance.md)\n- [DSH-free runtime boundary and source-adapter separation](../investigations/2026-12-21-dsh-free-runtime-boundary-and-source-adapter-separation.md)
+- [858-message branch reconstruction and implementation perturbations](../investigations/2026-12-21-deepseek-858-branch-reconstruction-and-implementation-perturbations.md)
+- [DeepSeek v3 adapter implementation and acceptance](../investigations/2026-12-21-deepseek-v3-adapter-implementation-and-acceptance.md)
+- [DSH-free runtime boundary and source-adapter separation](../investigations/2026-12-21-dsh-free-runtime-boundary-and-source-adapter-separation.md)
 - [Transformation/evidence-segmentation boundary](../investigations/2026-12-16-transformation-evidence-segmentation-boundary.md)
 - [Markdown evidence-segmentation pilot](../investigations/2026-12-16-markdown-evidence-segmentation-pilot.md)
