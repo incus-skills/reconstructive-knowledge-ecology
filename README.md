@@ -29,3 +29,10 @@ See [Ingress](docs/ingress/README.md), [current position](docs/ingress/operation
 A standalone, DSH-independent [DeepSeek v3 source adapter](implementations/deepseek-v3-adapter/README.md) now provides a read-only source reader and a separately callable structural reconstruction operation. Its source-fidelity and graph-reconstruction acceptance tests pass against the retained 2026-11-25 export. It does not depend on Obsidian and does not yet implement a Markdown projection or target import transaction.
 
 The parallel [DSH-free runtime boundary investigation](docs/investigations/2026-12-21-dsh-free-runtime-boundary-and-source-adapter-separation.md) keeps this format-specific adapter separate from the longer-term OE-owned runtime question.
+
+
+## Governing acceptance distinction
+
+**Successful ingestion preserves the source. Successful reconstruction recovers its load-bearing structure. Successful operation makes that structure available for continuing inquiry.**
+
+The first two are exercised by the initial DeepSeek source adapter. The third remains an OE runtime/projection objective and is not claimed as implemented.
