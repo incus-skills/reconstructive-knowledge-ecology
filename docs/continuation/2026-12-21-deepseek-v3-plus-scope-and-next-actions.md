@@ -122,7 +122,7 @@ The working branch was re-compared with `main` after these updates. It remains d
 
 The operator added `/var/tmp/deepseek/deepseek_data-2026-11-25.zip` to the Library as `/deepseek/deepseek_data-2026-11-25.zip`. The original ZIP was materialised read-only for inspection. Full results are recorded in [DeepSeek v3 archive audit and candidate test review](../investigations/2026-12-21-deepseek-v3-archive-audit-and-candidate-test-review.md).
 
-- ZIP size: 9,901,753 bytes; SHA-256: `41cbce7153ae2d171d1272a1d52f36efe8d7a1e8f12713e1fc2bbfb3c29143df`.
+- ZIP size: 9,901,753 bytes; SHA-256: `41cbce7153ae2d171d1272a1d52f36efe8d0a7e8f12713e1fc2bbfb3c29143df`.
 - 54 members: manifest, user metadata, session index and 51 session JSON files. Manifest declares v3.
 - CRC validation passed; no duplicate member names.
 - All 51 index IDs match exactly one session file and each session's own ID; all index message counts match.
