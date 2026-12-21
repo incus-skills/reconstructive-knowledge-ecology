@@ -55,7 +55,7 @@
 
 ## Current stopping point
 
-A real DeepSeek v3 export and three per-session Library specimens have been inspected. The initial inventory is supplemented by [branching, fragments and format generations](docs/investigations/2026-12-21-deepseek-branching-fragments-and-format-generations.md). Explicit parent relationships and ordered typed fragments are observed; regeneration/edit semantics and active-path interpretation are operator-supplied external findings awaiting primary verification. No import test has been performed. Next inspect branch points, attachments/archive equivalence and classic-generation structure.
+A real DeepSeek v3 export and three per-session Library specimens have been inspected. The initial inventory is supplemented by [branching, fragments and format generations](docs/investigations/2026-12-21-deepseek-branching-fragments-and-format-generations.md). Explicit parent relationships and ordered typed fragments are observed; regeneration/edit semantics and active-path interpretation are operator-supplied external findings awaiting primary verification. No import test has been performed. Next inspect branch points, attachments/archive equivalence and v3+ future-generation compatibility.
 
 
 The current architectural position and active/queued work are recorded in [the adaptive outstanding investigations register](docs/investigations/2026-12-17-outstanding-investigations.md). The register may be revised as prior investigations change the scope of later entries; superseded entries retain provenance and a link to their successor or disposition.
