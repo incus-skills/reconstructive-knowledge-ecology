@@ -48,7 +48,7 @@ The archive acceptance test requires `DEEPSEEK_V3_FIXTURE` to point to the origi
 
 ## 4. Test coverage and observed result
 
-**17 tests passed** with the real archive supplied, using Python 3.13.5:
+**18 tests passed** with the real archive supplied, using Python 3.13.5:
 
 - Real archive hash, size, version, member/session/message counts and fragment counts.
 - Active/off-path and branch-point totals; INCOMPLETE count.
