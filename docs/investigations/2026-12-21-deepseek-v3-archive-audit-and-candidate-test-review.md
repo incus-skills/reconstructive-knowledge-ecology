@@ -59,6 +59,12 @@ The active path was independently derived for every session by following `parent
 
 The original array order is preserved separately from parent traversal order. No sorting or rewriting of the source message arrays was performed.
 
+
+The observed session-record fields and types are consistent across all 51 files: `id` (string), `title` (string), `pinned` (boolean), `current_message_id` (integer), `inserted_at` and `updated_at` (strings), and `messages` (array).
+
+Every message record has the same observed fields: `id` (integer), `parent_id` (integer or null), `role` and `status` (strings), `thinking_enabled` and `search_enabled` (booleans), `accumulated_token_usage` (integer), `inserted_at` (string), and `fragments` (array). The 51 null parent IDs correspond to the 51 session roots.
+
+
 ## C. Branch-point inventory — direct observations and bounded interpretation
 
 There are **18 multi-child parents across 9 sessions**:
