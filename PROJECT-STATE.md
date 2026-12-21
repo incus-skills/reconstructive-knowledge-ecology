@@ -17,6 +17,10 @@ Investigate and develop a design ecology whose component affordances, interfaces
 - **OE₂ — information ecology:** arises through OE₁'s operation and has its own accumulating state-space topology, load-bearing structure and cognitive trajectory.
 - OE₁'s component operation provides affordances for representing and reconstructing OE₂. They are recursively related, not identical.
 
+## Textual and cognitive structure
+
+RAG provides textual structure by organising and retrieving textual evidence. A/B denotes question/answer turns in the flattened source transcript. C is an independent agent session that ingests chunked A/B material from a distinct observer position; through its own successive responses C builds a new cognitive structure and an inferred cognitive trajectory. The goal is a cognitive structure that produces an inferable continuing trajectory. C's reconstruction is inference, not an unmediated record of the original participants' internal states. Preserve source turns, chunk lineage, C's observer position and responses, RAG retrieval and generated synthesis as distinct but related records.
+
 The collection is expected to exceed any one context window. The context budget limits a task-specific projection, not the size of the underlying ecology.
 
 ## Current reconstructive position
@@ -62,7 +66,7 @@ These are investigations and hypotheses, not adopted schemas or interface contra
 
 ## Practical implementation threads
 
-The project began with investigating **DeepSeek conversation export import into an Obsidian vault**. This remains outstanding and is the first practical investigation to resume. The export-level specimen has now been observed: version-3 manifest, session catalogue and per-session JSON file tree. The per-session message/event schema and archive relationship remain uninspected; do not design a parser or assert preserved message relationships until those are examined.
+The project began with investigating **DeepSeek conversation export import into an Obsidian vault**. OI-01 remains active and is the first practical investigation. Three v3 per-session JSON specimens have been inspected. The 858-message Docker Meta-stack specimen has one root, 858 unique messages, no missing parent references, cycles or disconnected records, and three multi-child parents; direct inspection supports prompt-editing classification at all three branch points. Following `current_message_id=858` yields a 662-message active path and leaves 196 connected off-path alternatives. The original source array order remains distinct from graph traversal order. The original export ZIP is not available in the accessible Library, so archive membership and attachment/hash completeness remain uninspected. See [858-message branch reconstruction and implementation perturbations](docs/investigations/2026-12-21-deepseek-858-branch-reconstruction-and-implementation-perturbations.md). No importer or import test exists yet.
 
 An **OE-owned DSH-free implementation** has not yet begun. Here DSH-free means not depending on or simply porting dsh-obsidian-second-brain. DSH remains a design perturbation, not a required runtime or canonical architecture. This is the next implementation-facing target after the DeepSeek/import boundary has been examined sufficiently to ground it.
 
@@ -90,4 +94,4 @@ Before specifying general source mutation permissions or implementing a source r
 - Continuation ingress: [docs/continuation/README.md](docs/continuation/README.md)
 - Latest trace: [2026-12-21 DeepSeek v3+ scope and next actions](docs/continuation/2026-12-21-deepseek-v3-plus-scope-and-next-actions.md)
 - Live register: [outstanding investigations and adaptive priorities](docs/investigations/2026-12-17-outstanding-investigations.md)
-- Next bounded action: inspect exact branch-point parent/child records in the 858-message specimen, then verify active-path derivation. No additional operator input is presently required.
+- Next bounded action: obtain the original export ZIP to complete archive/member/attachment/hash inspection; continue candidate source/test review in parallel. The branch reconstruction action is complete for the supplied 858-message specimen.
