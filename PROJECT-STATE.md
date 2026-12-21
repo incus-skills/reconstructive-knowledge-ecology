@@ -49,6 +49,7 @@ Source-level investigations have examined:
 - Alternative LLM-Wiki/Obsidian/Hermes architectures and skills as design perturbations, not templates.
 
 The following provisional records are maintained:
+- [DeepSeek export initial structural inventory](docs/investigations/2026-12-21-deepseek-export-initial-structural-inventory.md)
 - [Agent-context requirements](docs/investigations/2026-12-16-agent-context-requirements.md)
 - [Source-to-context lineage hypothesis](docs/investigations/2026-12-16-source-to-context-lineage-hypothesis.md)
 - [Source identity/acquisition record hypothesis](docs/investigations/2026-12-16-source-identity-record-hypothesis.md)
@@ -60,7 +61,7 @@ These are investigations and hypotheses, not adopted schemas or interface contra
 
 ## Practical implementation threads
 
-The project began with investigating **DeepSeek conversation export import into an Obsidian vault**. This remains outstanding and is the first practical investigation to resume. The actual export specimen must be inspected before designing a parser or asserting which structures are preserved.
+The project began with investigating **DeepSeek conversation export import into an Obsidian vault**. This remains outstanding and is the first practical investigation to resume. The export-level specimen has now been observed: version-3 manifest, session catalogue and per-session JSON file tree. The per-session message/event schema and archive relationship remain uninspected; do not design a parser or assert preserved message relationships until those are examined.
 
 An **OE-owned DSH-free implementation** has not yet begun. Here DSH-free means not depending on or simply porting dsh-obsidian-second-brain. DSH remains a design perturbation, not a required runtime or canonical architecture. This is the next implementation-facing target after the DeepSeek/import boundary has been examined sufficiently to ground it.
 
