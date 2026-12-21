@@ -38,7 +38,8 @@
 
 ## Practical implementation investigations
 
-- [ ] **OI-01:** Inspect an actual DeepSeek export specimen and serialization; then investigate import into an Obsidian vault with explicit preservation/omission reporting.
+- [x] **OI-01a:** Record the user-supplied DeepSeek export-level specimen layout (version-3 manifest, session index and per-session file tree); document privacy and shell-output caveats.
+- [ ] **OI-01b:** Inspect actual per-session JSON structure, then investigate import into an Obsidian vault with explicit preservation/omission reporting.
 - [ ] **OI-02:** Begin an OE-owned DSH-free project implementation; do not simply port or depend on dsh-obsidian-second-brain.
 - [ ] **OI-06:** Use an actual structurally distinct source format for a second source-format pilot; a DeepSeek export may serve if its inspected structure supports it.
 - [ ] Establish an initial test corpus and source-grounded acceptance cases for import and reconstruction.
@@ -52,6 +53,9 @@
 - [ ] Evaluate whether any candidate warrants a submodule.
 
 ## Current stopping point
+
+A real DeepSeek export-level specimen has now been supplied. Its initial structural inventory is recorded in [the 2026-12-21 specimen investigation](docs/investigations/2026-12-21-deepseek-export-initial-structural-inventory.md). This is not yet a message-schema inspection or import test: the next action is to inspect a representative per-session JSON file and then verify the ZIP/archive relationship.
+
 
 The current architectural position and active/queued work are recorded in [the adaptive outstanding investigations register](docs/investigations/2026-12-17-outstanding-investigations.md). The register may be revised as prior investigations change the scope of later entries; superseded entries retain provenance and a link to their successor or disposition.
 
