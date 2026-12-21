@@ -183,3 +183,8 @@ This boundary does not decide:
 - The final reversible import transaction and idempotence key.
 
 Those decisions should be derived from the project's OE₁/OE₂ contracts and tested against the source corpus, not copied from a candidate's output format.
+
+
+## Implementation trace
+
+The requirements have a first bounded implementation in [DeepSeek v3 adapter implementation and acceptance](2026-12-21-deepseek-v3-adapter-implementation-and-acceptance.md). The implementation keeps source reading (`read_archive`) separate from structural reconstruction (`reconstruct_structure`) and provides exact raw member access. It is not a universal schema, Obsidian projection or completed target importer.
