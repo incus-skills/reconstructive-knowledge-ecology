@@ -145,3 +145,16 @@ The inspected default-branch trees for `selsie/DeepSeek-Chat-Archive-Migrator` a
 ### Current next action
 
 Complete the comparative candidate source/test assessment, then derive the smallest evidence-grounded v3 source adapter and preserved representation. Build acceptance cases from the actual 51-session archive before any reversible Obsidian projection. No importer, runtime import, idempotence test or recovery test has been performed.
+
+
+### Action D — source-adapter boundary requirements
+
+The actual archive and candidate review now support a source-preservation boundary requirements record: [DeepSeek v3 source-adapter boundary requirements](../investigations/2026-12-21-deepseek-v3-source-adapter-boundary-requirements.md).
+
+The requirements distinguish original archive bytes, package/index/session records, source message order, parent graph, current pointer, ordered typed fragments, attachments, validation/anomalies, derived projections and human-readable Obsidian output. They preserve all observed session/message fields and require opaque retention of unrecognised fragment payloads where safely possible. They explicitly prohibit silent graph repair, pointer fallback, fragment flattening as the only source representation, or treating the attachment-free specimen as a provider-wide invariant.
+
+This is not an approved internal schema or implementation. Inspection of the working repository tree confirms it is currently documentation-only: there is no source package, project runtime metadata or test scaffold. No arbitrary code location has been introduced.
+
+### Current next action
+
+Turn the source-grounded acceptance corpus into executable tests in an explicitly chosen implementation location/runtime, then implement and test a source-only v3 adapter before designing the Obsidian projection. No importer code or test harness has been added; no import, idempotence or recovery test has been performed.
