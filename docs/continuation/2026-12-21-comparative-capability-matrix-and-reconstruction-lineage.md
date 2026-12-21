@@ -44,9 +44,9 @@ The Tree Reconstruction Lab title identifies a conversation specimen, not a new 
 
 ## Revised OI-02 sequence
 
-1. DeepSeek v3 adapter and archive: map source records, exact access, validation, graph/path derivation, fragment handling, bundle and provenance.
-2. Tree Reconstruction Lab: inspect the actual in-session reconstruction separately from the DeepSeek graph.
-3. LLM Wiki specimens: compare both independent Markdown segmentation approaches and retain their differences.
+1. DeepSeek v3 adapter/archive: map source records, exact access, validation, graph/path derivation, fragment handling, bundle and provenance.
+2. Tree Reconstruction Lab historical repository snapshot and in-session reconstruction: build artifact-level lineage across baseline/overlay records, operational graph candidates, cross-cultural projections, protocols, seed model and messages 443–480/460/464/471/540/542. Keep the provider-native graph separate.
+3. LLM Wiki specimens: compare both independent Markdown source perturbations and retain their conceptual differences and separate locators; the current pilot applies one shared locator strategy, not two proven segmentation algorithms.
 4. Scientific paper: inspect an actual specimen and define a bounded cross-section argument/evidence reconstruction task.
 5. ChatGPT export: inspect actual native serialization when available.
 6. Cross-terrain comparison: identify shared capabilities, terrain-specific structures, incompatible assumptions and counterexamples.
@@ -65,11 +65,11 @@ A Library inventory found no PDF files, and semantic search for a scientific art
 
 ## Next bounded actions
 
-1. Obtain or inspect the actual Tree Reconstruction Lab repository artifacts (Markdown, Mermaid diagrams, methodology, experiments and provenance/history). The ZIP currently supplies only a directory listing and Git-operation transcript.
-2. Compare those repository artifacts with the in-session reconstruction and the provider-native graph/derived adapter index without collapsing them.
-3. Compare PERT-LLMWIKI-01 and PERT-LLMWIKI-02 as distinct Markdown source perturbations, retaining their conceptual differences and separate locators. The current pilot applies the same heading-path/line-range locator strategy to both; no separate segmentation algorithms have yet been evidenced.
-4. Identify an actual scientific paper specimen and formulate a reconstruction question requiring more than one convenient paragraph.
-5. Continue to ChatGPT export inspection when a real specimen is available.
-6. Reassess common capabilities and lineage contracts only after the matrix has been tested against these terrains.
+1. Build the artifact-level lineage map across the repository snapshot and the session's later corrections; keep all graph candidates, layer variants and observer interpretations independently addressable.
+2. Reconcile cross-cultural “completed/confirmed” labels with source passages, locators and test evidence.
+3. Compare PERT-LLMWIKI-01 and PERT-LLMWIKI-02 as separate Markdown perturbations, without claiming separate segmentation algorithms.
+4. Identify an actual scientific paper specimen and formulate a cross-section argument/evidence reconstruction question.
+5. Inspect a ChatGPT export when a real specimen is available.
+6. Reassess shared capabilities and lineage contracts only after the matrix has been tested against these terrains.
 
-No operator input is currently required for the available documentary and specimen-inspection work.
+No operator input is currently required for the documentary work supported by the historical snapshot. A current Forgejo bundle is only needed to verify later remote or uncommitted state.
