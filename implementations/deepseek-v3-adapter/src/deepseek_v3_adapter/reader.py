@@ -117,10 +117,8 @@ class ArchiveSnapshot:
 
     @property
     def non_session_members(self) -> tuple[str, ...]:
-        return tuple(
-            member.name for member in self.source.members
-            if not member.name.startswith("chat_sessions/")
-        )
+        session_paths = {f"chat_sessions/{session['id']}.json" for session in self.source.sessions}
+        return tuple(member.name for member in self.source.members if member.name not in session_paths)
 
 
 def _sha256_file(path: Path) -> tuple[int, str]:
@@ -298,8 +296,6 @@ def read_archive(archive_path: str | Path) -> SourceArchive:
         member_records: list[MemberRecord] = []
         member_bytes: dict[str, bytes] = {}
         for info in infos:
-            if info.is_dir():
-                continue
             try:
                 data = archive.read(info.filename)
             except (OSError, zipfile.BadZipFile, RuntimeError, NotImplementedError) as exc:
@@ -339,7 +335,9 @@ def read_archive(archive_path: str | Path) -> SourceArchive:
 
     session_member_names = [
         name for name in member_bytes
-        if name.startswith("chat_sessions/") and name.endswith(".json")
+        if name.startswith("chat_sessions/")
+        and name.endswith(".json")
+        and PurePosixPath(name).parent == PurePosixPath("chat_sessions")
     ]
     session_records_by_id: dict[str, Mapping[str, Any]] = {}
     for member_name in session_member_names:
