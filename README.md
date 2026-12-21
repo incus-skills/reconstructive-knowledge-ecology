@@ -36,3 +36,6 @@ The parallel [DSH-free runtime boundary investigation](docs/investigations/2026-
 **Successful ingestion preserves the source. Successful reconstruction recovers its load-bearing structure. Successful operation makes that structure available for continuing inquiry.**
 
 The first two are exercised by the initial DeepSeek source adapter. The third remains an OE runtime/projection objective and is not claimed as implemented.
+
+
+The first cross-source comparison now contrasts the DeepSeek v3 archive with a revision-bound Markdown documentary source: [Cross-source affordance comparison](docs/investigations/2026-12-21-cross-source-affordance-comparison-deepseek-v3-and-markdown.md). The common runtime hypothesis is limited to source identity, revision, locators, provenance and raw/derived separation; message graphs and document structures remain terrain-specific.
