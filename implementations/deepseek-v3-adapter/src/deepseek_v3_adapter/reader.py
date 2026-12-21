@@ -387,6 +387,25 @@ def read_archive(archive_path: str | Path) -> SourceArchive:
     )
 
 
+def read_member_bytes(source: SourceArchive, member_name: str) -> bytes:
+    """Return exact archived member bytes, refusing a changed source archive."""
+
+    expected = next((member for member in source.members if member.name == member_name), None)
+    if expected is None:
+        raise ArchiveValidationError([f"member is not present in source inventory: {member_name}"])
+    current_size, current_digest = _sha256_file(source.archive_path)
+    if current_size != source.archive_size or current_digest != source.archive_sha256:
+        raise ArchiveValidationError(["source archive identity changed after read_archive"])
+    try:
+        with zipfile.ZipFile(source.archive_path, "r") as archive:
+            data = archive.read(member_name)
+    except (OSError, zipfile.BadZipFile, KeyError, RuntimeError, NotImplementedError) as exc:
+        raise ArchiveValidationError([f"cannot read source member {member_name}: {exc}"]) from exc
+    if hashlib.sha256(data).hexdigest() != expected.sha256:
+        raise ArchiveValidationError([f"source member digest changed: {member_name}"])
+    return data
+
+
 def reconstruct_structure(source: SourceArchive) -> ArchiveSnapshot:
     """Derive graph/path and fragment inventory without modifying source records."""
 
