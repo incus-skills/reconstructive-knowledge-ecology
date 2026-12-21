@@ -9,7 +9,12 @@ import unittest
 import warnings
 import zipfile
 
-from deepseek_v3_adapter import ArchiveValidationError, inspect_archive
+from deepseek_v3_adapter import (
+    ArchiveValidationError,
+    inspect_archive,
+    read_archive,
+    reconstruct_structure,
+)
 from tests.helpers import TemporaryArchive, make_zip, message, session
 
 
@@ -44,6 +49,15 @@ class ArchiveReaderTests(unittest.TestCase):
             [fragment["type"] for fragment in snapshot.sessions[0]["messages"][3]["fragments"]],
             ["TOOL_SEARCH", "RESPONSE", "READ_LINK"],
         )
+
+    def test_source_read_and_graph_reconstruction_are_separate_operations(self):
+        records = [message(1, None), message(2, 999)]
+        with TemporaryArchive() as temp:
+            make_zip(temp.path, [session(messages=records, current=2)])
+            source = read_archive(temp.path)
+            self.assertEqual(source.sessions[0]["messages"][1]["parent_id"], 999)
+            with self.assertRaisesRegex(ArchiveValidationError, "references missing parent 999"):
+                reconstruct_structure(source)
 
     def test_current_pointer_missing_is_error_not_fallback(self):
         with TemporaryArchive() as temp:
@@ -130,7 +144,7 @@ class ArchiveReaderTests(unittest.TestCase):
             name_offset = raw.find(b"user.json", central_start)
             self.assertGreaterEqual(name_offset, central_start + 46)
             central_header = name_offset - 46
-            raw[central_header + 16] ^= 0x01  # central-directory CRC32 field
+            raw[central_header + 16] ^= 0x01
             temp.path.write_bytes(raw)
             with self.assertRaisesRegex(ArchiveValidationError, "integrity/read check"):
                 inspect_archive(temp.path)
