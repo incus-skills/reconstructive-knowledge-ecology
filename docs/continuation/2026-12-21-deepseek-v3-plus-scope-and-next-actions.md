@@ -114,3 +114,34 @@ The investigation record and ingress/state updates were committed on the working
 - Continuation ingress index: `bca60b4be50eba4cc1cf97d4f948fb6378076d94`
 
 The working branch was re-compared with `main` after these updates. It remains divergent; no merge or rebase was performed. The latest branch head was verified as part of session completion and is reported in the handoff response.
+
+
+## Execution update — archive received and audited (2026-12-21)
+
+### Action B — archive/member/attachment audit
+
+The operator added `/var/tmp/deepseek/deepseek_data-2026-11-25.zip` to the Library as `/deepseek/deepseek_data-2026-11-25.zip`. The original ZIP was materialised read-only for inspection. Full results are recorded in [DeepSeek v3 archive audit and candidate test review](../investigations/2026-12-21-deepseek-v3-archive-audit-and-candidate-test-review.md).
+
+- ZIP size: 9,901,753 bytes; SHA-256: `41cbce7153ae2d171d1272a1d52f36efe8d7a1e8f12713e1fc2bbfb3c29143df`.
+- 54 members: manifest, user metadata, session index and 51 session JSON files. Manifest declares v3.
+- CRC validation passed; no duplicate member names.
+- All 51 index IDs match exactly one session file and each session's own ID; all index message counts match.
+- 7,714 messages and 8,035 fragments across the archive. All IDs are unique per session; every session has one root; all parents resolve; all messages are root-reachable; no cycles or disconnected records.
+- All 51 current-message pointers resolve to leaves. Across the archive, the active paths contain 7,302 messages and 412 connected off-path messages.
+- 18 multi-child parents occur in 9 sessions. Every parent is ASSISTANT and all children are USER; 17 parents have two children and one has six. No sibling ASSISTANT responses occur. Treat this as a structural pattern of user-originated branching; distinguish revised prompts from distinct continuations by inspecting content, and do not infer regeneration from child count.
+- Four messages are marked INCOMPLETE; all remain source records.
+- The only observed fragment types are REQUEST (3,857), RESPONSE (3,857), TOOL_SEARCH (147), CONTENT_RISK (114) and READ_LINK (60). Ordered fragment payloads are structured and must remain source-addressable.
+- No FILE fragments, explicit attachment paths or binary attachment members occur in this archive. This is a bounded finding for this export, not a provider-wide invariant.
+- The three previously inspected Library JSON specimens are byte-for-byte identical to their archive members.
+
+The earlier statement that archive inspection was blocked is retained as a historical state at the time of that handoff; it is superseded by this completed audit.
+
+### Action C — candidate test inventory
+
+The recursive tree for `jingxuliao/deepseek-export-kit` exposes `tests/test_kit.py` and five synthetic fixtures. The test module contains 12 unittest cases covering ZIP/JSON parsing, dates, error handling, export modes, non-UTF8 paths, attachments, branch fallback, cycles, unsafe filenames and CRC. Its expectations that invalid pointers fall back to a leaf and cycles are cut conflict with the project's no-silent-repair boundary. It does not establish lossless typed-fragment round-trip, source-array-order preservation or complete duplicate/unreferenced attachment auditing.
+
+The inspected default-branch trees for `selsie/DeepSeek-Chat-Archive-Migrator` and `AndVoido/dsh-deepseek-exporter` expose no visible test directory or test module. Their source-level affordances and limitations remain as recorded in the earlier investigation. No candidate code or test suite was executed; no dependency was selected.
+
+### Current next action
+
+Complete the comparative candidate source/test assessment, then derive the smallest evidence-grounded v3 source adapter and preserved representation. Build acceptance cases from the actual 51-session archive before any reversible Obsidian projection. No importer, runtime import, idempotence test or recovery test has been performed.
