@@ -74,4 +74,4 @@ The current architectural position and active/queued work are recorded in [the a
 
 No software has been installed, no runtime integration or interoperability test has been performed, no interface contract has been approved and no submodule has been created. The new topology/context positions are architectural investigation requirements, not implemented behaviour.
 
-See [the latest continuation trace](docs/continuation/2026-12-21-deepseek-v3-plus-scope-and-next-actions.md).
+See [the latest continuation trace](docs/continuation/2026-12-21-source-terrains-reconstruction-and-intermediary-architecture.md).
