@@ -29,6 +29,14 @@ DEEPSEEK_V3_FIXTURE=/path/to/deepseek_data-2026-11-25.zip \
 
 The real ZIP is intentionally not copied into Git. Its SHA-256, byte length and expected corpus counts are fixed in `tests/fixtures/deepseek-v3-2026-11-25.expected.json`; supply the original retained artifact to run that acceptance test.
 
+## Independently callable operations
+
+- `read_archive(path)` returns a `SourceArchive` after package/member/index validation. It does not reconstruct message relationships.
+- `reconstruct_structure(source)` returns graph/path and fragment views from a `SourceArchive`, without changing source records.
+- `inspect_archive(path)` is the convenience composition of those two operations.
+
+This separation makes source fidelity testable independently of structural reconstruction.
+
 ## Inspection CLI
 
 ```sh
