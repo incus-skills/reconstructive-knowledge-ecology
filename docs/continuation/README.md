@@ -28,6 +28,8 @@ The register is deliberately adaptive. Entries may be continued, narrowed, split
 - [Source identity/acquisition record hypothesis](../investigations/2026-12-16-source-identity-record-hypothesis.md)
 - [Source persistence surfaces](../investigations/2026-12-16-source-persistence-surfaces.md)
 - [Source authority and mutation boundaries](../investigations/2026-12-16-source-authority-mutation-boundaries.md)
+- [DeepSeek v3 adapter implementation and acceptance](../investigations/2026-12-21-deepseek-v3-adapter-implementation-and-acceptance.md)
+- [DSH-free runtime boundary and source-adapter separation](../investigations/2026-12-21-dsh-free-runtime-boundary-and-source-adapter-separation.md)
 - [Prior LLM Wiki proposals as independent perturbations](../investigations/2026-12-16-prior-llmwiki-proposals-as-independent-perturbations.md)
 - [Interface perturbation matrix](../investigations/2026-12-16-interface-perturbation-matrix.md)
 - [Acquisition and evidence interface boundary](../investigations/2026-12-16-acquisition-evidence-interface-boundary.md)
