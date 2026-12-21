@@ -36,17 +36,21 @@ Account metadata is not part of the knowledge-ingestion target by default. Do no
 ## Current OI-01 state
 
 - Export-level layout: observed and documented.
-- Per-session serialization: not yet inspected.
+- Per-session serialization: three Library specimens inspected (32, 200 and 858 messages); common envelope and typed ordered fragments observed.
 - ZIP versus expanded directory equivalence: not yet inspected.
-- Message/branch/tool/attachment relationship preservation: unknown.
+- Message parent relationships and fragment types observed; branch semantics (regeneration and prompt editing) and active-path meaning supplied by operator's external research, pending independent verification. Attachment completeness remains unknown.
 - Obsidian import mapping: not designed or tested.
 - Source immutability policy: still unresolved; specimen inspection does not decide it.
 
+## Updated structural findings
+
+See [DeepSeek branching, fragments and format generations](../investigations/2026-12-21-deepseek-branching-fragments-and-format-generations.md). The three specimens contain explicit parent_id relationships, an existing current_message_id reference, and ordered typed fragments. The largest sample contains non-sequential parent links and multi-child parents. Operator research identifies regeneration and prompt editing as the two branch operations, and current_message_id as the active branch leaf. Treat these semantics as operator-supplied external findings until checked against primary source material.
+
+The external landscape also identifies a classic export generation using conversations.json and a mapping tree. A format-neutral internal reconstruction model with version-specific adapters is a provisional direction, not an approved contract. Preserve source-native graph and fragment data; do not flatten branches or reorder fragments.
+
 ## Next bounded action
 
-Inspect one representative `chat_sessions/<uuid>.json` file. Capture exact top-level keys and representative message/event shapes, including IDs, ordering, role, content, timestamps, explicit parent/branch references, tool events and attachment references where present. Do not infer relationships from adjacency. Then inspect a second file if needed to separate required and optional fields. Compare ZIP members and expanded files by paths and hashes before choosing an acquisition boundary.
-
-The user needs to supply or make available the content of a representative per-session JSON file (redacting personal data and message content if desired, but retaining key names, types and relationship structure). No further architecture choice is needed before that inspection.
+Inspect the branch points in the 858-message specimen and verify regeneration versus prompt-editing patterns; inspect attachment references and compare them with ZIP members; acquire a classic-generation specimen and verify mapping/current_node/content/reasoning_content semantics; inspect candidate reference implementations and tests. No additional v3 session file is needed at this point.
 
 ## Repository changes
 
