@@ -43,6 +43,19 @@ class ImportBundleTests(unittest.TestCase):
         self.assertEqual(second.status, "unchanged")
         self.assertEqual(before, after)
 
+    def test_bundle_bytes_are_deterministic_when_source_filename_changes(self):
+        with TemporaryArchive() as temp:
+            source = make_zip(temp.path)
+            renamed_source = Path(temp._tmp.name) / "renamed-export.zip"
+            shutil.copyfile(source, renamed_source)
+            first_destination = Path(temp._tmp.name) / "bundle-one"
+            second_destination = Path(temp._tmp.name) / "bundle-two"
+            bundle.import_bundle(source, first_destination)
+            bundle.import_bundle(renamed_source, second_destination)
+            first_hashes = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in first_destination.iterdir()}
+            second_hashes = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in second_destination.iterdir()}
+        self.assertEqual(first_hashes, second_hashes)
+
     def test_different_source_revision_cannot_overwrite_existing_bundle(self):
         with TemporaryArchive() as temp:
             source_one = make_zip(Path(temp._tmp.name) / "one.zip", [session(title="one")])
