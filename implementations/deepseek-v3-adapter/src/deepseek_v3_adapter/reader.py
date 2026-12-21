@@ -19,9 +19,7 @@ import zipfile
 
 SUPPORTED_FORMAT_VERSION = 3
 _REQUIRED_MEMBERS = {"manifest.json", "user.json", "chat_session_index.json"}
-_OBSERVED_FRAGMENT_TYPES = {
-    "REQUEST", "RESPONSE", "TOOL_SEARCH", "CONTENT_RISK", "READ_LINK"
-}
+_OBSERVED_FRAGMENT_TYPES = {"REQUEST", "RESPONSE", "TOOL_SEARCH", "CONTENT_RISK", "READ_LINK"}
 
 
 class ArchiveValidationError(ValueError):
@@ -52,12 +50,14 @@ class SessionGraph:
     children_by_parent: Mapping[int, tuple[int, ...]]
     branch_parent_ids: tuple[int, ...]
     current_message_id: int
-    active_path: tuple[int, ...]  # root -> current, inclusive
-    off_active_path: tuple[int, ...]  # original source-array order
+    active_path: tuple[int, ...]
+    off_active_path: tuple[int, ...]
 
 
 @dataclass(frozen=True)
-class ArchiveSnapshot:
+class SourceArchive:
+    """Source-fidelity layer: package and parsed source records only."""
+
     archive_path: Path
     archive_size: int
     archive_sha256: str
@@ -65,17 +65,62 @@ class ArchiveSnapshot:
     manifest: Mapping[str, Any]
     user_metadata: Mapping[str, Any]
     session_index: tuple[Mapping[str, Any], ...]
-    sessions: tuple[Mapping[str, Any], ...]  # source index order; message arrays unchanged
-    graphs: tuple[SessionGraph, ...]
+    sessions: tuple[Mapping[str, Any], ...]
     members: tuple[MemberRecord, ...]
-    fragment_counts: Mapping[str, int]
-    incomplete_message_count: int
-    unknown_fragment_types: tuple[str, ...]
-    non_session_members: tuple[str, ...]
 
     @property
     def message_count(self) -> int:
         return sum(len(session["messages"]) for session in self.sessions)
+
+
+@dataclass(frozen=True)
+class ArchiveSnapshot:
+    """A source archive plus independently derived structural reconstruction."""
+
+    source: SourceArchive
+    graphs: tuple[SessionGraph, ...]
+    fragment_counts: Mapping[str, int]
+    incomplete_message_count: int
+    unknown_fragment_types: tuple[str, ...]
+
+    @property
+    def archive_path(self) -> Path:
+        return self.source.archive_path
+
+    @property
+    def archive_size(self) -> int:
+        return self.source.archive_size
+
+    @property
+    def archive_sha256(self) -> str:
+        return self.source.archive_sha256
+
+    @property
+    def format_version(self) -> int:
+        return self.source.format_version
+
+    @property
+    def session_index(self) -> tuple[Mapping[str, Any], ...]:
+        return self.source.session_index
+
+    @property
+    def sessions(self) -> tuple[Mapping[str, Any], ...]:
+        return self.source.sessions
+
+    @property
+    def members(self) -> tuple[MemberRecord, ...]:
+        return self.source.members
+
+    @property
+    def message_count(self) -> int:
+        return self.source.message_count
+
+    @property
+    def non_session_members(self) -> tuple[str, ...]:
+        return tuple(
+            member.name for member in self.source.members
+            if not member.name.startswith("chat_sessions/")
+        )
 
 
 def _sha256_file(path: Path) -> tuple[int, str]:
@@ -93,8 +138,8 @@ def _safe_member_name(name: str) -> bool:
         return False
     parts = name.split("/")
     if name.endswith("/"):
-        parts = parts[:-1]  # ordinary ZIP directory entry
-    if not parts or ":" in parts[0]:  # reject drive-qualified paths as well
+        parts = parts[:-1]
+    if not parts or ":" in parts[0]:
         return False
     return all(part not in {"", ".", ".."} for part in parts)
 
@@ -159,7 +204,6 @@ def _build_graph(session: Mapping[str, Any]) -> SessionGraph:
     if len(roots) != 1:
         diagnostics.append(f"session {session_id}: expected exactly one root, found {len(roots)}")
 
-    # Iterative parent-chain walk detects cycles without recursion-depth limits.
     completed: set[int] = set()
     for start in source_order:
         trail: list[int] = []
@@ -175,7 +219,6 @@ def _build_graph(session: Mapping[str, Any]) -> SessionGraph:
             current = parent_by_id[current]
         completed.update(trail)
 
-    # With one root, resolved parents and no cycles, every node must reach it.
     if len(roots) == 1:
         root = roots[0]
         for message_id in source_order:
@@ -219,12 +262,11 @@ def _build_graph(session: Mapping[str, Any]) -> SessionGraph:
     )
 
 
-def inspect_archive(archive_path: str | Path) -> ArchiveSnapshot:
-    """Inspect a DeepSeek v3 ZIP without writing to it or changing source ordering.
+def read_archive(archive_path: str | Path) -> SourceArchive:
+    """Read and validate the v3 package while preserving source records and order.
 
-    Unknown fragment types and extra archive members remain in the parsed source
-    records/member inventory. They are reported as opaque or unsupported; they are
-    not discarded or assigned invented semantics.
+    This source-fidelity layer does not reconstruct message relationships or
+    interpret fragment semantics.
     """
 
     path = Path(archive_path).expanduser().resolve()
@@ -249,7 +291,6 @@ def inspect_archive(archive_path: str | Path) -> ArchiveSnapshot:
         unsafe = [name for name in names if not _safe_member_name(name)]
         if unsafe:
             raise ArchiveValidationError([f"unsafe ZIP member paths: {unsafe}"])
-
         missing = sorted(_REQUIRED_MEMBERS - set(names))
         if missing:
             raise ArchiveValidationError([f"missing required ZIP members: {missing}"])
@@ -260,7 +301,7 @@ def inspect_archive(archive_path: str | Path) -> ArchiveSnapshot:
             if info.is_dir():
                 continue
             try:
-                data = archive.read(info.filename)  # reading validates this member's CRC
+                data = archive.read(info.filename)
             except (OSError, zipfile.BadZipFile, RuntimeError, NotImplementedError) as exc:
                 raise ArchiveValidationError([
                     f"ZIP member failed integrity/read check: {info.filename}: {exc}"
@@ -322,7 +363,6 @@ def inspect_archive(archive_path: str | Path) -> ArchiveSnapshot:
             f"session index/file mismatch; missing files={missing_files}, unindexed files={unindexed_files}"
         ])
 
-    # The index is the source-defined session ordering; never sort by title/time/ID.
     session_records = [session_records_by_id[session_id] for session_id in index_ids]
     index_by_id = {item["id"]: item for item in index_records}
     for session in session_records:
@@ -336,11 +376,27 @@ def inspect_archive(archive_path: str | Path) -> ArchiveSnapshot:
                 f"session {session_id}: index message_count {expected_count!r} does not match {len(messages)} source messages"
             ])
 
-    graphs = tuple(_build_graph(session) for session in session_records)
+    return SourceArchive(
+        archive_path=path,
+        archive_size=archive_size,
+        archive_sha256=archive_sha256,
+        format_version=version,
+        manifest=MappingProxyType(dict(manifest)),
+        user_metadata=MappingProxyType(dict(user_metadata)),
+        session_index=tuple(index_records),
+        sessions=tuple(session_records),
+        members=tuple(member_records),
+    )
+
+
+def reconstruct_structure(source: SourceArchive) -> ArchiveSnapshot:
+    """Derive graph/path and fragment inventory without modifying source records."""
+
+    graphs = tuple(_build_graph(session) for session in source.sessions)
     fragment_counts: Counter[str] = Counter()
     incomplete_count = 0
     unknown_types: set[str] = set()
-    for session in session_records:
+    for session in source.sessions:
         for message_position, message_raw in enumerate(session["messages"]):
             message = _require_mapping(message_raw, f"session {session['id']} messages[{message_position}]")
             if message.get("status") == "INCOMPLETE":
@@ -364,23 +420,16 @@ def inspect_archive(archive_path: str | Path) -> ArchiveSnapshot:
                 if fragment_type not in _OBSERVED_FRAGMENT_TYPES:
                     unknown_types.add(fragment_type)
 
-    non_session_members = tuple(
-        record.name for record in member_records
-        if not record.name.startswith("chat_sessions/")
-    )
     return ArchiveSnapshot(
-        archive_path=path,
-        archive_size=archive_size,
-        archive_sha256=archive_sha256,
-        format_version=version,
-        manifest=MappingProxyType(dict(manifest)),
-        user_metadata=MappingProxyType(dict(user_metadata)),
-        session_index=tuple(index_records),
-        sessions=tuple(session_records),
+        source=source,
         graphs=graphs,
-        members=tuple(member_records),
         fragment_counts=MappingProxyType(dict(fragment_counts)),
         incomplete_message_count=incomplete_count,
         unknown_fragment_types=tuple(sorted(unknown_types)),
-        non_session_members=non_session_members,
     )
+
+
+def inspect_archive(archive_path: str | Path) -> ArchiveSnapshot:
+    """Convenience composition of source reading and structural reconstruction."""
+
+    return reconstruct_structure(read_archive(archive_path))
