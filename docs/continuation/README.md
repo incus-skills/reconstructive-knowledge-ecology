@@ -1,14 +1,10 @@
 # Continuation ingress
 
-## Latest continuation
-
-- [2026-12-21 — Tree Reconstruction Lab repository access](2026-12-21-tree-reconstruction-lab-repository-access.md)
-
-
 Continuation records preserve the current observer position, the evidence traversed, bounded actions, decisions, unresolved questions and the next adequate investigative movement. They are traces, not summaries that replace the underlying investigation records.
 
 ## Latest continuation
 
+- [2026-12-21 — Tree Reconstruction Lab repository access](2026-12-21-tree-reconstruction-lab-repository-access.md)
 - [2026-12-21 — Comparative capability matrix and reconstruction lineage](2026-12-21-comparative-capability-matrix-and-reconstruction-lineage.md)
 - [2026-12-21 — Source terrains, reconstruction methods and intermediary architecture](2026-12-21-source-terrains-reconstruction-and-intermediary-architecture.md)
 
