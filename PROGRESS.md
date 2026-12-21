@@ -78,3 +78,11 @@ The current architectural position and active/queued work are recorded in [the a
 No software has been installed, no runtime integration or interoperability test has been performed, no interface contract has been approved and no submodule has been created. The new topology/context positions are architectural investigation requirements, not implemented behaviour.
 
 See [the latest continuation trace](docs/continuation/2026-12-21-comparative-capability-matrix-and-reconstruction-lineage.md).
+
+## Tree Reconstruction Lab repository artefact access — 2026-12-21
+
+- [x] Recover the exact Forgejo remote and historical successful push evidence from the Tree Reconstruction Lab session transcript.
+- [x] Inspect the separate public MFHIS TRL-100 discipline reference; record its blob identity and distinguish it from the lab repository.
+- [ ] **Blocked:** inspect the actual Tree Reconstruction Lab repository files and commit lineage. The remote hostname does not resolve in this execution environment and no Forgejo connector is available. Request a Git bundle (all refs/history) and, if applicable, a separate worktree snapshot for uncommitted changes.
+
+See [repository identity and access boundary](docs/investigations/2026-12-21-tree-reconstruction-lab-repository-identity-and-access.md) and the [latest continuation trace](docs/continuation/2026-12-21-tree-reconstruction-lab-repository-access.md). The session transcript and MFHIS discipline reference are not substitutes for the repository.
