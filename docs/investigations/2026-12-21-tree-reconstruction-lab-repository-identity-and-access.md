@@ -3,9 +3,9 @@
 ## Status
 
 - **Investigation:** OI-02, cross-terrain architecture and OE-owned DSH-free runtime.
-- **Status:** Repository identity recovered from the DeepSeek Tree Reconstruction Lab session; repository contents not yet accessible from this execution environment.
+- **Status:** Historical repository snapshot inspected and matched by commit identity to the session's recorded Forgejo origin/master state; current live Forgejo HEAD and uncommitted worktree remain unverified.
 - **Purpose:** Separate the in-session reconstruction of Tree from the actual Tree Reconstruction Lab repository artefacts and from the DeepSeek provider-native message graph.
-- **No repository files have been inspected or modified.** No current remote HEAD, branch history, file inventory or worktree status has been verified.
+- A matching GitHub-hosted snapshot has now been inspected. No repository files were modified. The live Forgejo HEAD after the recorded snapshot and any uncommitted worktree remain unverified.
 
 ## 1. Repository identity recovered from the session
 
@@ -45,7 +45,13 @@ This execution environment cannot currently access the Forgejo host:
 - Read-only `git ls-remote` against the HTTPS remote failed with DNS resolution error: `Could not resolve host: git.ring-zero.co.uk`.
 - No Forgejo/Gitea connector action is available in the connected tool set.
 
-This is an access limitation of the current environment. It does **not** establish that the repository is private, deleted, unavailable to the operator, or currently offline.
+This is an access limitation of the current environment. It does **not** establish that the Forgejo repository is private, deleted, unavailable to the operator, or currently offline.
+
+### Accessible GitHub snapshot and historical commit match
+
+The private GitHub repository `incus-skills/tree-reconstruction-lab`, branch `master`, was located and inspected. Its HEAD is `75706b27722f2e87af18d39c3687327030c01e6`. The DeepSeek session's message 509 records `75706b2 (HEAD -> master, origin/master)` and the same seven-commit history. Message 501 records that `origin` had been set to the Forgejo URL above. The GitHub snapshot therefore matches the exact commit state recorded as the historical Forgejo-tracking branch at 2026-10-08 11:50 UTC. This is a commit-identity match, not proof that GitHub is a live mirror or that Forgejo still has this HEAD.
+
+The inspected tree has 94 entries: 81 blobs (80 Markdown files and one `.gitignore`) and 13 tree entries. The root tree SHA is `f060af818a85baaea2089dfd56c478874affcb2c`. The seven-commit history and selected document identities/findings are recorded in [the repository snapshot inspection](2026-12-21-tree-reconstruction-lab-repository-snapshot-inspection.md).
 
 ## 3. Distinguish the available evidence
 
@@ -93,31 +99,38 @@ A separate public source is accessible in [incus-skills/MFHIS](https://github.co
 
 This is an accessible methodological reference in the MFHIS repository. It is **not** the separate `operational-ecology/tree-reconstruction-lab` repository and cannot stand in for its implementation artefacts or history.
 
-## 5. Acquisition needed to continue
+## 5. Remaining acquisition boundary
 
-The next step requires the actual Tree Reconstruction Lab repository snapshot. A Git bundle is preferred because this investigation concerns reconstruction lineage and the bundle preserves reachable commits and refs:
+The historical snapshot required for the first repository comparison is now available through the GitHub copy and matches the session's recorded Forgejo-tracking commit. A Git bundle is no longer required to inspect that historical state.
 
-```bash
-git bundle create tree-reconstruction-lab.bundle --all
-```
+A Git bundle or current repository snapshot is still required to establish:
+- the live Forgejo HEAD after the recorded 2026-10-08 state;
+- any later branches/tags or commits not present in the matching GitHub copy;
+- uncommitted working-tree changes;
+- whether the local repository contains material not pushed to either remote.
 
-Upload that bundle to the Library or conversation. If the repository has relevant uncommitted changes, include a separate working-tree snapshot because `git bundle` does not include uncommitted files.
+If those later states matter, obtain them separately; do not infer them from the historical snapshot.
 
-A source ZIP without `.git` is sufficient for a current file inventory, but not for reconstructing commit history, branches or file-level revision lineage.
+## 6. Inspection sequence and findings
 
-## 6. Inspection sequence once available
+The historical snapshot inspection is recorded in [Tree Reconstruction Lab repository snapshot inspection](2026-12-21-tree-reconstruction-lab-repository-snapshot-inspection.md). The targeted inspection covered the root/lab READMEs, tree inventory and commit history, provenance, baseline and layered terrains, Tree diagrams/topology/ecology/layers, methodology, experiments, ingresses, references and the single observer log.
 
-1. Establish bundle/archive integrity and inventory refs, commits and paths.
-2. Inspect root README and its two Mermaid diagrams; preserve canonical Mermaid source.
-3. Inspect `tree_reconstruction_lab/`, `docs/provenance/`, methodology, experiments, diagrams and any intended-structure references.
-4. Reconstruct file and commit lineage, including the cleanup/removal operations mentioned in the conversation. Distinguish historical files from current tree.
-5. Compare repository artefacts with the in-session reconstruction, retaining mismatches, corrections and unresolved differences.
-6. Compare both separately with the DeepSeek provider-native graph. Do not treat repository structure, analytical Tree representation and conversation topology as equivalent graphs.
-7. Update the empirical capability matrix with source references and evidence classes. Do not derive a universal schema or runtime interface from this one lab.
+The key comparison findings are:
+
+1. Tree of Life source artifact, operational Tree candidate graphs and the later Tree navigation discipline are distinct.
+2. The repository contains 10-node/22-edge, 11-node/22-channel and 14-state/24-link models; their relationship is unresolved.
+3. Traversal is contested: one document prescribes routes, another prohibits prescribed sequence, and the TOL alignment dialogue says traversal may be an observer projection pending observed failures.
+4. The generative-seed model and observer-dependent seed/environment partition are present; the later recursive declaration stack is in the conversation but not in a later repository commit.
+5. Historical overlays are preserved as semantic compression layers; the user's later superposition correction and operational-language layer must remain traceable.
+6. “Completed/confirmed” experiment labels are not backed by sufficient source locators or preserved test records in the snapshot.
+7. The repository snapshot's last commit predates later in-session formulations at messages 540 and 542.
+
+This was a targeted content inspection backed by a complete tree inventory, not a line-by-line review of all 80 Markdown files. No repository files were modified.
 
 ## Non-decisions
 
-- No claim that the current Forgejo repository has been inspected.
-- No assertion about its current HEAD, branch protection, visibility, completeness or uncommitted state.
-- No assumption that the repository README's diagrams are canonical representations of all in-session Tree concepts.
-- No merging of the in-session reconstruction, MFHIS discipline reference and actual lab repository into one reconstruction.
+- No claim that the current live Forgejo HEAD has been inspected.
+- No claim about uncommitted local changes or other refs.
+- No assertion that the GitHub copy is a live mirror; only its exact match to the historical commit recorded as `origin/master` is established.
+- No assumption that repository diagrams are canonical representations of all in-session Tree concepts.
+- No merging of the provider-native conversation graph, in-session reconstruction, Tree of Life baseline, operational candidate graphs, MFHIS discipline reference and repository corpus into one reconstruction.
