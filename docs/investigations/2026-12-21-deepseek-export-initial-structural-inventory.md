@@ -3,9 +3,9 @@
 ## Status and evidence boundary
 
 - **Investigation:** OI-01, DeepSeek export acquisition and Obsidian-vault import pilot.
-- **Status:** Initial export-level structure observed; per-session schema not yet inspected.
+- **Status:** Export-level structure and three representative v3 per-session schemas inspected. See [branching, fragments and format generations](2026-12-21-deepseek-branching-fragments-and-format-generations.md) for the expanded findings.
 - **Evidence:** User-supplied terminal output from a local export directory at `/var/tmp/deepseek`, including JSON renderings of `manifest.json` and `chat_session_index.json`, a redacted display of `user.json`, and a directory tree.
-- **Not inspected:** Raw file bytes, ZIP contents independently, any `chat_sessions/<uuid>.json` body, attachments or other unlisted files. No parser, import or runtime test has been run.
+- **Not inspected:** ZIP contents independently, attachment payloads/references in full, classic-generation specimens or other unlisted files. Three per-session JSON bodies were inspected from the Library. No parser, import or runtime test has been run.
 - **Privacy:** Account identifiers, contact details and other account-level fields in `user.json` are not needed for conversation reconstruction. Do not copy them into vault notes, logs, test fixtures or repository records. Treat export archives as sensitive.
 
 ## Directly observed export layout
@@ -43,7 +43,7 @@ The index is therefore a promising session-level catalogue and lookup surface. T
 
 1. **Export manifest/version boundary:** parser behaviour should be selected or validated against `export_format_version`; version 3 is the only version evidenced by this specimen.
 2. **Session identity boundary:** index `id` and per-session filename appear to provide a stable join key within this export. Stability across repeated exports, account scope and session revisions is not yet known.
-3. **Catalogue versus content:** the index carries session-level metadata and counts, while per-session files presumably carry message-level content. Their actual schema must be inspected before specifying message identity, ordering, parentage, branches, tool events, attachments or other fields.
+3. **Catalogue versus content:** the index carries session-level metadata and counts, while per-session files presumably carry message-level content. The three Library specimens establish a common session/message envelope with message IDs, parent_id, roles, status, timestamps and ordered fragments. See the follow-on investigation for sample-specific counts and boundaries.
 4. **Chronology:** `inserted_at` and `updated_at` are present at session level. Their semantics, timezone normalisation and relationship to message timestamps remain unverified.
 5. **Completeness checks:** `message_count` can be compared with parsed session content after inspection. It is not yet known whether it counts all message/event types or only user-visible messages.
 6. **Archive relationship:** compare ZIP member paths and hashes with expanded files before deciding which representation is acquisition input or whether they are identical copies.
@@ -55,7 +55,7 @@ The terminal transcript shows `cat` aliased to `bat --style=plain --color=always
 
 ## Next bounded inspection
 
-Inspect one representative `chat_sessions/<uuid>.json` file, preferably a session with a useful message count and a topic relevant to the project's reconstruction work. Record the complete top-level shape and representative message/event objects, preserving exact key names and types. Then inspect a second session if needed to distinguish invariant schema from optional fields.
+Inspect branch points and fragment payloads in the 858-message specimen; verify attachment references against ZIP members; then acquire a classic-generation specimen. The three current session specimens and their observed structural limits are documented in the follow-on investigation.
 
 Specifically test for:
 - session identity and metadata repeated from the index;
@@ -68,7 +68,7 @@ Specifically test for:
 - null, absent and polymorphic fields;
 - relationship between `message_count` and actual record counts.
 
-Do not infer a parent/branch structure from array order or adjacency. Mark absent fields as absent in this specimen, not as provider-wide guarantees. After this inspection, compare archive and expanded directory, then design the smallest reversible import pilot and its loss/omission report.
+Do not infer parent/branch structure from array order or adjacency. Preserve fragment array order exactly; do not sort by type or inferred phase. Mark absent fields as absent in this specimen, not as provider-wide guarantees. After this inspection, compare archive and expanded directory, then design the smallest reversible import pilot and its loss/omission report.
 
 ## Scope and supersession
 
