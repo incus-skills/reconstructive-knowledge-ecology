@@ -32,11 +32,14 @@ The same named concept may have different semantics in different terrains. For e
 
 ### Important Tree Reconstruction Lab qualification
 
-“Tree Reconstruction Lab” is the title of a DeepSeek conversation specimen, not evidence of a new provider serialization. It is useful precisely because it may contain an analytical tree/reconstruction discussed or constructed within a conversation whose provider-native graph is independently available. The two structures must be inspected and addressed separately:
+“Tree Reconstruction Lab” is the title of a DeepSeek conversation specimen, not evidence of a new provider serialization. Inspection of the session establishes that the in-session Tree is discussed as a navigable structural representation of relations and reachability. Its role is corrected through the session: an early formulation calls it a reconstructed instrument; later work positions it as a structural navigation discipline orthogonal to MFHIS and Calendar, coupled with them through the shared OE field. The final restatement at message 542 gives the current session position, but earlier formulations and corrections remain part of its reconstruction history.
+
+The accessible ZIP does **not** contain the actual `tree-reconstruction-lab` repository. It contains the conversation's directory listing and later Git-operation transcript. The repository's Markdown, diagrams and provenance records therefore remain to be inspected as separate artifacts. Address these three things separately:
 
 - **Provider graph:** source-native message identity, parent links, active pointer and ordered fragments.
-- **In-session tree/reconstruction:** an analytical representation expressed in the conversation; its structure, provenance, observer position and revisions must be established from the actual messages.
-- **Later observer reconstruction:** a further interpretation of the source and in-session representation, independently attributed and not silently merged with either.
+- **In-session Tree reconstruction:** the evolving analytical account, including definitions, corrections, seed model, traversal/re-entry experiment and its provenance.
+- **Tree Reconstruction Lab repository artifacts:** the actual Markdown, Mermaid diagrams, methodology, experiments and history; only the directory listing and selected textual descriptions are present in this conversation archive.
+- **Later observer reconstruction:** any subsequent interpretation of those sources, independently attributed and not silently merged with either.
 
 ## 3. Candidate shared capabilities — not yet interfaces
 
