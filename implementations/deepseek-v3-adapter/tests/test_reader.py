@@ -13,6 +13,7 @@ from deepseek_v3_adapter import (
     ArchiveValidationError,
     inspect_archive,
     read_archive,
+    read_member_bytes,
     reconstruct_structure,
 )
 from tests.helpers import TemporaryArchive, make_zip, message, session
@@ -49,6 +50,16 @@ class ArchiveReaderTests(unittest.TestCase):
             [fragment["type"] for fragment in snapshot.sessions[0]["messages"][3]["fragments"]],
             ["TOOL_SEARCH", "RESPONSE", "READ_LINK"],
         )
+
+    def test_raw_member_bytes_are_retrievable_and_archive_mutation_is_detected(self):
+        with TemporaryArchive() as temp:
+            make_zip(temp.path)
+            source = read_archive(temp.path)
+            raw = read_member_bytes(source, "chat_sessions/session-1.json")
+            self.assertEqual(json.loads(raw), source.sessions[0])
+            temp.path.write_bytes(temp.path.read_bytes() + b"changed")
+            with self.assertRaisesRegex(ArchiveValidationError, "identity changed"):
+                read_member_bytes(source, "chat_sessions/session-1.json")
 
     def test_source_read_and_graph_reconstruction_are_separate_operations(self):
         records = [message(1, None), message(2, 999)]
@@ -204,6 +215,21 @@ class RealExportAcceptanceTests(unittest.TestCase):
         self.assertEqual(dict(snapshot.fragment_counts), expected["fragment_counts"])
         self.assertEqual(list(snapshot.unknown_fragment_types), expected["unknown_fragment_types"])
         self.assertEqual(list(snapshot.non_session_members), expected["non_session_members"])
+        expected_session_fields = {"id", "title", "pinned", "current_message_id", "inserted_at", "updated_at", "messages"}
+        expected_message_fields = {"id", "parent_id", "role", "status", "thinking_enabled", "search_enabled", "accumulated_token_usage", "inserted_at", "fragments"}
+        self.assertTrue(all(expected_session_fields.issubset(session_record) for session_record in snapshot.sessions))
+        self.assertTrue(all(
+            expected_message_fields.issubset(message_record)
+            for session_record in snapshot.sessions for message_record in session_record["messages"]
+        ))
+        self.assertTrue(all(
+            graph.source_order_ids == tuple(message_record["id"] for message_record in session_record["messages"])
+            for graph, session_record in zip(snapshot.graphs, snapshot.sessions)
+        ))
+        self.assertEqual(
+            json.loads(read_member_bytes(snapshot.source, "manifest.json")),
+            {"export_format_version": 3},
+        )
 
 
 if __name__ == "__main__":
