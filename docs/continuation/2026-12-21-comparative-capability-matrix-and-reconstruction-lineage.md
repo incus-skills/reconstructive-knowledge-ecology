@@ -40,7 +40,7 @@ The initial matrix is grounded in the existing DeepSeek v3 adapter and archive a
 - Markdown segmentation/locators from scientific-paper argument/evidence reconstruction;
 - direct observations, implemented operations, derived structures, interpretive reconstruction and uninspected terrain.
 
-The Tree Reconstruction Lab title identifies a conversation specimen, not a new provider serialization. Its in-session reconstruction remains to be inspected directly before claims about its structure or provenance are made.
+The Tree Reconstruction Lab title identifies a conversation specimen, not a new provider serialization. The session has now been inspected: it preserves an evolving reconstruction of Tree as structural navigation, its correction from an early 'reconstructed instrument' framing, its orthogonal/coupled relationship with MFHIS and Calendar, the generative-seed model and the re-entry/traversal-record experiment. The active path selects children 385 and 485 at its two branch points; alternatives 379 and 483 remain off-path. The actual Tree Reconstruction Lab repository files are not in the ZIP, however; only a directory listing and Git-operation transcript are present. Repository-level inspection remains open.
 
 ## Revised OI-02 sequence
 
@@ -61,8 +61,8 @@ The Tree Reconstruction Lab title identifies a conversation specimen, not a new 
 
 ## Next bounded actions
 
-1. Inspect Tree Reconstruction Lab messages/fragments to identify the actual in-session reconstruction artifacts and source evidence.
-2. Compare that reconstruction with the provider-native graph and derived adapter index without collapsing them.
+1. Obtain or inspect the actual Tree Reconstruction Lab repository artifacts (Markdown, Mermaid diagrams, methodology, experiments and provenance/history). The ZIP currently supplies only a directory listing and Git-operation transcript.
+2. Compare those repository artifacts with the in-session reconstruction and the provider-native graph/derived adapter index without collapsing them.
 3. Complete a side-by-side comparison of the two Markdown segmentation approaches, retaining separate locators and transformation lineage.
 4. Identify an actual scientific paper specimen and formulate a reconstruction question requiring more than one convenient paragraph.
 5. Continue to ChatGPT export inspection when a real specimen is available.
