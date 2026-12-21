@@ -222,3 +222,33 @@ This completes a reproducible, tested DeepSeek v3 source importer into a portabl
 2. Specify a projection contract as an independent consumer, with preserved/transformed/inferred/omitted/unsupported reporting and deterministic regeneration.
 3. Continue the DSH-free runtime investigation using the DeepSeek and Markdown terrain comparison; inspect an actual ChatGPT export or scientific-document specimen before proposing a shared runtime interface.
 4. Add Python 3.11/CI verification only after establishing repository-level runtime policy.
+
+
+## Execution update — provisional projection contract recorded (2026-12-21)
+
+### Repository ingress reconciliation
+
+The live branch reference was checked through the GitHub commit endpoint. It resolves to `30fd2d823ff235812b4ee850dc0f1d8e6f609a61`. The live `main` ref resolves to `37986b6403ababe5b63a28e3464c209cc6153986`; GitHub comparison reports 219 commits ahead, 20 behind, with merge base `bb9bd852bdfd65adb37d7daf26473ad3a68c28cb`. The branch remains divergent. No merge or rebase was performed.
+
+The 28-test implementation state is present at the verified HEAD. The latest branch commit updates the continuation's older 27-test statement to 28 and adds bundle determinism coverage. The current `PROGRESS.md` already records 28 tests; the stale 27-test paragraph was in the prior continuation wording and has been corrected. This is a documentation reconciliation, not a fresh test execution in this action.
+
+### Projection contract
+
+A provisional target-independent contract is now recorded in [projection fidelity contract](../investigations/2026-12-21-projection-fidelity-contract.md). It treats preservation, reconstruction and projection as separate responsibilities and defines projection as a consumer of the first two layers, never their replacement.
+
+The contract covers source/reconstruction input identity, explicit selection, transformation lineage, relationship preservation, disclosure categories (preserved, transformed, inferred, omitted and unsupported), deterministic regeneration, revision binding, reversible writes and recovery. It explicitly distinguishes:
+
+- mechanical projection fidelity: whether the projection can be regenerated from pinned inputs with complete disclosure and no source mutation;
+- reconstructive usefulness: whether a human or independent agent can use the projection and its locators to continue, challenge or redirect inquiry.
+
+Passing the first does not establish the second. Claim-level evidence attribution remains distinct from document-level citation or source linking.
+
+### Existing Markdown evidence boundary
+
+The two historical LLM Wiki proposals remain separately preserved at `sources/perturbations/2026-12-16/MFHIS_llmwiki.md` and `MFHIS_llmwiki2.md`. The existing Markdown evidence-segmentation pilot records separate revision-bound segmentation for each proposal; their heading structures, source locators and conceptual differences must remain distinct. The prior segmentation pilot is evidence for source-relative segmentation, not a projection contract. The transformation/evidence-segmentation investigation's warning that extraction/synthesis does not establish claim-level attribution is carried forward.
+
+### Next bounded action
+
+Construct a small representative DeepSeek v3 Markdown projection from the preserved source bundle and separate reconstruction result. Include a branch point, active/off-path alternatives, ordered typed fragments and an incomplete record where available. Produce a disclosure/lineage sidecar without prematurely selecting its format. Test deterministic regeneration, target re-import/idempotence, conflict and interrupted-write recovery, then separately assess whether an independent observer can resume a bounded inquiry and identify limitations.
+
+No Obsidian-specific architecture, universal graph model, source immutability policy or concurrent-writer protocol has been selected.
