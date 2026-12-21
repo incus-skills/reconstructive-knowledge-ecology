@@ -4,7 +4,7 @@
 
 - Repository: incus-skills/reconstructive-knowledge-ecology
 - Working branch: investigation/candidate-affordance-reconnaissance
-- OI-01 remains active; no importer has been implemented or tested.
+- OI-01 remains active. A standalone v3 source reader and separate structural reconstruction operation have been implemented and tested; no Markdown/Obsidian target importer has been implemented.
 - The v3 message schema has been inspected in three Library specimens (32, 200 and 858 messages).
 - The operator has explicitly bounded importer compatibility to DeepSeek v3 and later. Classic/older exports are out of scope because the operator does not have access to them.
 - A future v4 may require a new adapter, internal-model changes, or both. This is an open compatibility question, not a reason to delay v3 work.
@@ -158,3 +158,45 @@ This is not an approved internal schema or implementation. Inspection of the wor
 ### Current next action
 
 Turn the source-grounded acceptance corpus into executable tests in an explicitly chosen implementation location/runtime, then implement and test a source-only v3 adapter before designing the Obsidian projection. No importer code or test harness has been added; no import, idempotence or recovery test has been performed.
+
+
+## Execution update — source adapter implemented and DSH-free runtime investigation opened (2026-12-21)
+
+### Repository/runtime boundary investigation
+
+The working branch was inspected recursively before code was added. Its 50 tracked paths were project documentation, ingress, investigations/continuations, skills provenance notes and historical perturbations; there was no source package, runtime metadata, dependency manifest, build configuration, test scaffold or CI workflow. The newer `main` tree was also inspected (23 paths, documentation-oriented, no competing runtime convention). No existing package boundary could responsibly be reused.
+
+A bounded standalone Python package was therefore placed at `implementations/deepseek-v3-adapter/`, rather than creating a repository-wide core package. It uses Python 3.11+ language/library features and only the standard library. Runtime verification was performed with Python 3.13.5; Python 3.11 itself remains untested. There is no build backend or install step: the package is run from `src/` using `PYTHONPATH`. This is a provisional pilot boundary, not a final runtime or component decomposition.
+
+### Source fidelity and structural reconstruction
+
+The package exposes distinct operations:
+
+- `read_archive(path)` validates ZIP integrity, required package members, explicit v3 manifest, index/session correspondence and message counts. It returns source records and source ordering without building the message graph.
+- `reconstruct_structure(source)` separately derives graph/path and fragment inventory, preserving source records and ordering.
+- `inspect_archive(path)` composes the two operations.
+- `python -m deepseek_v3_adapter <archive.zip>` emits aggregate metadata only; it does not print user metadata or conversation contents.
+
+The source ZIP is read-only and remains the byte-level authority. Archive hash/size and per-member identity/CRC/SHA-256 are recorded. Session records follow the source index order; each session's message array and each message's fragment array remain in source order. Child ordering follows source-array order. Unknown fields and fragment payloads remain in the parsed records; unknown fragment types are reported without invented semantics. The four INCOMPLETE records remain available.
+
+Structural errors are explicit. Missing/invalid current pointers and non-leaf pointers fail; there is no fallback. Duplicate IDs, unresolved parents, cycles, invalid root/disconnection, unsupported versions, duplicate ZIP members, unsafe paths, CRC failures and index/count mismatches are rejected. No branch-operation label is inferred.
+
+Implementation and acceptance details are recorded in [DeepSeek v3 adapter implementation and acceptance](../investigations/2026-12-21-deepseek-v3-adapter-implementation-and-acceptance.md).
+
+### Executable acceptance result
+
+**17 tests passed** on Python 3.13.5 with the retained original ZIP supplied through `DEEPSEEK_V3_FIXTURE`. The fixed expected-value fixture pins SHA-256 `41cbce7153ae2d171d1272a1d52f36efe8d0a7e8f12713e1fc2bbfb3c29143df` and 9,901,753 bytes. The real archive test verifies 54 members, 51 sessions, 7,714 messages, 7,302 active-path messages, 412 off-path messages, 18 branch points, four INCOMPLETE messages and all five fragment counts. Synthetic tests cover source/graph separation, source/index/message/fragment ordering, opaque fields/types, pointer failures, graph anomalies, index mismatch, ZIP duplicate/path/CRC faults, extra-member inventory and deterministic read-only inspection. `compileall` also passed.
+
+This establishes source fidelity and structural reconstruction for the supplied v3 specimen. It does **not** establish projection fidelity, target import idempotence or recovery. No Obsidian or Markdown output has been generated.
+
+### Parallel DSH-free runtime investigation
+
+The operator's DSH-free objective is now a parallel investigation, recorded in [DSH-free runtime boundary and source-adapter separation](../investigations/2026-12-21-dsh-free-runtime-boundary-and-source-adapter-separation.md). The DeepSeek adapter is a source-specific first component, not the eventual runtime or universal graph ontology. A common runtime contract must be derived from more than one structurally distinct source terrain; do not force flattened transcripts, scientific literature, human-authored material or reconstructed ecologies into DeepSeek's parent graph.
+
+### Current next actions
+
+1. Continue OI-01 by specifying the projection as an independent consumer. Require explicit preserved/transformed/inferred/omitted/unsupported reporting, deterministic Markdown regeneration, reversible target writes, re-import, target-side idempotence and recovery.
+2. Continue OI-02 in parallel by inspecting a second structurally distinct source terrain and identifying which runtime capabilities are genuinely shared versus terrain-specific.
+3. Add CI/Python 3.11 verification only after deciding a repository-level runtime policy. No CI convention existed at ingress.
+
+The source adapter is a tested first component, not a completed Obsidian importer and not the DSH-free runtime.
