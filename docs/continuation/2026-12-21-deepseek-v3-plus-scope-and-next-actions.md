@@ -185,18 +185,18 @@ Implementation and acceptance details are recorded in [DeepSeek v3 adapter imple
 
 ### Executable acceptance result
 
-**19 tests passed** on Python 3.13.5 with the retained original ZIP supplied through `DEEPSEEK_V3_FIXTURE`. The fixed expected-value fixture pins SHA-256 `41cbce7153ae2d171d1272a1d52f36efe8d0a7e8f12713e1fc2bbfb3c29143df` and 9,901,753 bytes. The real archive test verifies 54 members, 51 sessions, 7,714 messages, 7,302 active-path messages, 412 off-path messages, 18 branch points, four INCOMPLETE messages and all five fragment counts. Synthetic tests cover source/graph separation, source/index/message/fragment ordering, opaque fields/types, pointer failures, graph anomalies, index mismatch, ZIP duplicate/path/CRC faults, extra-member inventory and deterministic read-only inspection. `compileall` also passed.
+**19 tests passed** on Python 3.13.5 with the retained original ZIP supplied through `DEEPSEEK_V3_FIXTURE`. The fixed expected-value fixture pins SHA-256 `41cbce7153ae2d171d1272a1d52f36efe8d0a7e8f12713e1fc2bbfb3c29143df` and 9,901,753 bytes. The real archive test verifies 54 members, 51 sessions, 7,714 messages, 7,302 active-path messages, 412 off-path messages, 18 branch points, four INCOMPLETE messages and all five fragment counts. Synthetic tests cover source/graph separation, source/index/message/fragment ordering, observed session/message field inventory, opaque fields/types, exact raw member retrieval and mutation detection, pointer failures, graph anomalies, index mismatch, ZIP duplicate/path/CRC faults, extra-member inventory and deterministic read-only inspection. `compileall` also passed.
 
 This establishes source fidelity and structural reconstruction for the supplied v3 specimen. It does **not** establish projection fidelity, target import idempotence or recovery. No Obsidian or Markdown output has been generated.
 
 ### Parallel DSH-free runtime investigation
 
-The operator's DSH-free objective is now a parallel investigation, recorded in [DSH-free runtime boundary and source-adapter separation](../investigations/2026-12-21-dsh-free-runtime-boundary-and-source-adapter-separation.md). The DeepSeek adapter is a source-specific first component, not the eventual runtime or universal graph ontology. A common runtime contract must be derived from more than one structurally distinct source terrain; do not force flattened transcripts, scientific literature, human-authored material or reconstructed ecologies into DeepSeek's parent graph.
+The operator's DSH-free objective is now a parallel investigation, recorded in [DSH-free runtime boundary and source-adapter separation](../investigations/2026-12-21-dsh-free-runtime-boundary-and-source-adapter-separation.md). The first cross-source pass now compares DeepSeek v3 with the revision-bound Markdown documentary specimen in [Cross-source affordance comparison](../investigations/2026-12-21-cross-source-affordance-comparison-deepseek-v3-and-markdown.md). The DeepSeek adapter is a source-specific first component, not the eventual runtime or universal graph ontology. A common runtime contract must be derived from more than one structurally distinct source terrain; do not force flattened transcripts, scientific literature, human-authored material or reconstructed ecologies into DeepSeek's parent graph.
 
 ### Current next actions
 
 1. Continue OI-01 by specifying the projection as an independent consumer. Require explicit preserved/transformed/inferred/omitted/unsupported reporting, deterministic Markdown regeneration, reversible target writes, re-import, target-side idempotence and recovery.
-2. Continue OI-02 in parallel by inspecting a second structurally distinct source terrain and identifying which runtime capabilities are genuinely shared versus terrain-specific.
+2. Continue OI-02 from the DeepSeek/Markdown comparison by inspecting an actual ChatGPT export or scientific-document specimen when available; do not infer its structure from either existing format.
 3. Add CI/Python 3.11 verification only after deciding a repository-level runtime policy. No CI convention existed at ingress.
 
 The source adapter is a tested first component, not a completed Obsidian importer and not the DSH-free runtime.
