@@ -88,6 +88,6 @@ Before specifying general source mutation permissions or implementing a source r
 ## Continuation
 
 - Continuation ingress: [docs/continuation/README.md](docs/continuation/README.md)
-- Latest trace: [2026-12-17 reconstructive context and investigation priorities](docs/continuation/2026-12-17-reconstructive-context-and-investigation-priorities.md)
+- Latest trace: [2026-12-21 DeepSeek v3+ scope and next actions](docs/continuation/2026-12-21-deepseek-v3-plus-scope-and-next-actions.md)
 - Live register: [outstanding investigations and adaptive priorities](docs/investigations/2026-12-17-outstanding-investigations.md)
-- Next bounded action: resume the actual DeepSeek export acquisition/serialization inspection; do not invent an export specimen or design its parser before inspection.
+- Next bounded action: inspect exact branch-point parent/child records in the 858-message specimen, then verify active-path derivation. No additional operator input is presently required.
