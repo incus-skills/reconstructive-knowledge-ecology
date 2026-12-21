@@ -82,3 +82,8 @@ A common runtime contract may eventually expose capability declarations and prov
 5. Establish the OE-owned runtime boundary from demonstrated cross-source needs, not by extending the DeepSeek package into a premature universal core.
 
 No source registry, universal graph model, runtime framework, package dependency or Obsidian integration is selected by this record.
+
+
+## Governing acceptance distinction
+
+The runtime investigation is governed by the distinction: **successful ingestion preserves the source; successful reconstruction recovers its load-bearing structure; successful operation makes that structure available for continuing inquiry.** These are separate acceptance claims. The DeepSeek adapter currently tests the first two for one provider-native export. The third requires a separately evidenced runtime and projection, and cannot be inferred from successful parsing or graph validation.
