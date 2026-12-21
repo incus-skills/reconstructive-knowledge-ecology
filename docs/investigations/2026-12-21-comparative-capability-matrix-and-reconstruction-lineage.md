@@ -1,0 +1,103 @@
+# Comparative capability matrix and reconstruction lineage
+
+## Status and purpose
+
+- **Status:** Initial evidence map; incomplete and explicitly provisional.
+- **Investigation:** OI-02 — cross-terrain architecture and OE-owned DSH-free runtime.
+- **Purpose:** Compare existing source adapters, specimens and reconstruction/segmentation approaches before proposing common interfaces. This is an empirical inventory, not an intermediary schema, ontology or component design.
+- **Governing correction:** One source/revision may support multiple competing or complementary reconstructions. Reconstruction history is preserved independently from source, observer interpretation, inquiry-context and projection histories.
+
+## 1. Comparison discipline
+
+Keep these evidence classes distinct in every row:
+
+1. **Source-native evidence:** bytes, records, ordering, links, typed payloads and metadata actually supplied by the source.
+2. **Adapter preservation:** what the source-specific reader retains and how it exposes exact source material.
+3. **Derived source structure:** mechanically validated or calculated structure, such as a parent index or heading locator.
+4. **Analytical reconstruction:** load-bearing relationships inferred or reconstructed for a purpose, with evidence and observer position.
+5. **Projection:** a target-specific rendering of selected material.
+
+The same named concept may have different semantics in different terrains. For example, a provider parent pointer, Markdown heading ancestry and an argument dependency are not interchangeable edges.
+
+## 2. Initial capability matrix
+
+| Terrain/artifact | Native units and ordering | Native structure / preserved affordances | Derived or reconstructed structure | Locators and provenance | Alternatives, observer position and uncertainty | Current boundary / gap |
+|---|---|---|---|---|---|---|
+| DeepSeek v3 archive | ZIP members; manifest, user metadata, session index, per-session JSON; message-array and fragment-array order | Session/message IDs, `parent_id`, `current_message_id`, status, typed ordered fragments; original ZIP retained | Adapter derives validated parent/child indexes, roots, branch points, active path, off-path records and fragment inventory | Archive and member SHA-256; member inventory; session ID/message ID/fragment position; adapter ID/version in bundle | Branch alternatives and INCOMPLETE records remain visible; adapter does not infer branch intent or observer cognition | Source preservation and structural derivation implemented; no conversation-specific analytical reconstruction or inquiry construction in adapter |
+| Tree Reconstruction Lab session | DeepSeek session with 540 messages; source order distinct from parent traversal and active path | Two multi-child parents (378, 482), active pointer 542, typed fragments and INCOMPLETE message 250 | The session is the selected specimen for examining a tree/reconstruction expressed in conversation. Its reconstruction must be extracted and assessed separately from adapter-derived provider topology | Provider locators available by session/message/fragment; analytical artifact identity and method lineage not yet recorded | Need inspect what the tree representation preserves, derives, interprets, omits and how alternatives/observer position are represented | Not a separate provider format. Do not conflate the in-session reconstruction with the native DeepSeek graph or assume the reconstruction is already independently versioned |
+| PERT-LLMWIKI-01 Markdown | One revision-bound Markdown file; document order, headings, paragraphs, tables, lists, fences | Heading hierarchy, line/block order, authored diagrams and prose; 1,406 lines in captured specimen | Pilot proposes heading-path + line-range segments; semantic atomicity is not assumed | Git blob SHA and captured SHA-256 recorded separately; heading path and line range; finer block locator where needed | Source-authored diagrams/claims are evidence of what the proposal says, not independently verified OE relationships | Segmentation is a source-location operation; argument reconstruction remains separate |
+| PERT-LLMWIKI-02 Markdown | Separate 815-line Markdown source; its own document order and hierarchy | Distinct headings, tables, code blocks and an explicit append-only event-history proposal | Separate pilot segmentation; its differences from PERT-01 remain visible | Separate Git blob SHA and captured SHA-256; revision-bound heading/line locator | Upload timestamps do not establish authorial revision lineage; do not assume PERT-02 supersedes PERT-01 | Preserve as an independent perturbation, not a merged or sequentially canonical proposal |
+| Scientific paper | **Not yet inspected** | Expected document hierarchy, figures/tables/equations/citations only as a specimen-dependent observation; do not predeclare extraction success | Need a bounded argument/evidence reconstruction spanning sections and at least one non-prose evidence object or qualification | Page/region, section and figure/table locators to be established from actual specimen and extraction method | Must distinguish author claims, reported observations, methodological limits and observer reconstruction | No specimen or paper-specific reconstruction method yet; CTSC is shared investigative capability, not a paper parser |
+| ChatGPT export | **No actual export specimen inspected** | No source-native affordances asserted | No reconstruction contract inferred | Must establish export identity, revision and source-relative locators from actual export | Branch/current-path/content semantics remain unknown until inspected | Do not assume DeepSeek mapping or graph equivalence |
+
+### Important Tree Reconstruction Lab qualification
+
+“Tree Reconstruction Lab” is the title of a DeepSeek conversation specimen, not evidence of a new provider serialization. It is useful precisely because it may contain an analytical tree/reconstruction discussed or constructed within a conversation whose provider-native graph is independently available. The two structures must be inspected and addressed separately:
+
+- **Provider graph:** source-native message identity, parent links, active pointer and ordered fragments.
+- **In-session tree/reconstruction:** an analytical representation expressed in the conversation; its structure, provenance, observer position and revisions must be established from the actual messages.
+- **Later observer reconstruction:** a further interpretation of the source and in-session representation, independently attributed and not silently merged with either.
+
+## 3. Candidate shared capabilities — not yet interfaces
+
+The current evidence supports testing the recurrence and semantics of these capabilities:
+
+| Candidate capability | Evidence already present | Cross-terrain question still open |
+|---|---|---|
+| Source identity and exact revision | DeepSeek archive digest; Markdown Git blob and captured-byte digests | What identity/revision distinction works for mutable, exported and composite sources? |
+| Source-relative location | DeepSeek member/message/fragment positions; Markdown heading/line locators | How are locators resolved, validated and retained across source revisions? |
+| Ordering preservation | DeepSeek session/message/fragment order; Markdown document/block order | Which orders are source-native, derived, or presentation-only in each terrain? |
+| Raw/derived separation | DeepSeek source records vs graph index; Markdown source bytes vs segmentation | What is the minimal common lineage link without common payload schema? |
+| Transformation provenance | DeepSeek adapter version and bundle metadata; Markdown segmentation proposal | Which parameters, tools, versions and observer actions materially affect reproducibility? |
+| Coverage and limitation reporting | DeepSeek validation errors/unknown fragment types; Markdown locator granularity limits | How are absent, opaque, incomplete, ambiguous and unsupported features reported consistently without flattening semantics? |
+| Multiple reconstructions per source | LLM Wiki perturbations explicitly propose multiple projections and append-only history; project architecture now requires plural reconstructions | How are competing/complementary reconstructions identified, compared and superseded without canonical collapse? |
+| Observer/interpretation lineage | Session Thread Mining requirements and the two Markdown proposals' distinct observer-oriented proposals | What evidence/context and observer position must accompany each interpretive revision? |
+| Inquiry-context lineage | Existing retrieval/context requirements | How are selection, traversal, sufficiency and omissions tied to exact input revisions? |
+| Projection lineage | Provisional projection fidelity contract | How are target, transformation, omissions, regeneration and target-side recovery tied to the inquiry revision? |
+
+A capability is genuinely shared only if its meaning and operational tests survive more than one terrain. Similar field names are insufficient.
+
+## 4. Reconstruction lineage: independent revision domains
+
+The ecology must retain the history of its own reconstruction. These revision domains are related but independently mutable:
+
+| Domain | Revision event | Minimum lineage questions |
+|---|---|---|
+| Source | New acquisition or changed source bytes/state | Which logical source? Which exact revision? How acquired and verified? |
+| Reconstruction | New or revised structural reconstruction | Which source/reconstruction revisions were inputs? Which method/version? Which evidence and derivation? |
+| Observer interpretation | New interpretation, challenge or changed assessment | Who/what observed? From which position and available context? Why did the interpretation change? |
+| Inquiry context | New task-specific selection or traversal | Which task, seed/observation point, inputs, alternatives and omissions? Why was this context sufficient? |
+| Projection | New target rendering or regenerated output | Which inquiry/reconstruction revision? Which target and transformation? What was preserved, changed, inferred or omitted? |
+
+The following relationships must remain expressible without assuming a particular storage mechanism:
+
+- A source revision can have multiple reconstruction revisions.
+- A reconstruction may depend on multiple source revisions and/or prior reconstructions.
+- Reconstructions may be complementary, competing, differently scoped or independently produced.
+- An observer interpretation may challenge a reconstruction without altering it.
+- A new source revision may alter one reconstruction while leaving others valid for their original scope.
+- An inquiry context may combine several reconstructions and preserve disagreement.
+- A projection may be revised without changing its underlying reconstruction or inquiry.
+- Supersession records a disposition and rationale; it does not erase the superseded state.
+
+A later observer should be able to recover what changed, why, on what evidence, by which method and observer, and what earlier state remains usable. This is a lineage requirement, not an endorsement of append-only storage, event sourcing or a particular version-control design.
+
+## 5. Questions for the next empirical passes
+
+1. In Tree Reconstruction Lab, identify the exact in-session tree/reconstruction artifacts and their message/fragment evidence. Is the tree a source-authored proposal, an observer reconstruction, a projection, or a changing combination?
+2. Compare the DeepSeek adapter's mechanically derived graph with the in-session reconstruction without treating either as canonical.
+3. For PERT-LLMWIKI-01 and PERT-LLMWIKI-02, record the actual segmentation differences, locators, transformation lineage and any independent reconstructions proposed by each.
+4. Inspect a real scientific paper. Choose a bounded claim whose support depends on material across sections, figures/tables, method and qualification; record both source locators and reconstructed dependencies.
+5. Inspect an actual ChatGPT export when available. Do not fill the gap with assumptions from DeepSeek.
+6. Revisit each candidate shared capability and record counterexamples, terrain-specific semantics and testable acceptance conditions.
+7. Derive the runtime boundary only after the matrix exposes recurring operational needs and incompatible assumptions.
+
+## 6. Non-decisions
+
+- No universal source ontology, canonical graph or intermediary schema.
+- No single canonical reconstruction per source.
+- No common analytical chunk unit.
+- No selected event-log, append-only, version-control or persistence mechanism.
+- No DSH, Obsidian or Markdown runtime dependency.
+- No Tree Reconstruction Lab Markdown projection implementation yet.
+- No claim that the scientific-paper or ChatGPT terrain has been inspected.
