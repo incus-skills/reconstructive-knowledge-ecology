@@ -30,29 +30,20 @@ The architecture record now states:
 
 ## Comparative capability matrix
 
-Created [comparative capability matrix and reconstruction lineage](../investigations/2026-12-21-comparative-capability-matrix-and-reconstruction-lineage.md).
+The initial matrix remains provisional and is bounded to the DeepSeek v3 adapter/archive, the two independent LLM Wiki Markdown perturbations, and explicitly uninspected documentary/ChatGPT terrains. The 540-message DeepSeek session titled “Tree Reconstruction Lab” is included only as a provider-export structural edge case (message graph, two branch points and an INCOMPLETE record). Its topical reconstruction and separate repository are not in scope and do not direct the architecture.
 
-The initial matrix is grounded in the existing DeepSeek v3 adapter and archive audit, Tree Reconstruction Lab specimen selection, and the two separately preserved LLM Wiki Markdown perturbations. It explicitly distinguishes:
+The primary DeepSeek projection specimen is the 858-message Docker Meta-stack session: 858 graph messages, 662 active-path messages, 196 connected alternatives and three multi-child parents. Keep source-array order, complete graph, active path and off-path alternatives distinct. Do not conflate provider-native graph structure with an interpretation of why a branch was created.
 
-- DeepSeek provider-native message graph from the adapter's mechanically derived graph/path index;
-- the Tree Reconstruction Lab in-session tree/reconstruction from the provider graph and any later observer reconstruction;
-- PERT-LLMWIKI-01 and PERT-LLMWIKI-02 as independent source perturbations, not an assumed sequential revision;
-- Markdown segmentation/locators from scientific-paper argument/evidence reconstruction;
-- direct observations, implemented operations, derived structures, interpretive reconstruction and uninspected terrain.
+## Revised OI-01 projection sequence
 
-The Tree Reconstruction Lab title identifies a conversation specimen, not a new provider serialization. The session has now been inspected: it preserves an evolving reconstruction of Tree as structural navigation, its correction from an early 'reconstructed instrument' framing, its orthogonal/coupled relationship with MFHIS and Calendar, the generative-seed model and the re-entry/traversal-record experiment. The active path selects children 385 and 485 at its two branch points; alternatives 379 and 483 remain off-path. The actual Tree Reconstruction Lab repository files are not in the ZIP. However, a GitHub-hosted snapshot was found whose full HEAD `75706b27722f2e87af18d39c3687327030c01e6` exactly matches the `75706b2 (HEAD -> master, origin/master)` commit recorded in session message 509. Message 501 records the Forgejo origin URL. The historical repository snapshot has therefore been inspected; current Forgejo HEAD and uncommitted worktree state remain unverified. See [the repository snapshot inspection](../investigations/2026-12-21-tree-reconstruction-lab-repository-snapshot-inspection.md).
-
-## Revised OI-02 sequence
-
-1. DeepSeek v3 adapter/archive: map source records, exact access, validation, graph/path derivation, fragment handling, bundle and provenance.
-2. Tree Reconstruction Lab historical repository snapshot and in-session reconstruction: build artifact-level lineage across baseline/overlay records, operational graph candidates, cross-cultural projections, protocols, seed model and messages 443–480/460/464/471/540/542. Keep the provider-native graph separate.
-3. LLM Wiki specimens: compare both independent Markdown source perturbations and retain their conceptual differences and separate locators; the current pilot applies one shared locator strategy, not two proven segmentation algorithms.
-4. Scientific paper: inspect an actual specimen and define a bounded cross-section argument/evidence reconstruction task.
-5. ChatGPT export: inspect actual native serialization when available.
-6. Cross-terrain comparison: identify shared capabilities, terrain-specific structures, incompatible assumptions and counterexamples.
-7. Runtime boundary: derive minimum OE₁ orchestration only from recurring evidenced requirements.
+1. Inspect the existing adapter output for the Docker Meta-stack specimen and verify exact source message/fragment locators, source-array order, parent/child ancestry, active-path membership and off-path alternatives.
+2. Build a minimal Markdown projection plus a disclosure/lineage sidecar. Distinguish source-native facts, mechanically derived structure, projection-created navigation and interpretation.
+3. Report preserved, transformed, inferred, omitted and unsupported material. State explicitly that the primary specimen has no INCOMPLETE message; exercise INCOMPLETE preservation separately against the 540-message secondary specimen without analysing its subject matter.
+4. Test deterministic regeneration, exact input binding, target re-import, idempotence, conflict handling, staging/rollback and recovery without mutating the source ZIP or portable bundle.
+5. Assess reconstructive usefulness independently of mechanical projection fidelity.
 
 ## Investigation register and progress
+
 
 - OI-02 remains active but its immediate deliverable is now the comparative capability matrix and reconstruction-lineage analysis.
 - OI-01's Tree Reconstruction Lab projection remains deferred; specimen selection and adapter work are retained.
@@ -65,11 +56,9 @@ A Library inventory found no PDF files, and semantic search for a scientific art
 
 ## Next bounded actions
 
-1. Build the artifact-level lineage map across the repository snapshot and the session's later corrections; keep all graph candidates, layer variants and observer interpretations independently addressable.
-2. Reconcile cross-cultural “completed/confirmed” labels with source passages, locators and test evidence.
-3. Compare PERT-LLMWIKI-01 and PERT-LLMWIKI-02 as separate Markdown perturbations, without claiming separate segmentation algorithms.
-4. Identify an actual scientific paper specimen and formulate a cross-section argument/evidence reconstruction question.
-5. Inspect a ChatGPT export when a real specimen is available.
-6. Reassess shared capabilities and lineage contracts only after the matrix has been tested against these terrains.
-
-No operator input is currently required for the documentary work supported by the historical snapshot. A current Forgejo bundle is only needed to verify later remote or uncommitted state.
+1. Complete the Docker Meta-stack Markdown projection and disclosure/lineage sidecar.
+2. Test deterministic regeneration, target-side idempotence, conflicts and recovery; keep source preservation immutable during the pilot.
+3. Conduct an independent observer assessment of reconstructive usefulness.
+4. Resume cross-terrain comparison using PERT-LLMWIKI-01 and PERT-LLMWIKI-02 as separate Markdown perturbations.
+5. Identify an actual scientific-paper specimen and inspect a ChatGPT export when one is available.
+6. Derive shared capabilities and the DSH-free runtime boundary only after those empirical comparisons; preserve counterexamples and non-decisions.
