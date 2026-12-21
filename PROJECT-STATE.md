@@ -50,6 +50,7 @@ Source-level investigations have examined:
 
 The following provisional records are maintained:
 - [DeepSeek export initial structural inventory](docs/investigations/2026-12-21-deepseek-export-initial-structural-inventory.md)
+- [DeepSeek branching, fragments and format generations](docs/investigations/2026-12-21-deepseek-branching-fragments-and-format-generations.md)
 - [Agent-context requirements](docs/investigations/2026-12-16-agent-context-requirements.md)
 - [Source-to-context lineage hypothesis](docs/investigations/2026-12-16-source-to-context-lineage-hypothesis.md)
 - [Source identity/acquisition record hypothesis](docs/investigations/2026-12-16-source-identity-record-hypothesis.md)
