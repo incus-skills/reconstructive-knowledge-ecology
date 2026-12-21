@@ -39,7 +39,8 @@
 ## Practical implementation investigations
 
 - [x] **OI-01a:** Record the user-supplied DeepSeek export-level specimen layout (version-3 manifest, session index and per-session file tree); document privacy and shell-output caveats.
-- [ ] **OI-01b:** Inspect actual per-session JSON structure, then investigate import into an Obsidian vault with explicit preservation/omission reporting.
+- [x] **OI-01b:** Inspect three actual v3 per-session JSON specimens (32, 200 and 858 messages); record message graph, current-message pointer and ordered typed fragments.
+- [ ] **OI-01c:** Verify branch operation semantics and active-path selection against branch-point records; inspect attachment references and ZIP members; acquire and inspect a classic-generation specimen; compare reference implementations before defining import model.
 - [ ] **OI-02:** Begin an OE-owned DSH-free project implementation; do not simply port or depend on dsh-obsidian-second-brain.
 - [ ] **OI-06:** Use an actual structurally distinct source format for a second source-format pilot; a DeepSeek export may serve if its inspected structure supports it.
 - [ ] Establish an initial test corpus and source-grounded acceptance cases for import and reconstruction.
@@ -54,7 +55,7 @@
 
 ## Current stopping point
 
-A real DeepSeek export-level specimen has now been supplied. Its initial structural inventory is recorded in [the 2026-12-21 specimen investigation](docs/investigations/2026-12-21-deepseek-export-initial-structural-inventory.md). This is not yet a message-schema inspection or import test: the next action is to inspect a representative per-session JSON file and then verify the ZIP/archive relationship.
+A real DeepSeek v3 export and three per-session Library specimens have been inspected. The initial inventory is supplemented by [branching, fragments and format generations](docs/investigations/2026-12-21-deepseek-branching-fragments-and-format-generations.md). Explicit parent relationships and ordered typed fragments are observed; regeneration/edit semantics and active-path interpretation are operator-supplied external findings awaiting primary verification. No import test has been performed. Next inspect branch points, attachments/archive equivalence and classic-generation structure.
 
 
 The current architectural position and active/queued work are recorded in [the adaptive outstanding investigations register](docs/investigations/2026-12-17-outstanding-investigations.md). The register may be revised as prior investigations change the scope of later entries; superseded entries retain provenance and a link to their successor or disposition.
