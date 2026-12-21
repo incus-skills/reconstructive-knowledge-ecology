@@ -124,12 +124,13 @@ def _bundle_manifest(snapshot: ArchiveSnapshot, structure_bytes: bytes) -> dict[
     }
 
 
-def _verify_bundle(path: Path) -> Mapping[str, Any]:
+def _verify_bundle(path: Path, *, staging_destination: str | None = None) -> Mapping[str, Any]:
     if not path.is_dir():
         raise BundleConflictError(f"destination exists but is not a bundle directory: {path}")
     expected_names = {"bundle.json", "source.zip", "structure.json"}
     actual_names = {item.name for item in path.iterdir()}
-    if actual_names != expected_names:
+    has_marker = STAGING_MARKER in actual_names
+    if actual_names not in (expected_names, expected_names | {STAGING_MARKER}):
         raise BundleConflictError(f"existing destination has unexpected bundle contents: {sorted(actual_names)}")
     try:
         manifest = json.loads((path / "bundle.json").read_text(encoding="utf-8"))
@@ -170,6 +171,24 @@ def _verify_bundle(path: Path) -> Mapping[str, Any]:
         raise BundleConflictError("existing bundle structure is not a JSON object")
     if structure.get("source_archive_sha256") != source_hash:
         raise BundleConflictError("existing bundle structure refers to a different source archive")
+    member_inventory = manifest.get("source_members")
+    if not isinstance(member_inventory, list):
+        raise BundleConflictError("existing bundle has no ordered source-member inventory")
+    member_names = [item.get("name") for item in member_inventory if isinstance(item, dict)]
+    if len(member_names) != len(member_inventory) or len(set(member_names)) != len(member_names):
+        raise BundleConflictError("existing bundle source-member inventory is malformed or duplicated")
+    if has_marker:
+        try:
+            marker = json.loads((path / STAGING_MARKER).read_text(encoding="utf-8"))
+        except (OSError, UnicodeDecodeError, json.JSONDecodeError) as exc:
+            raise BundleConflictError(f"existing staging marker is invalid: {exc}") from exc
+        expected_destination = staging_destination if staging_destination is not None else path.name
+        if not isinstance(marker, dict) or marker.get("format") != BUNDLE_FORMAT:
+            raise BundleConflictError("existing staging marker has an unsupported format")
+        if marker.get("destination") != expected_destination or marker.get("source_sha256") != source_hash:
+            raise BundleConflictError("existing staging marker does not match this bundle")
+        if staging_destination is None:
+            (path / STAGING_MARKER).unlink()
     return manifest
 
 
@@ -214,6 +233,9 @@ def import_bundle(archive_path: str | Path, destination: str | Path) -> BundleRe
         manifest = _verify_bundle(destination_path)
         if manifest.get("source", {}).get("sha256") != snapshot.archive_sha256:
             raise BundleConflictError("destination already contains a different source revision; refusing overwrite")
+        expected_members = _bundle_manifest(snapshot, b"")["source_members"]
+        if manifest.get("source_members") != expected_members:
+            raise BundleConflictError("existing bundle member inventory differs from the source archive")
         return BundleResult(destination_path, "unchanged", snapshot.archive_sha256)
 
     parent = destination_path.parent
@@ -236,11 +258,11 @@ def import_bundle(archive_path: str | Path, destination: str | Path) -> BundleRe
         _write_bytes(stage / "structure.json", structure_bytes)
         manifest_bytes = _json_bytes(_bundle_manifest(snapshot, structure_bytes))
         _write_bytes(stage / "bundle.json", manifest_bytes)
-        (stage / STAGING_MARKER).unlink()
-        _verify_bundle(stage)
+        _verify_bundle(stage, staging_destination=destination_path.name)
         if destination_path.exists():
             raise BundleConflictError("destination appeared during import; refusing overwrite")
         os.rename(stage, destination_path)
+        (destination_path / STAGING_MARKER).unlink()
     except Exception:
         if stage.exists():
             shutil.rmtree(stage)
