@@ -80,6 +80,10 @@ No Obsidian architecture, universal intermediary schema, graph ontology, runtime
 
 The source adapter, source archive and existing skill documents were not changed.
 
+## Architectural correction carried forward
+
+This clarification is extended by [comparative capability matrix and reconstruction lineage](../investigations/2026-12-21-comparative-capability-matrix-and-reconstruction-lineage.md). The envelope must reference multiple reconstructions per source/revision, and reconstruction history must be preserved independently from source, observer interpretation, inquiry context and projection history. OI-02 now begins with empirical capability comparison rather than interface definition. See the new continuation record for the updated sequence and evidence boundaries.
+
 ## Next bounded actions
 
 1. Review the clarification against the current Session Thread Mining and CTSC skill text; amend this repository's architecture record if it misstates their boundary, but do not rewrite the skills by assumption.
