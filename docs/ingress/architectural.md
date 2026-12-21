@@ -4,6 +4,10 @@ The design is in the interfaces between components and in the relationships and 
 
 OE₁ is the design ecology. OE₂ is the information ecology arising through OE₁'s operation. OE₁'s component operation provides affordances to represent and reconstruct OE₂. Do not collapse these levels.
 
+## Textual and cognitive structure
+
+RAG provides textual structure through segmentation, indexing and retrieval of textual evidence. A/B denotes question/answer turns in a flattened source transcript. C is an independent agent session ingesting chunked A/B material from a distinct observer position; C's successive responses build a new cognitive structure and an inferred cognitive trajectory. Preserve source turns, chunk lineage, C's observer position and responses, RAG retrieval and generated synthesis as distinct but related records. C's inferred trajectory is not source evidence or an unmediated record of the original participants' internal states.
+
 Obsidian, LLM Wiki, Hermes and a harness memory plugin are candidates only. Investigate their actual affordances and constraints before defining relationships and contracts.
 
 The parent repository owns this OE's design records. A submodule is considered only when independent authority and lifecycle, a meaningful boundary and contract, revision identity, and a concrete commit-pinning requirement are evidenced.
