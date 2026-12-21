@@ -312,7 +312,7 @@ OI-02 proceeds from empirical comparison toward candidate interfaces. It does no
 | Order | Terrain or artifact | What to inspect | Current evidence position |
 |---:|---|---|---|
 | 1 | DeepSeek v3 adapter and archive | Source records, exact source access, validation, graph/path derivation, fragment handling, bundle and provenance | Adapter and fixed archive are inspected; map each operation to preservation versus derived reconstruction |
-| 2 | Tree Reconstruction Lab | The tree/reconstruction expressed in the selected session, separately from the provider's source graph; identify what it preserves, derives, interprets and leaves unresolved | Session selected; inspect its actual reconstruction and compare it with the adapter's graph view before projection |
+| 2 | Tree Reconstruction Lab | Compare the matching historical repository snapshot, its baseline/layer/operational artifacts and the evolving in-session reconstruction, separately from the provider graph | Historical snapshot inspected and matched to recorded Forgejo origin/master; initial [artifact lineage map](2026-12-21-tree-reconstruction-lab-artifact-lineage.md) created. Current Forgejo HEAD/worktree and primary-source test evidence remain open |
 | 3 | Two LLM Wiki Markdown perturbations | Their independent segmentation approaches, source-relative locators, preserved differences and transformation lineage | Both source proposals and pilot are recorded; compare their distinct segmentation/reconstruction capabilities without merging them |
 | 4 | Scientific paper | A real specimen and a bounded question requiring argument/evidence relationships across sections, figures/tables, methods or qualifications | Specimen and question still to be selected |
 | 5 | ChatGPT export | Actual provider-native serialization, source graph/mapping, typed content, branch/current-path affordances and omissions | No actual export specimen inspected; do not infer equivalence with DeepSeek |
@@ -325,12 +325,11 @@ The matrix should record, where applicable: source identity/revision; native uni
 
 ## 10. Next bounded action
 
-1. Build the comparative capability matrix from the existing DeepSeek adapter/specimen, Tree Reconstruction Lab session, and the two independent Markdown perturbations. Keep the source-native DeepSeek graph distinct from any tree/reconstruction discussed or produced in the session.
-2. Inspect the Tree Reconstruction Lab session's actual reconstruction as an independently addressable analytical artifact. Record its relationship to the conversation evidence without treating it as the provider's native graph or as the sole/canonical reconstruction.
-3. Map the two Markdown segmentation approaches separately, retaining their source identity, revision-bound locators, extraction/segmentation method and differences.
-4. Add an explicit lineage analysis across source, reconstruction, observer interpretation, inquiry context and projection revisions. Identify what can be evidenced now and what remains a candidate requirement.
-5. Inspect an actual scientific paper and define a bounded cross-section argument/evidence reconstruction task.
-6. Inspect an actual ChatGPT export when available.
-7. Only after the comparison, identify shared custody/lineage capabilities and the minimum runtime orchestration boundary. Return to the Tree Reconstruction Lab inquiry/projection experiment after its input reconstruction and lineage are clear.
+1. Trace the exact source passages and conversation fragments supporting the Tree Reconstruction Lab cross-cultural mappings; retain unsupported claims as hypotheses.
+2. Establish whether the 10/22, 11/22 and 14/24 models are alternative reconstructions, different abstraction levels or unrelated models. Do not infer equivalence from the repeated number.
+3. Trace the Tree discipline through messages 448/449, 460/464, 471 and 542, retaining corrections and negative constraints.
+4. Compare repository ecology/11–12 with message 540's recursive declaration stack and topology/05 with message 542's EOP programming-context addition.
+5. Reconcile “completed/confirmed” experiment labels with actual primary-source locators and test records.
+6. Continue with the two Markdown perturbations, a scientific paper specimen and a ChatGPT export when available.
 
-Do not create a universal intermediary schema, runtime package, Obsidian layout or new component split during this investigation. No operator input is currently required for the bounded documentary and specimen-inspection actions.
+The initial repository comparison and artifact-lineage map are recorded in [the Tree Reconstruction Lab snapshot inspection](2026-12-21-tree-reconstruction-lab-repository-snapshot-inspection.md) and [artifact lineage map](2026-12-21-tree-reconstruction-lab-artifact-lineage.md). Do not create a universal schema, runtime package or Tree Markdown projection during this investigation.
