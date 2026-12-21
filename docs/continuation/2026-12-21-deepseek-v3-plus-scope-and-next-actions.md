@@ -96,3 +96,21 @@ Source inspection is preliminary. No candidate tests were run and no dependency 
 ### Current next action
 
 Obtain the original DeepSeek export ZIP. Continue candidate source/test inspection in parallel, then reconcile archive evidence with the per-session specimens. Do not repeat the completed 858-message graph reconstruction. Do not define the importer boundary until the archive and candidate evidence are adequate.
+
+
+### Repository update references
+
+The investigation record and ingress/state updates were committed on the working branch in this sequence:
+
+- 858-message reconstruction and candidate perturbation record: `5521fdaae9a6570bc9d72af54647f708d24b28ae`
+- Agent guidance A/B/C distinctions: `2235d6848682d555cafeca71f3ae4d9414594f23`
+- README textual/cognitive structure: `a059fdb8ba6d072f349dced38824b061ad046571`
+- Architectural ingress: `f5986f82233aee2be492f6ab96bcc8ba9cba17d2`
+- Operational ingress: `4e279ec61c2e4996bbbefeb0106540b37cae5498`
+- Project state: `fd9f04a4bd236cf34e56711327141b7c088349e9`
+- Progress: `296cd5a6f27dd474881479c699f9b5cca28c7ed5`
+- OI-01 register: `032a040189a42bd137c7179a822ac02b98779e82`
+- This continuation trace's prior execution update: `5a867d48290c8f6962cc2210ed6afa57258d9d1b`
+- Continuation ingress index: `bca60b4be50eba4cc1cf97d4f948fb6378076d94`
+
+The working branch was re-compared with `main` after these updates. It remains divergent; no merge or rebase was performed. The latest branch head was verified as part of session completion and is reported in the handoff response.
