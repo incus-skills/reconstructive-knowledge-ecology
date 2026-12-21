@@ -2,7 +2,7 @@
 
 ## Current position
 
-The repository has moved from initial candidate and source-boundary reconnaissance into a broader reconstructive architecture investigation. OI-01, DeepSeek export acquisition and Obsidian import, is active. Three v3 per-session specimens have been inspected. The 858-message Docker Meta-stack specimen's branch graph and active path have now been reconstructed. The original export ZIP is not present in the accessible Library, so archive/attachment completeness remains blocked pending that artifact. An OE-owned DSH-free implementation has not yet begun and remains the next implementation-facing target after the import boundary is evidenced.
+The repository has moved from documentary reconnaissance into its first tested source implementation. OI-01 remains active: the 858-message branch reconstruction and 51-session archive/member/attachment audit are complete; a standalone DeepSeek v3 source reader and separate structural reconstruction operation now pass the real archive acceptance test plus synthetic edge-case tests. The implementation is independent of DSH and Obsidian. Markdown/Obsidian projection, target-side idempotence/recovery and attachment interpretation remain unimplemented. A parallel DSH-free runtime-boundary investigation is open; the general runtime and cross-source contract are not selected.
 
 Use the [adaptive outstanding investigations register](../investigations/2026-12-17-outstanding-investigations.md) for current priorities, dependencies, acceptance evidence and supersession/disposition history. Use the [latest continuation trace](../continuation/2026-12-17-reconstructive-context-and-investigation-priorities.md) to recover the current observer position.
 
@@ -35,8 +35,8 @@ Integration need not be source-level or all-or-nothing. Contributions may be inc
 
 ## Practical threads
 
-- **DeepSeek → Obsidian:** first practical investigation to resume. Inspect an actual export specimen and its serialization before designing import/parser behaviour or claiming which relationships are preserved.
-- **OE-owned DSH-free implementation:** not yet begun. DSH-free means not depending on or simply porting dsh-obsidian-second-brain; DSH is a design perturbation, not a required runtime.
+- **DeepSeek v3 source adapter:** first source implementation is under `implementations/deepseek-v3-adapter/`. Source reading and graph reconstruction are separately callable and tested against the fixed 51-session archive. Projection into Obsidian remains a separate later operation.
+- **OE-owned DSH-free runtime:** parallel boundary investigation is now recorded. DSH-free means not depending on or simply porting dsh-obsidian-second-brain; the DeepSeek adapter is a source-specific first component, not the runtime or a universal ontology.
 - **Source-format distinctions:** flattened session transcripts, scientific papers and provider-native exports remain distinct source terrains and processing concerns.
 
 ## Unresolved governance
@@ -51,6 +51,6 @@ Other unresolved matters include stable source/revision identity, custody and ed
 - [Alternative knowledge-ecology approaches](../investigations/2026-12-17-alternative-knowledge-ecology-approaches.md)
 - [Source identity/acquisition hypothesis](../investigations/2026-12-16-source-identity-record-hypothesis.md)
 - [Source authority and mutation boundaries](../investigations/2026-12-16-source-authority-mutation-boundaries.md)
-- [858-message branch reconstruction and implementation perturbations](../investigations/2026-12-21-deepseek-858-branch-reconstruction-and-implementation-perturbations.md)
+- [858-message branch reconstruction and implementation perturbations](../investigations/2026-12-21-deepseek-858-branch-reconstruction-and-implementation-perturbations.md)\n- [DeepSeek v3 adapter implementation and acceptance](../investigations/2026-12-21-deepseek-v3-adapter-implementation-and-acceptance.md)\n- [DSH-free runtime boundary and source-adapter separation](../investigations/2026-12-21-dsh-free-runtime-boundary-and-source-adapter-separation.md)
 - [Transformation/evidence-segmentation boundary](../investigations/2026-12-16-transformation-evidence-segmentation-boundary.md)
 - [Markdown evidence-segmentation pilot](../investigations/2026-12-16-markdown-evidence-segmentation-pilot.md)
