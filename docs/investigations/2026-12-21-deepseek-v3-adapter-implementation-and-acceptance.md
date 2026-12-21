@@ -112,7 +112,8 @@ PYTHONPATH=src python -m deepseek_v3_adapter.bundle source.zip /path/to/new-bund
 |---|---|---|
 | Source fidelity | Implemented and tested | ZIP/package records, parsed source fields, message/fragment ordering, opaque unknowns and archive identity |
 | Structural reconstruction | Implemented and tested | Parent/child graph, roots, branches, current pointer, active path and off-path alternatives |
-| Portable ingestion | Implemented and tested | Exact source ZIP copy, separate derived structure bundle, idempotence, conflict and staging recovery |\n| Projection fidelity | Not implemented | Markdown/Obsidian is a future independent consumer; transformations and omissions must be disclosed |
+| Portable ingestion | Implemented and tested | Exact source ZIP copy, separate derived structure bundle, idempotence, conflict and staging recovery |
+| Projection fidelity | Not implemented | Markdown/Obsidian is a future independent consumer; transformations and omissions must be disclosed |
 
 The repeated-inspection test establishes deterministic, read-only source inspection. The portable bundle tests establish bundle-level idempotence and staging recovery; they are **not** Obsidian/Markdown projection idempotence or source-evidence regeneration tests. No Markdown regeneration or source-evidence restoration test has yet been performed.
 
@@ -124,7 +125,7 @@ The repeated-inspection test establishes deterministic, read-only source inspect
 4. Design a separate projection contract. Keep Markdown/Obsidian outside this package; test reversible writes, deterministic regeneration, target idempotence, re-import and recovery there.
 5. Continue the parallel DSH-free runtime investigation without treating this source adapter as the future core ontology or assuming every source terrain has a parent graph.
 
-The adapter is a tested first source component, not the complete importer milestone and not the DSH-free runtime.
+The package is a tested source-preserving DeepSeek v3 importer into a portable bundle. It is not the DSH-free runtime or an Obsidian projection.
 
 
 ## Governing acceptance distinction
