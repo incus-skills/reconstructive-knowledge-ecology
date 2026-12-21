@@ -75,28 +75,15 @@ The three objects remain distinct:
 
 See [Tree Reconstruction Lab repository identity and access boundary](../investigations/2026-12-21-tree-reconstruction-lab-repository-identity-and-access.md). The comparative capability matrix and OI-02 register now link to this record.
 
-## Required input to continue
+## Remaining acquisition boundary
 
-The next investigation requires the actual repository artefacts. Preferred input is a Git bundle retaining refs and commit history:
+The historical repository snapshot required for documentary comparison is now available and matches the commit recorded as `origin/master` in the session. A Git bundle is not required to inspect that historical state.
 
-```bash
-git bundle create tree-reconstruction-lab.bundle --all
-```
+A current bundle or snapshot is still needed only to verify Forgejo HEAD after 2026-10-08, later refs/commits, or uncommitted worktree changes. A Git bundle preserves committed refs/history; include a separate working-tree snapshot if uncommitted files matter.
 
-Upload the bundle to the Library or this conversation. If relevant uncommitted files exist, include a separate working-tree snapshot, because a Git bundle contains committed history only.
+## Next bounded action
 
-A ZIP snapshot without `.git` will support current file/diagram inspection but not commit-lineage reconstruction.
-
-## Next bounded action after receipt
-
-1. Verify archive/bundle integrity and enumerate refs, commits and paths.
-2. Inspect README, lab directory, methodology, diagrams, intended-structure references, experiments and provenance.
-3. Reconstruct source-file and commit lineage, including cleanup/removal operations mentioned in the session.
-4. Compare repository artefacts against the in-session reconstruction and the provider-native graph without conflating them.
-5. Update the comparative matrix with precise source references, mismatches, omissions and unresolved relationships.
-
-Do not create a replacement Tree repository, infer missing file contents, or design the common intermediary/runtime from the conversation alone.
-
+Build the artifact-level lineage map across repository files and the in-session sequence. Keep the Tree of Life baseline, overlay variants, operational graph candidates, Tree discipline, seed model and observer interpretations separate. See the [repository snapshot inspection](../investigations/2026-12-21-tree-reconstruction-lab-repository-snapshot-inspection.md).
 
 ## Subsequent historical snapshot inspection
 
