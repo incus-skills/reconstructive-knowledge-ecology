@@ -36,7 +36,7 @@ The real ZIP is intentionally not copied into Git. Its SHA-256, byte length and 
 - `read_member_bytes(source, member_name)` returns exact archived member bytes after verifying that the archive identity and member digest still match the captured inventory.
 - `reconstruct_structure(source)` returns graph/path and fragment views from a `SourceArchive`, without changing source records.
 - `inspect_archive(path)` is the convenience composition of source reading and structural reconstruction.
-- `import_bundle(path, destination)` creates a portable source bundle containing `source.zip`, `bundle.json` and `structure.json`.
+- `deepseek_v3_adapter.bundle.import_bundle(path, destination)` creates a portable source bundle containing `source.zip`, `bundle.json` and `structure.json`.
 
 ## Portable import bundle
 
