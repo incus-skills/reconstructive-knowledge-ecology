@@ -31,6 +31,7 @@ The register is deliberately adaptive. Entries may be continued, narrowed, split
 - [DeepSeek v3 adapter implementation and acceptance](../investigations/2026-12-21-deepseek-v3-adapter-implementation-and-acceptance.md)
 - [DSH-free runtime boundary and source-adapter separation](../investigations/2026-12-21-dsh-free-runtime-boundary-and-source-adapter-separation.md)
 - [Cross-source affordance comparison — DeepSeek v3 and Markdown](../investigations/2026-12-21-cross-source-affordance-comparison-deepseek-v3-and-markdown.md)
+- [Projection fidelity contract — provisional investigation](../investigations/2026-12-21-projection-fidelity-contract.md)
 - [Prior LLM Wiki proposals as independent perturbations](../investigations/2026-12-16-prior-llmwiki-proposals-as-independent-perturbations.md)
 - [Interface perturbation matrix](../investigations/2026-12-16-interface-perturbation-matrix.md)
 - [Acquisition and evidence interface boundary](../investigations/2026-12-16-acquisition-evidence-interface-boundary.md)
