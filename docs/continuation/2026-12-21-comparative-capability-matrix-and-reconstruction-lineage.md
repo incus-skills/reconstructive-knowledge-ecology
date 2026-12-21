@@ -40,7 +40,7 @@ The initial matrix is grounded in the existing DeepSeek v3 adapter and archive a
 - Markdown segmentation/locators from scientific-paper argument/evidence reconstruction;
 - direct observations, implemented operations, derived structures, interpretive reconstruction and uninspected terrain.
 
-The Tree Reconstruction Lab title identifies a conversation specimen, not a new provider serialization. The session has now been inspected: it preserves an evolving reconstruction of Tree as structural navigation, its correction from an early 'reconstructed instrument' framing, its orthogonal/coupled relationship with MFHIS and Calendar, the generative-seed model and the re-entry/traversal-record experiment. The active path selects children 385 and 485 at its two branch points; alternatives 379 and 483 remain off-path. The actual Tree Reconstruction Lab repository files are not in the ZIP, however; only a directory listing and Git-operation transcript are present. Repository-level inspection remains open.
+The Tree Reconstruction Lab title identifies a conversation specimen, not a new provider serialization. The session has now been inspected: it preserves an evolving reconstruction of Tree as structural navigation, its correction from an early 'reconstructed instrument' framing, its orthogonal/coupled relationship with MFHIS and Calendar, the generative-seed model and the re-entry/traversal-record experiment. The active path selects children 385 and 485 at its two branch points; alternatives 379 and 483 remain off-path. The actual Tree Reconstruction Lab repository files are not in the ZIP, however; only a directory listing and Git-operation transcript are present. Repository-level inspection remains open. A Library search for the listed repository files did not surface those artifacts.
 
 ## Revised OI-02 sequence
 
@@ -58,6 +58,10 @@ The Tree Reconstruction Lab title identifies a conversation specimen, not a new 
 - OI-01's Tree Reconstruction Lab projection remains deferred; specimen selection and adapter work are retained.
 - No universal intermediary schema, runtime package, graph ontology or target layout is selected.
 - No software implementation or tests were run for this documentation update.
+
+## Additional specimen availability check
+
+A Library inventory found no PDF files, and semantic search for a scientific article returned conversation records rather than an identifiable paper. A separate search for a ChatGPT export did not surface an export specimen. These are scoped Library findings; neither terrain should be treated as inspected or as permanently unavailable.
 
 ## Next bounded actions
 
