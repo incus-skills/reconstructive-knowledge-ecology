@@ -2,7 +2,7 @@
 
 ## Current position
 
-The repository has moved from initial candidate and source-boundary reconnaissance into a broader reconstructive architecture investigation. The practical work that initiated the project—DeepSeek export import into an Obsidian vault—remains outstanding and is the first implementation-facing investigation to resume. An OE-owned DSH-free implementation has not yet begun and remains the next implementation-facing target.
+The repository has moved from initial candidate and source-boundary reconnaissance into a broader reconstructive architecture investigation. OI-01, DeepSeek export acquisition and Obsidian import, is active. Three v3 per-session specimens have been inspected. The 858-message Docker Meta-stack specimen's branch graph and active path have now been reconstructed. The original export ZIP is not present in the accessible Library, so archive/attachment completeness remains blocked pending that artifact. An OE-owned DSH-free implementation has not yet begun and remains the next implementation-facing target after the import boundary is evidenced.
 
 Use the [adaptive outstanding investigations register](../investigations/2026-12-17-outstanding-investigations.md) for current priorities, dependencies, acceptance evidence and supersession/disposition history. Use the [latest continuation trace](../continuation/2026-12-17-reconstructive-context-and-investigation-priorities.md) to recover the current observer position.
 
@@ -51,5 +51,6 @@ Other unresolved matters include stable source/revision identity, custody and ed
 - [Alternative knowledge-ecology approaches](../investigations/2026-12-17-alternative-knowledge-ecology-approaches.md)
 - [Source identity/acquisition hypothesis](../investigations/2026-12-16-source-identity-record-hypothesis.md)
 - [Source authority and mutation boundaries](../investigations/2026-12-16-source-authority-mutation-boundaries.md)
+- [858-message branch reconstruction and implementation perturbations](../investigations/2026-12-21-deepseek-858-branch-reconstruction-and-implementation-perturbations.md)
 - [Transformation/evidence-segmentation boundary](../investigations/2026-12-16-transformation-evidence-segmentation-boundary.md)
 - [Markdown evidence-segmentation pilot](../investigations/2026-12-16-markdown-evidence-segmentation-pilot.md)
