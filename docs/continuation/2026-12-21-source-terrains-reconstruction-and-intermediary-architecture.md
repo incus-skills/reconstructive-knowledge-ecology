@@ -61,9 +61,9 @@ A Mermaid relationship hypothesis is included, explicitly not an adopted compone
 
 ## Specimen and projection disposition
 
-The Tree Reconstruction Lab session `57fc2195-285e-47fa-8625-75f34431d72c` remains the selected first provider-export specimen. The specimen-selection record and archive audit remain valid. Docker Meta-stack remains a later branch-density stress specimen.
+The 858-message Docker Meta-stack session is the primary branching specimen for OI-01 projection. The 540-message session titled “Tree Reconstruction Lab” is retained only as a secondary provider-export edge case for its INCOMPLETE record and two branch points. Its topic and separate repository are outside scope.
 
-The Markdown projection experiment is **deferred**, not cancelled. Before constructing it, establish what is being projected: source-native structures, reconstructed structures, analytical chunks, an inquiry context, or a declared combination. Then test the two independent criteria:
+The Markdown projection experiment now resumes as a bounded OI-01 pilot. It consumes the preserved DeepSeek source and separately reconstructed provider-native structure; it does not collapse either into analytical chunks or an inquiry context. Test the two independent criteria:
 
 - mechanical fidelity and disclosure of the projection;
 - whether an independent observer can use it to continue inquiry, recover alternatives and identify unresolved questions.
@@ -72,7 +72,7 @@ No Obsidian architecture, universal intermediary schema, graph ontology, runtime
 
 ## Repository records updated
 
-- [Adaptive investigation register](../investigations/2026-12-17-outstanding-investigations.md): OI-02 becomes the current architectural priority; OI-01 projection is deferred pending the boundary clarification.
+- [Adaptive investigation register](../investigations/2026-12-17-outstanding-investigations.md): OI-01 projection is the immediate next operation; OI-02 resumes after its evidence is available.
 - [PROGRESS.md](../../PROGRESS.md): records the clarification and deferred projection experiment.
 - [PROJECT-STATE.md](../../PROJECT-STATE.md): records the source-terrain/reconstruction boundary.
 - [README.md](../../README.md): links the architectural clarification.
@@ -87,11 +87,11 @@ This clarification is extended by [comparative capability matrix and reconstruct
 ## Next bounded actions
 
 1. Review the clarification against the current Session Thread Mining and CTSC skill text; amend this repository's architecture record if it misstates their boundary, but do not rewrite the skills by assumption.
-2. Map the DeepSeek adapter and Tree Reconstruction Lab specimen onto source preservation and provider-native reconstruction.
+2. Complete the Docker Meta-stack Markdown projection and disclosure/lineage sidecar; use the 540-message session only as a secondary INCOMPLETE-status test.
 3. Map the two independent LLM Wiki Markdown segmentation perturbations onto documentary source-relative evidence, without treating them as scientific-paper argument reconstruction.
 4. Inspect an actual scientific paper and formulate a bounded reconstruction question spanning more than one convenient paragraph or section.
 5. Inspect an actual ChatGPT export when available, preserving its own serialization rather than assuming DeepSeek equivalence.
 6. Compare the terrains to identify truly shared envelope and lineage capabilities, while keeping their structural semantics distinct.
-7. Return to the Tree Reconstruction Lab inquiry representation and projection experiment only after those boundaries are sufficiently clear.
+7. After OI-01, resume cross-terrain comparison and derive the DSH-free runtime boundary only from recurring capabilities and counterexamples.
 
 No operator input is currently required. Do not implement a universal intermediary schema or runtime during this investigation.
