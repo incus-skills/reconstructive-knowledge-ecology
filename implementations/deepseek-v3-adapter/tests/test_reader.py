@@ -162,6 +162,12 @@ class ArchiveReaderTests(unittest.TestCase):
         self.assertIn("attachments/example.bin", snapshot.non_session_members)
         self.assertEqual(next(m for m in snapshot.members if m.name == "attachments/example.bin").size, 7)
 
+    def test_nested_chat_sessions_member_is_inventoried_as_extra(self):
+        with TemporaryArchive() as temp:
+            make_zip(temp.path, extra_members={"chat_sessions/attachments/payload.bin": b"payload"})
+            snapshot = inspect_archive(temp.path)
+        self.assertIn("chat_sessions/attachments/payload.bin", snapshot.non_session_members)
+
     def test_repeated_inspection_is_deterministic_and_read_only(self):
         with TemporaryArchive() as temp:
             make_zip(temp.path)
