@@ -22,3 +22,10 @@ RAG provides textual structure by segmenting, indexing and retrieving textual ev
 Obsidian (note-taking), LLM Wiki, Hermes (agentic harness) and a harness memory plugin are candidates under investigation, not approved architecture. Reconstruction and interoperability capabilities are also under investigation. No component is presumed indispensable, and no submodule boundary is established by this list.
 
 See [Ingress](docs/ingress/README.md), [current position](docs/ingress/operational.md), and [candidate components](docs/components/README.md).
+
+
+## Initial source implementation
+
+A standalone, DSH-independent [DeepSeek v3 source adapter](implementations/deepseek-v3-adapter/README.md) now provides a read-only source reader and a separately callable structural reconstruction operation. Its source-fidelity and graph-reconstruction acceptance tests pass against the retained 2026-11-25 export. It does not depend on Obsidian and does not yet implement a Markdown projection or target import transaction.
+
+The parallel [DSH-free runtime boundary investigation](docs/investigations/2026-12-21-dsh-free-runtime-boundary-and-source-adapter-separation.md) keeps this format-specific adapter separate from the longer-term OE-owned runtime question.
