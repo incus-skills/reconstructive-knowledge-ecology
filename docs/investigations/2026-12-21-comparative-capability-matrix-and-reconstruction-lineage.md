@@ -108,3 +108,16 @@ A later observer should be able to recover what changed, why, on what evidence, 
 - No DSH, Obsidian or Markdown runtime dependency.
 - No Tree Reconstruction Lab Markdown projection implementation yet.
 - No claim that the scientific-paper or ChatGPT terrain has been inspected.
+
+
+## Tree Reconstruction Lab repository identity and access update — 2026-12-21
+
+The actual lab repository remote has been recovered from the user-supplied terminal output in message 501 of DeepSeek session `57fc2195-285e-47fa-8625-75f34431d72c`:
+
+`https://git.ring-zero.co.uk/operational-ecology/tree-reconstruction-lab.git`
+
+That output shows a successful push to `master` and tracking of `origin/master`. It does not establish current remote HEAD or current contents. The repository ZIP is not in the DeepSeek export. The current execution environment cannot resolve the Forgejo hostname, and no Forgejo connector is available. See [repository identity and access boundary](2026-12-21-tree-reconstruction-lab-repository-identity-and-access.md).
+
+A related, separate reference is accessible in [incus-skills/MFHIS — TRL-100_TREE_RECONSTRUCTION_DISCIPLINE.md](https://github.com/incus-skills/MFHIS/blob/master/MFHIS-perational-ecology-lab/MFHIS/tree-reconstruction/TRL-100_TREE_RECONSTRUCTION_DISCIPLINE.md), blob SHA `9467d6f4aec4973cb4f9568ce3d550bda298204e`. It describes Tree projections as observer/terrain-dependent, revisable, multiple traversal/compression instruments, not ontology. This concise methodology reference does not substitute for the actual lab repository.
+
+The actual repository inspection is now **blocked pending a repository snapshot or Git bundle** from the operator. Prefer a bundle containing refs/history; request a separate worktree snapshot if uncommitted files matter. Do not treat the session text, file listing, or MFHIS reference as if the repository itself had been inspected.
