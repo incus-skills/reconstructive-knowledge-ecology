@@ -200,3 +200,25 @@ The operator's DSH-free objective is now a parallel investigation, recorded in [
 3. Add CI/Python 3.11 verification only after deciding a repository-level runtime policy. No CI convention existed at ingress.
 
 The source adapter is a tested first component, not a completed Obsidian importer and not the DSH-free runtime.
+
+
+## Execution update — portable source importer completed (2026-12-21)
+
+The initial source reader and graph reconstruction are now complemented by `import_bundle(source, destination)`. It creates a portable directory containing:
+
+- `source.zip`: exact byte-for-byte copy of the original export;
+- `bundle.json`: bundle/adapter version, source identity and ordered per-member size/CRC/SHA-256 inventory;
+- `structure.json`: source-index order, message order, roots, parent/child relationships, branch points, current pointers, active/off-path paths and fragment inventory.
+
+The bundle does not replace or flatten message/fragment payloads; those remain in `source.zip`. The derived structure is a separate artifact tied to the archive SHA-256. The bundle writer is additive: an existing same-source verified bundle returns `unchanged`; a different or damaged destination is rejected rather than overwritten. Writes are staged beside the destination and committed by same-filesystem directory rename. Failed staging is rolled back, and adapter-marked abandoned staging directories for the same destination are cleaned on retry. The writer assumes one writer per destination; concurrent import coordination is not implemented.
+
+**26 tests passed** on Python 3.13.5 with the retained original archive supplied. Seven bundle tests cover bundle shape, exact source copy, member inventory, deterministic re-import, different-source conflict, damaged-bundle rejection, staging rollback/retry, stale-stage recovery and real-archive bundle acceptance. The existing 19 source/graph tests remain passing. The CLI was exercised twice against the real archive: first result `created`, second result `unchanged`; the copied source ZIP hash matched the original.
+
+This completes a reproducible, tested DeepSeek v3 source importer into a portable bundle, independent of DSH and Obsidian. It does not implement a Markdown/Obsidian projection, attachment interpretation, a multi-source runtime or continuing agent context provision.
+
+### Updated next actions
+
+1. Keep the source importer stable and separately tested.
+2. Specify a projection contract as an independent consumer, with preserved/transformed/inferred/omitted/unsupported reporting and deterministic regeneration.
+3. Continue the DSH-free runtime investigation using the DeepSeek and Markdown terrain comparison; inspect an actual ChatGPT export or scientific-document specimen before proposing a shared runtime interface.
+4. Add Python 3.11/CI verification only after establishing repository-level runtime policy.
