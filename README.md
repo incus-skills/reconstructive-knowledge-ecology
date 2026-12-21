@@ -13,6 +13,10 @@ Two recursive levels are foundational:
 
 OE₁ provides affordances through which OE₂ can be represented and reconstructed sufficiently to support continued AI inference. These ecologies are recursively related but must not be collapsed into one another.
 
+## Textual and cognitive structure
+
+RAG provides textual structure by segmenting, indexing and retrieving textual evidence. A/B denotes the question/answer turns in a flattened source transcript: A is the question and B the answer. C is an independent agent session that ingests the chunked A/B transcript from a distinct observer position. Through its successive responses, C builds a new cognitive structure and establishes an inferred cognitive trajectory. The goal is a cognitive structure that supports an inferable continuing trajectory, not a claim to recover the original participants' inaccessible internal states. Preserve source turns, chunk lineage, C's observer position and responses, RAG retrieval and generated synthesis as distinct but related records.
+
 ## Candidate components
 
 Obsidian (note-taking), LLM Wiki, Hermes (agentic harness) and a harness memory plugin are candidates under investigation, not approved architecture. Reconstruction and interoperability capabilities are also under investigation. No component is presumed indispensable, and no submodule boundary is established by this list.
