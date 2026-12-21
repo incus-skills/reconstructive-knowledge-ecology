@@ -77,7 +77,7 @@ The current architectural position and active/queued work are recorded in [the a
 
 No software has been installed, no runtime integration or interoperability test has been performed, no interface contract has been approved and no submodule has been created. The new topology/context positions are architectural investigation requirements, not implemented behaviour.
 
-See [the latest continuation trace](docs/continuation/2026-12-21-comparative-capability-matrix-and-reconstruction-lineage.md).
+See [the latest continuation trace](docs/continuation/2026-12-21-tree-reconstruction-lab-repository-access.md).
 
 ## Tree Reconstruction Lab repository artefact access — 2026-12-21
 
