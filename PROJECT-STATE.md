@@ -37,6 +37,14 @@ Candidate sources and processed structures are assessed against the existing top
 
 These are current architectural positions and investigation requirements, not an adopted graph ontology, schema, storage design or component decomposition.
 
+## Source terrains and reconstruction boundaries
+
+The current working architecture distinguishes heterogeneous source terrains, source-specific preservation/adaptation, terrain-specific reconstruction methods, shared investigative capabilities, inquiry/context construction and target projections. [The source-terrain and intermediary-architecture investigation](docs/investigations/2026-12-21-source-terrains-reconstruction-and-intermediary-architecture.md) relates the existing [Session Thread Mining](https://github.com/incus-skills/skills-development/tree/master/session-thread-mining) and [Cross-Terrain Structural Chunking](https://github.com/incus-skills/skills-development/tree/master/cross-terrain-structural-chunking) skills to provider-native exports and the OE-owned runtime boundary.
+
+Cross-Terrain Structural Chunking is a shared investigative capability, not an intermediary format or universal parser. Session Thread Mining owns conversation-specific structures and observer methods. Provider adapters preserve provider-native serialization; documentary/scientific reconstruction must establish its own terrain-specific structures. A common preservation envelope is a candidate for identity, revision, acquisition provenance and source-relative locators; it does not replace terrain-specific payloads or reconstructed representations. Analytical chunks, inquiry contexts and target projections are separate operations.
+
+The Tree Reconstruction Lab specimen remains selected, but its Markdown projection experiment is deferred until these boundaries are reviewed against actual source terrains. No universal intermediary schema, graph ontology, runtime package or target layout is selected.
+
 ## Candidates and prior investigations
 
 Obsidian, LLM Wiki, Hermes and a harness memory plugin remain candidates. A reconstruction foundation is recorded as a capability area under investigation, not yet a named component.
