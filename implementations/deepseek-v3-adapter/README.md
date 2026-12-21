@@ -33,7 +33,8 @@ The real ZIP is intentionally not copied into Git. Its SHA-256, byte length and 
 
 - `read_archive(path)` returns a `SourceArchive` after package/member/index validation. It does not reconstruct message relationships.
 - `reconstruct_structure(source)` returns graph/path and fragment views from a `SourceArchive`, without changing source records.
-- `read_member_bytes(source, member_name)` returns the exact archived member bytes after verifying that the archive identity and member digest still match the captured inventory.\n- `inspect_archive(path)` is the convenience composition of source reading and structural reconstruction.
+- `read_member_bytes(source, member_name)` returns the exact archived member bytes after verifying that the archive identity and member digest still match the captured inventory.
+- `inspect_archive(path)` is the convenience composition of source reading and structural reconstruction.
 
 This separation makes source fidelity testable independently of structural reconstruction.
 
