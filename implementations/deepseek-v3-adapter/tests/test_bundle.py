@@ -76,6 +76,24 @@ class ImportBundleTests(unittest.TestCase):
             result = bundle.import_bundle(source, destination)
         self.assertEqual(result.status, "created")
 
+    def test_post_commit_marker_is_recovered_after_interrupted_return(self):
+        with TemporaryArchive() as temp:
+            source = make_zip(temp.path)
+            destination = Path(temp._tmp.name) / "bundle"
+            real_rename = bundle.os.rename
+
+            def rename_then_interrupt(src, dst):
+                real_rename(src, dst)
+                raise RuntimeError("simulated interruption after atomic commit")
+
+            with mock.patch.object(bundle.os, "rename", side_effect=rename_then_interrupt):
+                with self.assertRaisesRegex(RuntimeError, "after atomic commit"):
+                    bundle.import_bundle(source, destination)
+            self.assertTrue((destination / bundle.STAGING_MARKER).exists())
+            result = bundle.import_bundle(source, destination)
+            self.assertFalse((destination / bundle.STAGING_MARKER).exists())
+        self.assertEqual(result.status, "unchanged")
+
     def test_stale_adapter_staging_directory_is_recovered(self):
         with TemporaryArchive() as temp:
             source = make_zip(temp.path)
