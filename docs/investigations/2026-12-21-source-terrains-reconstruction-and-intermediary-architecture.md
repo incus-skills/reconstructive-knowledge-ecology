@@ -189,7 +189,7 @@ This distinction is essential to the next implementation decision.
 
 A projection can contain analytical chunks, but it is not defined by them. Nor does a Markdown document become a faithful analytical representation merely because it has headings and links. Its lineage, omissions, transformations and unsupported relationships must be disclosed.
 
-Consequently, the provisional projection fidelity contract remains useful, but it is downstream of the architectural questions above. The 858-message Docker Meta-stack session is the primary projection input. The 540-message session titled “Tree Reconstruction Lab” is secondary only for testing preservation of an INCOMPLETE source status. The projection experiment can now proceed against the already-recorded preservation, reconstruction and projection boundaries; no analysis of the session's project subject matter or separate repository is required.
+The provisional projection fidelity contract is ready to be exercised against the 858-message Docker Meta-stack session, which is the primary projection input. The 540-message session titled “Tree Reconstruction Lab” is secondary only for testing preservation of an INCOMPLETE source status. The projection experiment can now proceed against the already-recorded preservation, reconstruction and projection boundaries; no analysis of the session's project subject matter or separate repository is required.
 
 ## 6. The DSH-free runtime is an OE₁ capability, not the intermediary
 
