@@ -4,6 +4,7 @@ Continuation records preserve the current observer position, the evidence traver
 
 ## Latest continuation
 
+- [2026-12-21 — Tree Reconstruction Lab artifact and reconstruction lineage](2026-12-21-tree-reconstruction-lab-artifact-lineage.md)
 - [2026-12-21 — Tree Reconstruction Lab repository snapshot inspection](2026-12-21-tree-reconstruction-lab-repository-snapshot-inspection.md)
 - [2026-12-21 — Tree Reconstruction Lab repository access](2026-12-21-tree-reconstruction-lab-repository-access.md)
 - [2026-12-21 — Comparative capability matrix and reconstruction lineage](2026-12-21-comparative-capability-matrix-and-reconstruction-lineage.md)
