@@ -77,7 +77,7 @@ The current architectural position and active/queued work are recorded in [the a
 
 No software has been installed, no runtime integration or interoperability test has been performed, no interface contract has been approved and no submodule has been created. The new topology/context positions are architectural investigation requirements, not implemented behaviour.
 
-See [the latest continuation trace](docs/continuation/2026-12-21-tree-reconstruction-lab-repository-snapshot-inspection.md).
+See [the latest continuation trace](docs/continuation/2026-12-21-tree-reconstruction-lab-artifact-lineage.md).
 
 ## Tree Reconstruction Lab repository snapshot inspection — 2026-12-21
 
@@ -89,4 +89,4 @@ See [the latest continuation trace](docs/continuation/2026-12-21-tree-reconstruc
 - [ ] **Open:** trace primary-source and conversation evidence for cross-cultural claims; resolve the relationships among 10/22, 11/22 and 14/24 models without assuming equivalence.
 - [ ] **Open:** verify current Forgejo HEAD and any uncommitted worktree only if a current bundle/snapshot becomes available.
 
-See [repository snapshot inspection](docs/investigations/2026-12-21-tree-reconstruction-lab-repository-snapshot-inspection.md) and [latest continuation trace](docs/continuation/2026-12-21-tree-reconstruction-lab-repository-snapshot-inspection.md). The historical snapshot is sufficient to continue documentary comparison; current Forgejo state remains an explicit gap.
+See [repository snapshot inspection](docs/investigations/2026-12-21-tree-reconstruction-lab-repository-snapshot-inspection.md) and [latest continuation trace](docs/continuation/2026-12-21-tree-reconstruction-lab-artifact-lineage.md). The historical snapshot is sufficient to continue documentary comparison; current Forgejo state remains an explicit gap.
