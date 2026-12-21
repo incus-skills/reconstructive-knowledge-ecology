@@ -4,6 +4,7 @@ Continuation records preserve the current observer position, the evidence traver
 
 ## Latest continuation
 
+- [2026-12-21 — DeepSeek projection specimen selection](2026-12-21-deepseek-projection-specimen-selection.md)
 - [2026-12-21 — DeepSeek v3+ scope and next actions](2026-12-21-deepseek-v3-plus-scope-and-next-actions.md)
 - [2026-12-21 — DeepSeek branching, fragments and format generations](2026-12-21-deepseek-branching-format-generations.md)
 - [2026-12-21 — Initial DeepSeek export specimen](2026-12-21-deepseek-export-specimen.md)
