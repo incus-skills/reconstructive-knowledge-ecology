@@ -6,6 +6,7 @@ from .reader import (
     SourceArchive,
     inspect_archive,
     read_archive,
+    read_member_bytes,
     reconstruct_structure,
 )
 
@@ -15,5 +16,6 @@ __all__ = [
     "SourceArchive",
     "inspect_archive",
     "read_archive",
+    "read_member_bytes",
     "reconstruct_structure",
 ]
