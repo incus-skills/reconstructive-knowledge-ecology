@@ -1,0 +1,25 @@
+{
+  "archive_sha256": "41cbce7153ae2d171d1272a1d52f36efe8d0a7e8f12713e1fc2bbfb3c29143df",
+  "archive_size": 9901753,
+  "format_version": 3,
+  "member_count": 54,
+  "session_count": 51,
+  "message_count": 7714,
+  "active_path_message_count": 7302,
+  "off_active_path_message_count": 412,
+  "branch_point_count": 18,
+  "incomplete_message_count": 4,
+  "fragment_counts": {
+    "REQUEST": 3857,
+    "RESPONSE": 3857,
+    "TOOL_SEARCH": 147,
+    "CONTENT_RISK": 114,
+    "READ_LINK": 60
+  },
+  "unknown_fragment_types": [],
+  "non_session_members": [
+    "manifest.json",
+    "user.json",
+    "chat_session_index.json"
+  ]
+}
