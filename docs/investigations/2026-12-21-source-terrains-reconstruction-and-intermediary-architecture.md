@@ -4,7 +4,7 @@
 
 - **Status:** Architectural clarification; working hypothesis, not an approved schema, runtime design or implementation plan.
 - **Purpose:** Resolve the relationship among the Session Thread Mining and Cross-Terrain Structural Chunking skills, provider-native export adapters, an intermediary representation and the OE-owned DSH-free runtime.
-- **Decision for sequencing:** Pause the Tree Reconstruction Lab Markdown projection experiment until the boundaries in this record have been reviewed against the existing skills and source evidence. The selected specimen and its source audit remain valid; no source or adapter work is discarded.
+- **Decision for sequencing:** The initial skill-boundary review is complete. Keep the Tree Reconstruction Lab Markdown projection experiment deferred while OI-02 builds and tests the comparative capability matrix and reconstruction-lineage requirements. The selected specimen and its source audit remain valid; no source or adapter work is discarded.
 - **Scope:** Connect the two skills in `incus-skills/skills-development` with the architecture investigation in `incus-skills/reconstructive-knowledge-ecology`. This record does not modify either skill's method or declare a cross-repository implementation dependency.
 
 ## 1. The confusion: several different things have been called an intermediary
