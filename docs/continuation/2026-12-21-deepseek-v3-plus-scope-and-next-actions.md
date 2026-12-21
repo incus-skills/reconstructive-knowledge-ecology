@@ -58,3 +58,41 @@ The collection exceeds any one context window. Retrieval results are entry point
 ## Handoff boundary
 
 The clean session should begin by repeating repository ingress and verifying branch/head. Then execute action 1 above. Do not restart the overall architecture investigation or revisit classic export support unless the operator changes scope.
+
+
+## Execution update — 2026-12-21
+
+### Repository reconciliation
+
+The working branch was verified as `investigation/candidate-affordance-reconnaissance`. A branch comparison against `main` showed divergence: the working branch had 106 commits not in main and was missing 20 commits from main at the comparison point. The working branch HEAD at ingress was `f137cbd3c26eeb01620bb0559cdc316dcdfd1454`; merge base was `bb9bd852bdfd65adb37d7daf26473ad3a68c28cb`. No merge or rebase was performed. Relevant A/B/C cognitive-structure distinctions from the newer main-line guidance have been reconciled into the working branch's ingress/core guidance without merging unrelated history.
+
+### Action A — branch reconstruction
+
+Completed against the 858-message Docker Meta-stack specimen. See [DeepSeek 858-message branch reconstruction and implementation perturbations](../investigations/2026-12-21-deepseek-858-branch-reconstruction-and-implementation-perturbations.md).
+
+- Exactly three multi-child parents were found: 144, 164 and 300.
+- All three have ASSISTANT parents and USER-only children. Inspection of the exact records and content supports prompt-editing classification at each point.
+- No sibling ASSISTANT responses (regeneration) were observed in this specimen.
+- Starting at `current_message_id=858` and following parent references yields a 662-message path to root 1.
+- 196 messages are off-path alternatives and remain connected to the root.
+- All 858 IDs are unique; one root; no missing parent references, cycles or disconnected records.
+- Source array order remains distinct from the derived parent traversal order.
+
+### Action B — archive and attachment completeness
+
+Blocked by missing source artifact. The accessible Library has the three per-session JSON files under `/deepseek/chat_sessions/`, but no original DeepSeek ZIP. The 858-message JSON has 916 fragments and no FILE fragment, fragment-level `files[]` array or `export_path` reference. This is session-level evidence only; no archive completeness conclusion is possible. ZIP member inventory, reference-to-member comparison, hashes and duplicate/unreferenced payload checks have not been performed.
+
+### Action C — candidate implementation perturbations
+
+Initial source review is recorded in the linked investigation:
+
+- `jingxuliao/deepseek-export-kit`: v3-aware archive inspector and Markdown/TXT projection; graph/current-path/all-branch affordances; CRC and attachment-path checks. It also supports classic (out of scope), has fallback/repair behaviours that must not be copied silently, and its Markdown projection drops unsupported typed fragments.
+- `selsie/DeepSeek-Chat-Archive-Migrator`: iterative graph traversal, all-node target mapping, active pointer mapping and attachment staging; however, it sorts by timestamps/IDs and flattens typed fragments into target text, with attachment payloads outside the JSON ZIP.
+- `AndVoido/dsh-deepseek-exporter`: DSH-to-DeepSeek-v3 writer, not an importer. It emits a sequential chain, not source branching; its FILE and tool conversion rules are useful as a writer-side perturbation only.
+- `Tsunamistr/deepseek-viewer` is a classic mapping-tree viewer, not a v3+ candidate.
+
+Source inspection is preliminary. No candidate tests were run and no dependency or schema was selected. The repository's skills directory contains only the provenance/category README; no local SKILL.md was found in this pass.
+
+### Current next action
+
+Obtain the original DeepSeek export ZIP. Continue candidate source/test inspection in parallel, then reconcile archive evidence with the per-session specimens. Do not repeat the completed 858-message graph reconstruction. Do not define the importer boundary until the archive and candidate evidence are adequate.
