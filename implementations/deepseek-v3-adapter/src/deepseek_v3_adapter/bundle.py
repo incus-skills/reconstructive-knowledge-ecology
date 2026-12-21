@@ -98,7 +98,6 @@ def _bundle_manifest(snapshot: ArchiveSnapshot, structure_bytes: bytes) -> dict[
         "bundle_version": BUNDLE_VERSION,
         "adapter": {"id": ADAPTER_ID, "version": ADAPTER_VERSION},
         "source": {
-            "archive_name": snapshot.archive_path.name,
             "format": "deepseek",
             "format_version": snapshot.format_version,
             "size_bytes": snapshot.archive_size,
