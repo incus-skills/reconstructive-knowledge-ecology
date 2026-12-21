@@ -97,3 +97,14 @@ The repeated-inspection test establishes deterministic, read-only source inspect
 5. Continue the parallel DSH-free runtime investigation without treating this source adapter as the future core ontology or assuming every source terrain has a parent graph.
 
 The adapter is a tested first source component, not the complete importer milestone and not the DSH-free runtime.
+
+
+## Governing acceptance distinction
+
+This first component exercises the first two parts of the project's acceptance distinction:
+
+- Successful ingestion preserves the source.
+- Successful reconstruction recovers its load-bearing structure.
+- Successful operation makes that structure available for continuing inquiry.
+
+The third part remains an OE runtime and projection objective. The source adapter alone does not make the ecology operationally available to a human or agent.
