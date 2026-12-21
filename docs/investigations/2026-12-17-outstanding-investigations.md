@@ -41,7 +41,7 @@ For every status change, record date, evidence/finding, affected scope, successo
 
 ## Priority register
 
-### OI-01 — DeepSeek export acquisition and Obsidian-vault import pilot
+### OI-01 — DeepSeek source projection fidelity pilot
 
 - **Status:** Active — archive and branch reconstruction are complete; the standalone v3 source reader, separate structural reconstruction operation and portable source-bundle importer are implemented and pass 28 tests against synthetic edge cases and the fixed real archive on Python 3.13.5. Portable bundle idempotence/no-overwrite/recovery are tested. A provisional, target-independent projection fidelity contract is now recorded; representative projection tests, attachment interpretation and target integration remain open. See [projection fidelity contract](2026-12-21-projection-fidelity-contract.md) and [adapter implementation and acceptance](2026-12-21-deepseek-v3-adapter-implementation-and-acceptance.md).
 - **Priority:** First implementation-facing investigation.
