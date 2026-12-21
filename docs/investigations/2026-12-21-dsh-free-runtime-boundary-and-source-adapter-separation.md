@@ -96,3 +96,8 @@ A first comparison between the provider-native DeepSeek v3 archive and a separat
 The Markdown specimen is `sources/perturbations/2026-12-16/MFHIS_llmwiki.md` (61,893 bytes; 1,406 lines; SHA-256 `d09702c44adcd813b826de94e1e2689ac3ee389beff7f41e54ac6ab6a7c2c730`). It exposes heading hierarchy, prose, tables, lists, fenced blocks and source-authored diagrams, but no conversation message IDs, parent links or active pointer. The existing Markdown evidence-segmentation pilot already proposes revision-bound heading/line locators. This supports a narrow shared-capability hypothesis around source identity, revision, locators, provenance and raw/derived separation, while leaving graph and document structures terrain-specific.
 
 No ChatGPT export or scientific-paper PDF specimen was located in the scoped Library search pass. Their serialization/structure remains unexamined; no adapter assumptions are made.
+
+
+## Portable ingestion extension
+
+The DeepSeek first-source component now includes a portable source-bundle importer in addition to its reader and structural reconstruction operations. The bundle preserves the original ZIP byte-for-byte and places the derived structure in a separate, versioned JSON artifact. Same-source idempotence, conflict/no-overwrite behaviour, staging rollback and stale-stage recovery are tested. This strengthens the source-ingestion/reconstruction evidence without selecting a general runtime or projection layer.
