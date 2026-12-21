@@ -38,6 +38,20 @@ The GitHub snapshot therefore matches the exact commit state that the session's 
 
 The user-session terminal output at message 509 is the primary evidence for the full short-SHA sequence and the historical `origin/master` tracking state.
 
+### Commit-level change trace
+
+The API commit diffs provide a more precise change record than commit subjects alone:
+
+- `ab97126` (10:37:58 UTC) introduced 89 files and 14,033 lines: the baseline/layer records, root probes, the lab corpus, diagrams, ecology, experiments, ingresses, methodology, topology and the initial observer log.
+- `adbea76` (10:46:49 UTC) changed 12 files (1,184 additions, 133 deletions). It amended `ecology/12`, `ecology/13`, `methodology/18`, `methodology/19`, `topology/05`, `topology/06` and directory READMEs, while also adding two `emit_mermaid_update_v2r1` scaffolding files. Its subject says “Add” these conceptual elements, but the diff shows several named documents were modifications to files already present in the initial commit.
+- `b64dbbe` (11:08:53 UTC) removed ten earlier `emit_*` files and an erroneous screenshot, added `docs/provenance/removed-scaffolding.md`, and temporarily added a cleanup script.
+- `303e433` (11:30:13 UTC) added the root README.
+- `4193e05` (11:33:24 UTC) removed the remaining `emit_mermaid_update_v2r1` Markdown/shell files and added the `emit_*` ignore rule.
+- `b6e8a56` (11:46:47 UTC) removed the now-redundant cleanup script.
+- `75706b2` (11:48:18 UTC) reorganized and annotated `.gitignore` entries.
+
+This sequence shows that the current corpus was assembled and amended in a short burst, followed by scaffolding cleanup. It does not provide fine-grained conceptual lineage for every claim inside the documents.
+
 ## 2. Repository is a corpus, not one terrain or one representation
 
 The repository contains several kinds of artifacts. They must not be treated as one canonical Tree model.
@@ -96,7 +110,7 @@ It makes the seed/environment partition observer-dependent and sufficiency condi
 
 The later session message 540 extends this into a recursive stack of seeds/declarations, with a finite stack and a topmost commitment that is not itself derived. That recursive-stack formulation is present in the conversation but is not recorded in the current repository snapshot as a corresponding revision to `ecology/11` or `ecology/12`.
 
-The user's message 471 is also a material correction: historical overlays are not to be discarded after extraction. They remain in superposition as semantic compression layers; operational language adds a further compression for the current observer. This is consistent with preserving the layers and with the seed/environment model, but it is more explicit than the current lab README's simple “separation” wording.
+The user's message 471 is a material correction: historical overlays are not to be discarded after extraction. They remain in superposition as semantic compression layers; each can carry a grammar and a preservation function; operational language adds a further compression for the current observer rather than replacing the historical layers. The repository's layer documents preserve historical/mystical material, but the “overlay → layer evolution” wording can be read as sequential replacement. The later correction requires a stricter reading: separation is for addressability and comparison, not deletion or loss of co-preservation.
 
 ## 5. Internal tensions and unsupported status claims
 
