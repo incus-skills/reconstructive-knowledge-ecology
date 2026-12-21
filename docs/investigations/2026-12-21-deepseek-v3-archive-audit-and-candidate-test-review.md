@@ -8,7 +8,7 @@
 - **Compatibility scope:** DeepSeek v3 and later. Classic/older exports remain explicitly out of scope. A future v4 requires an actual specimen and a new compatibility assessment.
 - **Archive source:** Library path `/deepseek/deepseek_data-2026-11-25.zip`.
 - **Archive size:** 9,901,753 bytes.
-- **Archive SHA-256:** `41cbce7153ae2d171d1272a1d52f36efe8d7a1e8f12713e1fc2bbfb3c29143df`.
+- **Archive SHA-256:** `41cbce7153ae2d171d1272a1d52f36efe8d0a7e8f12713e1fc2bbfb3c29143df`.
 - **Inspection method:** Materialised the original ZIP bytes; inspected ZIP members, CRCs, JSON structures, graph invariants, index correspondence, fragment inventories and available Library specimen copies. No source archive was modified.
 
 ## A. Archive and manifest inventory — direct observations
