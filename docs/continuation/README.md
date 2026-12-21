@@ -4,6 +4,7 @@ Continuation records preserve the current observer position, the evidence traver
 
 ## Latest continuation
 
+- [2026-12-21 — DeepSeek export specimen](2026-12-21-deepseek-export-specimen.md)
 - [2026-12-17 — reconstructive context and investigation priorities](2026-12-17-reconstructive-context-and-investigation-priorities.md)
 
 ## Live investigation register
