@@ -28,7 +28,7 @@ See [Ingress](docs/ingress/README.md), [current position](docs/ingress/operation
 
 A standalone, DSH-independent [DeepSeek v3 source adapter and portable importer](implementations/deepseek-v3-adapter/README.md) now provides a read-only source reader, a separately callable structural reconstruction operation and a portable source bundle importer. The importer preserves the original ZIP byte-for-byte, records an ordered member inventory and stores derived graph structure separately. Same-source re-import, no-overwrite conflicts and staging recovery are tested against the retained 2026-11-25 export. It does not depend on Obsidian and does not yet implement a Markdown projection.
 
-The parallel [DSH-free runtime boundary investigation](docs/investigations/2026-12-21-dsh-free-runtime-boundary-and-source-adapter-separation.md) keeps this format-specific adapter separate from the longer-term OE-owned runtime question.
+The parallel [DSH-free runtime boundary investigation](docs/investigations/2026-12-21-dsh-free-runtime-boundary-and-source-adapter-separation.md) keeps this format-specific adapter separate from the longer-term OE-owned runtime question. The [source-terrain, reconstruction-method and intermediary-architecture clarification](docs/investigations/2026-12-21-source-terrains-reconstruction-and-intermediary-architecture.md) relates that adapter to Session Thread Mining, Cross-Terrain Structural Chunking, documentary reconstruction, inquiry construction and downstream projections.
 
 
 ## Governing acceptance distinction
