@@ -40,7 +40,7 @@
 
 - [x] **OI-01a:** Record the user-supplied DeepSeek export-level specimen layout (version-3 manifest, session index and per-session file tree); document privacy and shell-output caveats.
 - [x] **OI-01b:** Inspect three actual v3 per-session JSON specimens (32, 200 and 858 messages); record message graph, current-message pointer and ordered typed fragments.
-- [ ] **OI-01c:** Verify branch operation semantics and active-path selection against branch-point records; inspect attachment references and ZIP members; acquire and inspect a classic-generation specimen; compare reference implementations before defining import model.
+- [ ] **OI-01c:** Verify branch operation semantics and active-path selection against branch-point records; inspect attachment references and ZIP members; compare relevant v3+ reference implementations before defining import model. Classic export support is explicitly out of scope.
 - [ ] **OI-02:** Begin an OE-owned DSH-free project implementation; do not simply port or depend on dsh-obsidian-second-brain.
 - [ ] **OI-06:** Use an actual structurally distinct source format for a second source-format pilot; a DeepSeek export may serve if its inspected structure supports it.
 - [ ] Establish an initial test corpus and source-grounded acceptance cases for import and reconstruction.
@@ -62,4 +62,4 @@ The current architectural position and active/queued work are recorded in [the a
 
 No software has been installed, no runtime integration or interoperability test has been performed, no interface contract has been approved and no submodule has been created. The new topology/context positions are architectural investigation requirements, not implemented behaviour.
 
-See [the latest continuation trace](docs/continuation/2026-12-17-reconstructive-context-and-investigation-priorities.md).
+See [the latest continuation trace](docs/continuation/2026-12-21-deepseek-v3-plus-scope-and-next-actions.md).
