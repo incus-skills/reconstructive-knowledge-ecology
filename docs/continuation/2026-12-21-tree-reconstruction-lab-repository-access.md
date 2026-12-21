@@ -96,3 +96,12 @@ A ZIP snapshot without `.git` will support current file/diagram inspection but n
 5. Update the comparative matrix with precise source references, mismatches, omissions and unresolved relationships.
 
 Do not create a replacement Tree repository, infer missing file contents, or design the common intermediary/runtime from the conversation alone.
+
+
+## Subsequent historical snapshot inspection
+
+The repository is no longer blocked at the historical snapshot level. A private GitHub copy, `incus-skills/tree-reconstruction-lab`, was inspected at master HEAD `75706b27722f2e87af18d39c3687327030c01e6`. This exact full SHA matches the `75706b2 (HEAD -> master, origin/master)` state and seven-commit log recorded in DeepSeek message 509; message 501 records the Forgejo origin URL. The snapshot matches the historical Forgejo-tracking state at 2026-10-08 11:50 UTC. Current Forgejo HEAD and uncommitted worktree remain unknown.
+
+The complete tree inventory contains 80 Markdown files and one `.gitignore`. The targeted inspection and its findings are recorded in [the repository snapshot inspection](../investigations/2026-12-21-tree-reconstruction-lab-repository-snapshot-inspection.md). It distinguishes the Tree of Life baseline, multiple operational graph candidates and the later Tree navigation discipline; it also records the unresolved 10/22, 11/22 and 14/24 topology differences, traversal conflict, generative-seed lineage and experiment-evidence gaps.
+
+The next action is artifact-level lineage reconstruction across repository documents and session messages 443–480, 460, 464, 471, 540 and 542. A new bundle is needed only if current Forgejo state or uncommitted worktree changes must be established.
