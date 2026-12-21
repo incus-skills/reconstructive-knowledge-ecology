@@ -26,7 +26,7 @@ The public API keeps source reading and structural reconstruction separately cal
 - `inspect_archive(path)`: convenience composition of the two operations.
 - `python -m deepseek_v3_adapter <archive.zip>`: aggregate-only CLI; it does not print user metadata or conversation content.
 
-The original ZIP remains the byte-level authority. The adapter records archive size/hash and per-member size, CRC, compressed size and SHA-256. It reads every member, thereby checking member CRCs, but never writes to the archive. Source message arrays remain in their original order; session records follow the source session-index order; fragment arrays remain ordered. Parent/child indexes preserve child order from the source message array. The selected current path and off-path set are separate derived tuples.
+The original ZIP remains the byte-level authority. The adapter records archive size/hash and per-member size, CRC, compressed size and SHA-256. It reads every member, thereby checking member CRCs, but never writes to the archive. Source message arrays remain in their original order; session records follow the source session-index order; fragment arrays remain ordered. The real-archive acceptance test checks the observed session/message field inventory and verifies that graph source-order IDs exactly match each original message array. Parent/child indexes preserve child order from the source message array. The selected current path and off-path set are separate derived tuples.
 
 Unknown fragment types and extra archive members remain present in the source records/member inventory. The adapter does not assign unknown fragments invented semantics. Four INCOMPLETE records remain available in the source records and are counted separately.
 
@@ -48,7 +48,7 @@ The archive acceptance test requires `DEEPSEEK_V3_FIXTURE` to point to the origi
 
 ## 4. Test coverage and observed result
 
-**18 tests passed** with the real archive supplied, using Python 3.13.5:
+**19 tests passed** with the real archive supplied, using Python 3.13.5:
 
 - Real archive hash, size, version, member/session/message counts and fragment counts.
 - Active/off-path and branch-point totals; INCOMPLETE count.
@@ -60,7 +60,7 @@ The archive acceptance test requires `DEEPSEEK_V3_FIXTURE` to point to the origi
 - Unknown manifest version rejection.
 - Duplicate ZIP member, unsafe path and corrupted CRC rejection.
 - Extra payload member inventory rather than silent omission.
-- Repeated inspection determinism and confirmation that the source ZIP bytes remain unchanged.
+- Repeated inspection determinism, exact raw member retrieval, detection of post-read archive mutation and confirmation that the source ZIP bytes remain unchanged.
 
 Run:
 
