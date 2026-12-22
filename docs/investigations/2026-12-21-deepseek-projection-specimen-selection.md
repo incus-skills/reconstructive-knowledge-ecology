@@ -77,10 +77,8 @@ Passing the mechanical questions does not establish reconstructive usefulness.
 
 ## Remaining work
 
-- Inspect the committed adapter serializer and establish the exact `bundle.json`/`structure.json` fields and derivable source-relative locators. The actual persisted portable-bundle files remain to be located and inspected read-only.
-- Validate the local Markdown/lineage draft against the mounted source JSON; refresh its archive provenance before treating it as current.
-- Test deterministic regeneration and target-side idempotence/recovery.
+- The source-relative projection/lineage check now passes for 13 messages and 14 fragments against the mounted Docker Meta-stack session JSON. The refreshed Markdown/lineage working copies have corrected provenance and recorded hashes; the original Library artifacts were not mutated.
+- The importer implementation and real-archive test establish transient portable-bundle creation; no retained bundle instance is evidenced. Do not treat bundle-byte inspection as a prerequisite to the projection pilot.
+- Test deterministic regeneration and target-side idempotence/recovery. The current manually authored projection has no committed renderer/generator, so a byte-determinism claim must wait until a reproducible generation procedure exists; do not substitute a same-file hash check for regeneration.
 - Conduct an independent observer assessment.
 - Revise the provisional projection contract where the specimen exposes underspecification.
-
-No renderer, Obsidian integration, target layout or sidecar schema is selected by this record. The adapter-output/locator inspection records which locators are explicit in `structure.json` and which are derivable from the preserved source.
