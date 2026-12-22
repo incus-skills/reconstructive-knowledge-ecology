@@ -465,3 +465,150 @@ The results sharpen the next work:
 - OI-02 remains dependent on a materially different source terrain; this DeepSeek specimen alone cannot establish cross-terrain generality.
 
 Do not turn the manually observed operations into a universal schema or fixed pipeline. A future implementation should be assessed against these concrete cases, including the failure to reconcile 484 with its off-path antecedent context.
+
+
+---
+
+# Task-level conformance suite — retrieval, reconstruction and evidence — 2026-12-22
+
+## Purpose and status
+
+The source-level experiment supplies concrete cases from which to state a small conformance suite. These tests specify externally observable task outcomes and failure disclosures. They do not prescribe an API, record schema, graph ontology, component decomposition or execution order.
+
+**Status:** Test cases specified and manually exercised against the source specimen. This is not an executable conformance harness, and no implementation is claimed to pass. The expected outcomes below are acceptance oracles for a future implementation; the manual observations are evidence that the cases are grounded, not proof of implementation conformance.
+
+A test run must identify its task, source/revision, starting seeds, parameter values, observer position, retrieved objects, traversal paths, output context, omissions and unresolved conditions. Test results must distinguish source observations from observer assessments.
+
+## Test suite
+
+### TCR-01 — Resolve and retrieve an exact evidence fragment
+
+**Task:** Recover the omitted search evidence used in the response at message 300.
+
+**Inputs:** The pinned session revision; message locator 300; fragment index 0; expected canonical fragment digest `15a391a2bd91d474b466af34c1c7ab7fbe4686974d9083be159416f1e2664ea4`.
+
+**Expected outcome:**
+- The locator resolves to the exact `TOOL_SEARCH` fragment and returns its content, not merely its metadata.
+- The returned fragment's canonical digest matches the expected digest.
+- Source identity/revision and locator remain attached to the retrieval result.
+- Resolution, content retrieval and integrity verification are reported as distinct outcomes.
+
+**Failure conditions:** Treating a locator or digest as if the content had been retrieved; returning a different fragment; silently accepting a digest mismatch; or failing to disclose an unavailable source/revision.
+
+**Manual evidence:** Pass for retrieval and digest match.
+
+### TCR-02 — Assess claim support without promoting retrieval into evidence
+
+**Task:** Assess the claims in message 300's response against the retrieved fragment.
+
+**Inputs:** TCR-01 result; response message 300 fragment 1; an explicit claim inventory.
+
+**Expected outcome:**
+- The approximate package-size claim is marked broadly supported, with architecture/version qualification.
+- The general possibility of slow mirrors is distinguished from a diagnosis of this host.
+- The "almost certainly" diagnosis, APT single-threaded claim, Nala performance promise, proxy recommendation and predicted resolution are marked unsupported or insufficiently supported by the retrieved payload.
+- The assessment records that result-to-claim attribution is observer-derived because the source does not preserve explicit attribution.
+- Unresolved cause remains unresolved; the test must not force a definitive explanation.
+
+**Failure conditions:** Treating search-result presence as proof of a response claim; inferring host conditions not in evidence; converting observer attribution into source-native provenance; or collapsing partially supported, unsupported and unresolved claims into one status.
+
+**Manual evidence:** Partial pass. The claims can be differentiated, but source-native result-to-claim links are absent. That limitation must remain visible.
+
+### TCR-03 — Traverse source-native branches and recover off-path descendants
+
+**Task:** Compare alternative trajectories without privileging active-path membership.
+
+**Inputs:** Branch parents 144, 164 and 300; their direct children; current-message pointer and derived active path.
+
+**Expected outcome:**
+- Parent/child direction, source order and active/off-path membership are separately recoverable.
+- Descendant traversal from child 145 retrieves 146–148, including the implementation defect and proposed correction.
+- Traversal from 165 retrieves 166; traversal from 167 and 157/301/483 can recover their respective descendants.
+- Off-path descendants remain addressable and are not discarded or assigned lower epistemic status because of path membership.
+- Descendant counts are disclosed as traversal facts, never used as quality or authority scores.
+
+**Failure conditions:** Returning only active-path descendants; confusing source-array order with parentage; losing nested descendants; or treating active-path status as canonicality.
+
+**Manual evidence:** Pass for the inspected branches and recorded descendant counts. This is a source-level traversal result, not an implementation test.
+
+### TCR-04 — Recover lateral task context while preserving relationship origin
+
+**Task:** Assess whether "Files on Server" or "Git Repo" is appropriate for the Komodo stack question at message 483.
+
+**Inputs:** Seed message 483; source-native parent 300; task-context candidates 474 and 479–482; response 484 and its search fragment.
+
+**Expected outcome:**
+- The retrieval can discover 474 and 479–482 as a relevant antecedent trajectory even though they are not source-native ancestors of 483.
+- Message 483 remains a source-native child of 300. No parentage rewrite or inferred provider-native edge is permitted.
+- The lateral relation is labelled as observer-assessed task continuity, with its basis and observer/task provenance.
+- The context exposes the Git Repo workflow and remote Forgejo repository as relevant to evaluating 484's Files on Server recommendation.
+- The assessment remains conditional: Git Repo is indicated if the remote repository is intended as deployment source of truth; local Files on Server remains possible if the server directory is intentionally authoritative. Mere local file presence does not decide the matter.
+
+**Failure conditions:** Omitting the off-path antecedent; promoting topical continuity to source ancestry; treating the active path as the sole context; or making an unconditional recommendation without resolving which location is authoritative.
+
+**Manual evidence:** Pass for lateral retrieval and relationship-origin preservation; the decision itself remains conditional on deployment-source authority.
+
+### TCR-05 — Construct a task-bounded context and disclose omissions
+
+**Task:** Build a context sufficient to assess the Komodo stack-source choice under a caller-supplied budget.
+
+**Inputs:** Task statement; seeds 483/484; relevant antecedents 474 and 479–482; available source revision; caller-supplied context budget and selection policy.
+
+**Expected outcome:**
+- The constructed context retains the decisive Git Repo antecedents, the Files on Server question, the response and relevant evidence.
+- Source-native parent locator 300 remains available as lineage even if its unrelated APT content is not selected.
+- Omitted material such as 475–478 is disclosed with a task-relative reason and a route for retrieval if the task expands to private-repository authentication.
+- The report distinguishes not selected, unavailable, not acquired, unsupported and unknown; these statuses must not be conflated.
+- If the budget prevents inclusion of a load-bearing item, the context is marked insufficient for the affected decision rather than silently presenting a complete answer.
+- The selection and omission report is reproducible from the task, source revision, policy and parameter values.
+
+**Failure conditions:** Silently dropping contradictory or load-bearing context; treating omission as source absence; reporting sufficiency solely from token/word count or hop count; or losing source locators during compression.
+
+**Manual evidence:** Partial pass. A bounded 474/479–484 selection and its omissions were identified. A controlled budget sweep, reproducibility test and explicit machine-readable omission report have not yet been executed.
+
+### TCR-06 — Preserve guarantees across configuration and implementation substitution
+
+**Task:** Establish whether different parameter settings and candidate implementations retain the same task-level guarantees.
+
+**Inputs:** TCR-01 through TCR-05 task definitions; at least two implementations when available; caller-supplied context-budget/selection parameters; pinned source revision.
+
+**Expected outcome:**
+- Configuration changes are recorded as operation parameters and do not silently alter relationship semantics, provenance obligations or evidence-status distinctions.
+- Each implementation is exercised against the same task fixtures and acceptance oracles, not merely compared by field names or output shape.
+- A substituted implementation either satisfies the same guarantees or explicitly reports which guarantee it cannot satisfy; it must not silently degrade.
+- Output differences that are permitted by configuration are distinguished from conformance failures.
+- A capability absent from the contract is treated as an extension/contract-revision question, not disguised as a compatible substitution.
+
+**Failure conditions:** Declaring substitution based on matching data structures; hiding a missing capability; comparing runs with unrecorded parameter differences; or treating a new capability as a harmless optional field when it changes operational guarantees.
+
+**Manual evidence:** Not yet testable. Only one source terrain and no pair of interchangeable implementations have been exercised here. This is a prospective conformance case, not a pass.
+
+## Parameter and evidence discipline
+
+The suite deliberately leaves context-budget values and implementation-specific parameters to the caller. A future run should exercise at least a constrained and an expanded budget, with the actual values recorded, rather than adopting an arbitrary universal word limit. The same task and source revision must be held constant when comparing configurations or implementations.
+
+Every result should carry two distinguishable records:
+
+1. **Operation trace:** what was resolved, retrieved, traversed, selected, excluded or compared; by which implementation/version, parameters and observer/task position.
+2. **Reconstruction/assessment result:** the relationships and claims the observer derived, their origins, evidence, uncertainty, alternatives and unresolved status.
+
+This separation allows reconstruction to prompt retrieval and retrieval to revise reconstruction without rewriting source evidence or confusing an operation with its interpretive result.
+
+## Current conformance disposition
+
+| Test | Manual evidence | Remaining gap |
+|---|---|---|
+| TCR-01 Exact fragment retrieval/integrity | Pass | Exercise through a candidate implementation |
+| TCR-02 Claim-level evidence assessment | Partial | No source-native result-to-claim attribution; preserve observer assessment |
+| TCR-03 Branch and descendant traversal | Pass for inspected cases | Exercise through a candidate implementation and broader failure cases |
+| TCR-04 Lateral task-context retrieval | Pass for inspected case | Generalise beyond this one lateral relation |
+| TCR-05 Budgeted context and omission disclosure | Partial | Controlled budget sweep, reproducibility and explicit omission report |
+| TCR-06 Configuration/substitution conformance | Not yet testable | Requires at least two candidate implementations and matched task runs |
+
+A manual pass means the source case and expected distinction were demonstrated during investigation. It does not mean an implementation or contract has passed conformance.
+
+## Next bounded movement
+
+The next operation should be implementation-neutral: use this suite to compare candidate operational affordances and identify which existing component/tool can execute each task, with what parameters and guarantees. Do not begin by selecting a common schema or assuming one component must perform every operation. If no existing candidate can execute a test, record the missing affordance and its boundary; do not fill the gap with an invented interface.
+
+TCR-01–05 can be used to inspect one candidate implementation against the existing specimen. TCR-06 remains open until a second implementation can be compared under the same task conditions. OI-02 remains separate: another source terrain is still required before claiming cross-terrain generality.
