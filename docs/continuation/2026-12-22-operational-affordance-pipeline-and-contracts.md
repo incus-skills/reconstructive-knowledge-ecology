@@ -758,3 +758,14 @@ A bounded Library metadata/search check was made for a materially distinct sourc
 The second JSON is another conversation instance, not evidence of a structurally distinct source format. It is therefore not admitted as the OI-02 cross-terrain specimen. The search also did not establish an actual ChatGPT export or scientific paper in the currently searchable Library material.
 
 **Disposition:** no suitable second terrain was available in this bounded check. OI-02 remains open; do not relabel a second specimen in the same source format as cross-terrain evidence. A future actual paper or materially different provider/source export is still required.
+
+
+---
+
+## OI-02 scientific-paper terrain update — 2026-12-22
+
+The bounded Library check recorded above found no scientific paper. A subsequent public-source search identified and inspected a materially distinct publisher-hosted paper: Viswanathan, Stein and Nieder (2024), *PLOS Biology* 22(2), e3002520, DOI [10.1371/journal.pbio.3002520](https://doi.org/10.1371/journal.pbio.3002520). The 23-page PDF exposes document hierarchy, seven main figures with panel/caption structure, three supporting figures, equations, detailed methods, Discussion qualifications, author contributions, references and a Figshare data/code DOI.
+
+This is not a contradiction of the earlier Library result: the specimen was not present in the bounded Library search and was instead identified through publisher-hosted public access. The PDF was inspected through the document-reading path but not downloaded into the working container; no byte hash, original panel image inspection or PDF object inventory is claimed.
+
+The next task is one bounded claim/evidence reconstruction across the Introduction, task design, Results/figures, Methods and Discussion, keeping author-authored, mechanically cross-referenced and observer-inferred relations distinct. See [OI-02 scientific-paper terrain: first structural inspection](2026-12-22-oi-02-scientific-paper-terrain-first-inspection.md) and the updated [comparative capability matrix](../investigations/2026-12-21-comparative-capability-matrix-and-reconstruction-lineage.md).
