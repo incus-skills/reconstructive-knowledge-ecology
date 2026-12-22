@@ -80,3 +80,19 @@ The next operation is recorded in [the 2026-12-22 operational-affordance continu
 No universal intermediary schema, canonical graph ontology, target substrate or runtime has been selected. No interface contract has yet been approved. These remain matters for evidence-grounded investigation, not assumptions.
 
 The current architectural position and adaptive priorities are recorded in [PROJECT-STATE.md](PROJECT-STATE.md) and [the outstanding investigations register](docs/investigations/2026-12-17-outstanding-investigations.md).
+
+
+## 2026-12-22 — operational-affordance assessment
+
+- [x] Read existing Docker Meta-stack Markdown projection, lineage sidecar and exact source session revision from Library.
+- [x] Verify Markdown/source digests; resolve all 13 selected message locators and recompute all 14 fragment digests.
+- [x] Assess observer tasks at branch parents 144, 164 and 300.
+- [x] Establish branch-point discovery does not recover outcomes when assistant descendants are excluded.
+- [x] Establish locator to omitted TOOL_SEARCH evidence permits source recovery but does not make it part of projected context.
+- [x] Record parent-300 counterexample distinguishing source ancestry from semantic relation.
+- [x] Feed findings into OI-01/OI-02/OI-03/OI-04 and candidate contract clauses.
+- [ ] Conduct independent-observer assessment of existing projection/sidecar.
+- [ ] Test one branch continuation and one lateral relationship outside parent/child ancestry.
+- [ ] Assess task-relative sufficiency and omission disclosure under a declared context budget.
+
+No adapter code/tests were changed or rerun. No unrelated repository or source specimen was modified.

@@ -98,6 +98,13 @@ An **OE-owned DSH-free runtime** remains an open parallel investigation. The Dee
 
 See [the adaptive outstanding investigations register](docs/investigations/2026-12-17-outstanding-investigations.md) for priorities, dependencies, acceptance evidence and supersession rules.
 
+
+## 2026-12-22 operational-affordance evidence update
+
+The Docker Meta-stack projection/sidecar has been checked against the exact 858-message source JSON. Markdown/source digests match; all 13 selected message locators and 14 fragment digests resolve. The projection affords branch discovery, active/off-path distinction and source recovery, but omits assistant descendants and TOOL_SEARCH evidence at message 300. Parent/child structure is source-native ancestry, not proof of semantic continuity: children 301/483 diverge in apparent topic, with relation to parent response unresolved.
+
+The [operational-affordance and contract analysis](docs/investigations/2026-12-22-operational-affordance-and-contract-analysis.md) advances OI-01 with partial-reconstructability findings; refines OI-02 around cross-terrain task invariance rather than shared fields; narrows OI-03 to task-relative traversal/context sufficiency; and sharpens OI-04 around contribution-level assessment that keeps ancestry, correspondence and agreement distinct. No schema, graph ontology, runtime or component decomposition is selected. Next: independent-observer assessment of the existing projection/sidecar, including one branch-descendant expansion and one lateral relation outside source ancestry. Do not recreate the projection or reopen the completed adapter.
+
 ## Submodule position
 
 No submodules have been admitted. Hermes's provider ecosystem uses independently maintained plugin repositories pinned through its own human-reviewed catalogue. This is evidence that a provider can be external to the harness; it is not, by itself, a reason to vendor it as an OE submodule. See [submodule admission](docs/components/submodule-admission.md).

@@ -143,3 +143,52 @@ Continue substantively from the existing projection and lineage specimen. Assess
 Update the investigation records and continuation trace as findings warrant. Keep the outstanding-investigations register adaptive: narrow, merge, supersede or close questions when evidence answers them; do not accumulate a rigid backlog. Do not perform repository archaeology beyond what is needed for ingress and the next concrete operation. Do not modify unrelated repositories or source specimens.
 
 The immediate deliverable is an evidence-grounded operational-affordance and contract analysis that advances the project, not another architecture proposal or a Markdown converter.
+
+
+---
+
+# Evidence-grounded continuation update — 2026-12-22
+
+## Verified ingress and specimen identity
+
+Branch verified at HEAD `0294eae2348a62c8eb8524aa3180d9322c07418e`, superseding the older HEAD recorded earlier. Mandatory ingress, adaptive register, project state/progress, OI-01 projection selection/fidelity and OI-02 comparative affordance records were read.
+
+Current Library artifacts: `branching-specimen.md`, 51,038 bytes (SHA-256 `3e73507fbae1e621231595acf222bfa92a2b1a9fda1bfc4855fd511371f913ca`); named `lineage.json`, 13,527 bytes (SHA-256 `c96a2bb603b08aaab677853a8d356c8de570bd99066c9a71f9b5eb187c37db6b`); source session JSON, 3,045,152 bytes (SHA-256 `94b453b2c754c204ad3cb634939dac161d18c3af04451d67af6fe71dff96fc09`). Sidecar Markdown/source digests match; all 13 selected message locators/parent IDs/source-array positions and all 14 fragment digests resolve. Older duplicate `lineage(1).json` (13,413 bytes) was not used.
+
+## Operational findings
+
+The projection affords branch discovery and source location, but not task-sufficient context for every inquiry:
+- Parent 144: six alternatives visible; assistant descendants 146, 150, 152, 154, 156, 158 absent.
+- Parent 164: alternatives 165/167 visible; assistant descendants 166/168 absent.
+- Parent 300: RESPONSE rendered, TOOL_SEARCH 300/0 omitted. Locator/digest permit recovery, but evidence is not in projection.
+- Parent 300 children 301/483 are source-native siblings but semantic continuity with its `apache2-utils` response is weak/unresolved; descendants 302/484 absent.
+- Sibling discovery is not general lateral retrieval. Analyst observer position/task/context/evidence for semantic labels is not lineage-bound.
+
+Retrieval and exact source resolution are available, but reconstructability depends on task-relevant descendants, evidence and backward/forward/lateral relations. Source-native parentage is not semantic entailment; active-path selection is not canonical truth; locator to omitted evidence is not equivalent to inclusion in context. The 13 messages/14 fragments are about 1.52% of the source. This is not itself a failure; sufficiency depends on task RSR and context budget. Full task results/counterexamples/contracts: [Operational-affordance and contract analysis](../investigations/2026-12-22-operational-affordance-and-contract-analysis.md).
+
+## Contract implications
+
+Keep affordances non-linear and independently composable. Contracts specify semantics/guarantees for resolve/retrieve, relationship-aware traversal, task-relative context construction, candidate-observation assessment, contribution-level integration, projection and feedback. Each operation states provenance, observer/task position, uncertainty, alternatives, limitations, parameters, declared losses and conformance evidence. Common data shape is not a contract.
+
+- **Configuration:** changes parameters within the same contract; chosen values become operation provenance.
+- **Substitution:** changes implementation while retaining operational guarantees, demonstrated by task-level conformance/counterexamples.
+- **Extension:** adds a capability the current contract cannot express and requires explicit extension or contract revision.
+
+## Adaptive investigation position
+
+- **OI-01:** first operational assessment complete; remains active for independent-observer assessment, branch-descendant expansion and target-side re-import/determinism/recovery. No new projection or adapter work required.
+- **OI-02:** queued pending a materially distinct terrain; compare task-level guarantees, not shared fields or a universal graph.
+- **OI-03:** active, narrowed to task-relative backward/forward/lateral recovery, descendant traversal, context budgets and sufficiency/omission disclosure.
+- **OI-04:** active, narrowed to evidence-grounded contribution-level assessment; preserve correspondence, novelty, independent convergence, contradiction and divergence without equating similarity/ancestry with agreement.
+
+Next: independent observer uses existing Markdown/sidecar only, then results are compared with source. Include one branch-descendant task and one lateral relation outside parent/child ancestry. Do not rebuild specimen, search temporary bundle outputs, reopen adapter code/tests or modify unrelated repositories/specimens.
+
+## Refreshed handoff
+
+Continue in `incus-skills/reconstructive-knowledge-ecology`, branch `investigation/candidate-affordance-reconnaissance`; verify HEAD before editing. Read this continuation, `AGENTS.md`, `PROJECT-STATE.md`, `PROGRESS.md`, the adaptive register and [the operational-affordance analysis](../investigations/2026-12-22-operational-affordance-and-contract-analysis.md).
+
+Use existing Library artifacts `branching-specimen.md`, `lineage.json` and exact Docker Meta-stack session JSON revision; do not recreate. Independently test alternatives at 144/164 including descendants; resolve omitted TOOL_SEARCH evidence at 300; test divergence of 301/483 without treating parentage as semantic continuity; and test a lateral relation outside source ancestry. Record retrieval effort, unsupported inference, missing RSR, observer-position ambiguity, omissions and context-budget effects. Refine contracts from observed failures.
+
+Preserve the non-linear operational ecology: plural reconstructions, branching, recombination and feedback. Keep source preservation, reconstruction, observer interpretation, selection, inquiry/context construction, projection and evaluation distinct but related. Contracts describe operational affordances and guarantees, not just data exchange. Configuration, substitution and extension remain distinct. Feed findings into OI-01 through OI-04 without forcing a linear pipeline or rigid backlog.
+
+DeepSeek adapter is complete. Do not reopen it, search historical temporary bundle outputs or rerun its tests. Do not modify unrelated repositories/specimens. No universal intermediary schema, canonical graph, runtime or target substrate is selected.

@@ -39,3 +39,6 @@ The first two are exercised by the initial DeepSeek source adapter. The third re
 
 
 The first cross-source comparison now contrasts the DeepSeek v3 archive with a revision-bound Markdown documentary source: [Cross-source affordance comparison](docs/investigations/2026-12-21-cross-source-affordance-comparison-deepseek-v3-and-markdown.md). The common runtime hypothesis is limited to source identity, revision, locators, provenance and raw/derived separation; message graphs and document structures remain terrain-specific.
+
+
+The current evidence-grounded [operational-affordance and contract analysis](docs/investigations/2026-12-22-operational-affordance-and-contract-analysis.md) evaluates the existing Docker Meta-stack projection through concrete observer tasks. It distinguishes branch discovery from branch-trajectory reconstruction, source ancestry from semantic relation, and source-addressable lineage from task-sufficient context.

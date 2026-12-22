@@ -162,6 +162,16 @@ The existing transformation/evidence-segmentation investigation already distingu
 
 The DeepSeek v3 adapter and portable bundle remain stable upstream consumers. Their source and reconstruction tests do not establish projection fidelity. The source bundle's same-source idempotence and staging recovery are not substitutes for target projection idempotence and recovery.
 
+
+
+## 2026-12-22 specimen feedback — operational affordances
+
+The existing projection/sidecar has been checked against the exact session JSON revision: Markdown/source digests match; all 13 selected message locators/parent IDs/source-array positions and all 14 fragment digests resolve. Branch discovery, active/off-path distinction and source recovery are afforded, but branch outcomes are not: assistant descendants are absent. At parent 300, TOOL_SEARCH is omitted while RESPONSE is rendered; its locator/digest permit recovery but do not make evidence part of current context. Children 301 and 483 have source-native ancestry under 300 but weak/unresolved semantic continuity with its response. This counters treating parentage as semantic entailment.
+
+The specimen distinguishes source-relative lineage from task-sufficient context; branch discovery from branch-trajectory reconstruction; ancestry from inferred semantic/lateral relations; speaker role from later observer position; and mechanical fidelity from reconstructive usefulness. The 13 messages/14 fragments are a bounded entry surface, not a complete context. Their small proportion is not itself a failure; sufficiency depends on task-specific RSR and budget. Candidate requirements include descendant expansion, typed relationship provenance, task-relative backward/forward/lateral traversal, context manifests exposing routes/alternatives/omissions/gaps, observer/task lineage for interpretations, and contribution-level assessment separate from integration.
+
+See [the 2026-12-22 operational-affordance and contract analysis](2026-12-22-operational-affordance-and-contract-analysis.md).
+
 ## Non-decisions and open questions
 
 - No Obsidian dependency, plugin, vault layout or note ontology is selected.
@@ -174,4 +184,4 @@ The DeepSeek v3 adapter and portable bundle remain stable upstream consumers. Th
 
 ## Next bounded action
 
-Construct the small DeepSeek projection specimen and test the contract against it. Record where the contract is underspecified, where Markdown cannot represent source structure without a sidecar, and where a human/agent reconstruction task fails despite mechanically correct output. Revise the contract from those results before considering an Obsidian implementation.
+The specimen now exists and has passed a first source-relative identity/locator/digest check. Do not recreate it. Conduct an independent-observer assessment using the existing Markdown projection and lineage sidecar, including branch-descendant recovery and one lateral relation outside parent/child ancestry. Record task-level successes, failures, retrieval effort, omissions and unsupported inferences. Revise the provisional contract before considering target-specific implementation.

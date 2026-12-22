@@ -87,3 +87,14 @@ Passing the mechanical questions does not establish reconstructive usefulness.
 - Test deterministic regeneration and target-side idempotence/recovery. The current manually authored projection has no committed renderer/generator, so a byte-determinism claim must wait until a reproducible generation procedure exists; do not substitute a same-file hash check for regeneration.
 - Conduct an independent observer assessment.
 - Revise the provisional projection contract where the specimen exposes underspecification.
+
+## 2026-12-22 operational task assessment
+
+The existing Library artifacts were inspected directly. Current `branching-specimen.md`: 51,038 bytes, SHA-256 `3e73507fbae1e621231595acf222bfa92a2b1a9fda1bfc4855fd511371f913ca`. Current named `lineage.json`: 13,527 bytes, SHA-256 `c96a2bb603b08aaab677853a8d356c8de570bd99066c9a71f9b5eb187c37db6b`. Source JSON: 3,045,152 bytes, SHA-256 `94b453b2c754c204ad3cb634939dac161d18c3af04451d67af6fe71dff96fc09`. All 13 message locators/parent IDs/source-array positions and all 14 fragment digests resolve. Older duplicate `lineage(1).json` is 13,413 bytes and was not treated as current.
+
+- Parent 144: six alternatives and active child 157 visible; assistant descendants 146, 150, 152, 154, 156, 158 absent.
+- Parent 164: alternatives 165/167 visible, 167 active; assistant descendants 166/168 absent.
+- Parent 300: RESPONSE rendered, TOOL_SEARCH 300/0 omitted but source-locatable; children 301/483 have weak/unresolved semantic continuity with parent's `apache2-utils` response; descendants 302/484 absent.
+- Siblings are discoverable, but general lateral relations are not. Analyst observer position/task/context/evidence for semantic labels is not lineage-bound.
+
+The projection is a useful branch-discovery/source-location surface with verified selected-record integrity, not sufficient context for tasks depending on branch outcomes, omitted tool evidence or wider lateral relations. See [the operational-affordance and contract analysis](2026-12-22-operational-affordance-and-contract-analysis.md). Next OI-01 action: independent-observer assessment of existing projection/sidecar, not another projection. Test one branch continuation and one lateral relationship outside parent/child ancestry.

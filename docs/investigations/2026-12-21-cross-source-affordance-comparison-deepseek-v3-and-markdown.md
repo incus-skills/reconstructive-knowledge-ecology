@@ -92,3 +92,10 @@ The DSH-free runtime should orchestrate source-specific affordances and reconstr
 4. After at least one further terrain is inspected, compare which common capabilities have survived a second perturbation and only then propose a minimal cross-source runtime interface.
 
 This comparison is an evidence-bearing design perturbation, not a selected architecture or implementation contract.
+
+
+## 2026-12-22 feedback from the Docker Meta-stack projection
+
+DeepSeek parent IDs, message-array positions, current-message pointer and typed fragments remain terrain-specific. Potentially shared affordances are task outcomes: resolve items against exact revisions; preserve native order distinct from presentation order; discover alternatives without canonicalising one; expand branches into descendants; traverse backward/forward/laterally while preserving relationship origin and epistemic status; recover omitted evidence while disclosing its absence from current context; reconstruct who made an interpretation and from which task/context; assess contributions without treating ancestry or similarity as agreement.
+
+Parent 300 is a counterexample to a universal parent/child ontology: parentage is source-native ancestry, but children 301/483 have weak or unresolved semantic continuity with its immediate response. Markdown headings/links cannot repair that ambiguity. The omitted tool-search fragment shows lineage can support recovery without making evidence available in the present context. OI-02 remains queued for another materially distinct terrain; test task-level guarantees, not common message/node/edge records. A shared runtime boundary remains premature.

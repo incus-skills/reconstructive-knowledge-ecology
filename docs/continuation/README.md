@@ -5,6 +5,7 @@ Continuation records preserve the current observer position, the evidence traver
 ## Latest continuation
 
 - [2026-12-22 — Operational affordances, substitutable contracts and pipeline trajectory](2026-12-22-operational-affordance-pipeline-and-contracts.md)
+- [2026-12-22 — Operational-affordance and contract analysis](../investigations/2026-12-22-operational-affordance-and-contract-analysis.md)
 - [2026-12-21 — DeepSeek import scope correction and projection resumption](2026-12-21-deepseek-import-scope-correction-and-projection-resumption.md)
 - [2026-12-21 — Comparative capability matrix and reconstruction lineage](2026-12-21-comparative-capability-matrix-and-reconstruction-lineage.md)
 - [2026-12-21 — Source terrains, reconstruction methods and intermediary architecture](2026-12-21-source-terrains-reconstruction-and-intermediary-architecture.md)
@@ -38,6 +39,7 @@ The register is deliberately adaptive. Entries may be continued, narrowed, split
 - [DSH-free runtime boundary and source-adapter separation](../investigations/2026-12-21-dsh-free-runtime-boundary-and-source-adapter-separation.md)
 - [Cross-source affordance comparison — DeepSeek v3 and Markdown](../investigations/2026-12-21-cross-source-affordance-comparison-deepseek-v3-and-markdown.md)
 - [Projection fidelity contract — provisional investigation](../investigations/2026-12-21-projection-fidelity-contract.md)
+- [Operational-affordance and contract analysis — Docker Meta-stack projection](../investigations/2026-12-22-operational-affordance-and-contract-analysis.md)
 - [Source terrains, reconstruction methods and intermediary architecture](../investigations/2026-12-21-source-terrains-reconstruction-and-intermediary-architecture.md)
 - [Comparative capability matrix and reconstruction lineage](../investigations/2026-12-21-comparative-capability-matrix-and-reconstruction-lineage.md)
 - [Prior LLM Wiki proposals as independent perturbations](../investigations/2026-12-16-prior-llmwiki-proposals-as-independent-perturbations.md)
