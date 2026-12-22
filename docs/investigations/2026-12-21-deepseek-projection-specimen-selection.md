@@ -2,6 +2,11 @@
 
 ## Status
 
+- Status: primary specimen remains available for operational-affordance and reconstructability assessment; source-relative validation of the selected 13 messages and 14 fragments was completed in the resumed session. The adapter's real-archive bundle test proves transient bundle creation; no retained bundle instance is a prerequisite.
+- Investigation: OI-01 projection specimen as an experimental terrain within the wider operational-affordance/contract investigation.
+- The purpose is not to produce a DeepSeek-to-Markdown converter. Markdown is one target perturbation used to expose target-specific constraints and target-independent operational requirements.
+
+
 - Status: corrected specimen selection; local projection draft and source-relative locator validation completed; existing portable-bundle byte inspection remains pending.
 - Investigation: OI-01 projection fidelity.
 - Source: retained DeepSeek v3 export `deepseek_data-2026-11-25.zip`.
