@@ -171,6 +171,20 @@ See [TCR-05 budgeted context exercise](docs/continuation/2026-12-22-tcr-05-budge
 - [x] Check Library for an available structurally distinct source candidate (PDF, DOC/DOCX, HTML, EPUB, and conversation JSON).
 - [x] Identify that the surfaced 200-message Directed Theory of Mind JSON uses the same DeepSeek-style session envelope and message/parent_id/fragments structure; retain it as another specimen in the same source terrain, not cross-terrain evidence.
 - [x] Record that no PDF, DOC, DOCX, HTML or EPUB candidate was available in the bounded Library listing.
-- [ ] Acquire or identify an actual materially different source terrain (e.g. scientific paper or a genuinely different provider export) before making OI-02 cross-terrain claims.
+- [x] Identify and structurally inspect an actual scientific-paper terrain: PLOS Biology 2024, DOI 10.1371/journal.pbio.3002520; retain PDF byte acquisition and claim/evidence reconstruction as open.
 
 See the OI-02 availability check in the [operational-affordance continuation](docs/continuation/2026-12-22-operational-affordance-pipeline-and-contracts.md#oi-02-source-terrain-availability-check--2026-12-22).
+
+
+## 2026-12-22 — OI-02 scientific-paper terrain first inspection
+
+- [x] Identify a materially distinct scientific-paper source outside the bounded Library corpus: Viswanathan, Stein and Nieder (2024), *PLOS Biology* 22(2), e3002520, DOI 10.1371/journal.pbio.3002520.
+- [x] Inspect the publisher-served 23-page PDF through the document-reading path; record section, figure/panel, methods, equation, supplementary-information, author-contribution and bibliography structures.
+- [x] Map a provisional claim/evidence route from competing hypotheses and task design through Results/Figs 1–7, Methods constraints and Discussion qualifications.
+- [x] Preserve the acquisition boundary: publisher PDF was inspected, but no local byte copy, SHA-256, original figure pixels or PDF object inventory was obtained.
+- [ ] Acquire and hash the exact PDF bytes through a supported route; inspect original figure panels and page-region coordinates.
+- [ ] Complete one claim-to-evidence reconstruction, preserving author-authored, mechanically cross-referenced and observer-inferred relations separately.
+- [ ] Retrieve and inspect the linked Figshare data/code and supporting-information files only where they materially bear on the selected claim.
+- [ ] Compare the resulting task-level affordances with the conversation and Markdown terrains; do not infer a common schema or runtime from field-name similarity.
+
+See [OI-02 scientific-paper terrain first inspection](docs/continuation/2026-12-22-oi-02-scientific-paper-terrain-first-inspection.md). This is a partial terrain-identification/structural-inspection pass, not cross-terrain conformance.
