@@ -61,7 +61,7 @@ For every status change, record date, evidence/finding, affected scope, successo
 ### OI-02 — Cross-terrain architecture and OE-owned DSH-free runtime
 
 - **Status:** Queued pending independent-observer OI-01 assessment and a further materially distinct source terrain. OI-01 findings refine comparison questions; no universal schema, canonical reconstruction or runtime is selected.
-- **Priority:** Resume after OI-01 yields a concrete projection and its loss/disclosure evidence.
+- **Priority:** Resume after the independent-observer pass of the existing OI-01 projection and inspection of a further materially distinct source terrain.
 - **Purpose:** Identify capabilities genuinely shared across heterogeneous source terrains, then derive the minimum OE₁ orchestration boundary without depending on or simply porting dsh-obsidian-second-brain.
 - **Scope:** Compare the two independent LLM Wiki Markdown perturbations; inspect an actual scientific paper and a ChatGPT export when available; distinguish provider-native serialization, transcript reconstruction, documentary argument/evidence reconstruction, analytical chunking, inquiry-context construction and target projection. Treat the DeepSeek adapter as source-specific. Do not inspect or amend the separate Tree Reconstruction Lab repository.
 - **Questions:** Which task-level guarantees recur across materially different terrains (revision-bound resolution, provenance, alternative/descendant navigation, context construction, disclosure, observer-position lineage)? Which remain terrain-specific? What counterexamples prevent shared semantics? What minimum orchestration connects affordances without imposing common message/node/edge fields, one graph or linear pipeline?

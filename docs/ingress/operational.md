@@ -55,5 +55,6 @@ Other unresolved matters include stable source/revision identity, custody and ed
 - [DeepSeek v3 adapter implementation and acceptance](../investigations/2026-12-21-deepseek-v3-adapter-implementation-and-acceptance.md)
 - [DSH-free runtime boundary and source-adapter separation](../investigations/2026-12-21-dsh-free-runtime-boundary-and-source-adapter-separation.md)
 - [Cross-source affordance comparison — DeepSeek v3 and Markdown](../investigations/2026-12-21-cross-source-affordance-comparison-deepseek-v3-and-markdown.md)
+- [Operational-affordance and contract analysis — Docker Meta-stack projection](../investigations/2026-12-22-operational-affordance-and-contract-analysis.md)
 - [Transformation/evidence-segmentation boundary](../investigations/2026-12-16-transformation-evidence-segmentation-boundary.md)
 - [Markdown evidence-segmentation pilot](../investigations/2026-12-16-markdown-evidence-segmentation-pilot.md)
