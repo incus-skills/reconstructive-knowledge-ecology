@@ -136,3 +136,16 @@ This is repository/source reconnaissance, not implementation conformance. No ada
 - [ ] Run TCR-06 only when two implementations can be tested against the same fixtures and acceptance oracles.
 
 The consumer exercise validates source-record locator selection and traversal behaviour, but it does not promote these into adapter methods or claim end-to-end integration. No adapter code or tests were changed or rerun.
+
+
+## 2026-12-22 — TCR-04 Files semantic-search exercise
+
+- [x] Exercise an actually available semantic-search capability against the exact original session JSON, seeded from message 483's Komodo stack-method task.
+- [x] Recover relevant snippets from the lateral 479–482 Git Repo/Clone Path trajectory and earlier Forgejo repository context (messages 474 and 447–448).
+- [x] Preserve source-native parentage separately from observer-assessed topical/task continuity.
+- [x] Record the capability boundary: search returns candidate snippets and source-file references, but does not itself provide typed relationship provenance, complete locator/completeness guarantees, claim-level support, or budgeted context assembly.
+- [ ] Establish a reproducible, revision-pinned TCR-04 acceptance test for locator completeness, relationship-origin preservation and retrieval provenance.
+- [ ] Exercise TCR-05 with controlled budgets, reproducible selection and explicit omission/sufficiency reporting.
+- [ ] Run TCR-06 only when two implementations can be tested against the same fixtures and acceptance oracles.
+
+See [TCR-04 Files semantic-search exercise](docs/continuation/2026-12-22-tcr-04-files-semantic-search-exercise.md). This is a partial candidate-capability result, not full TCR-04 conformance and not evidence of a repository-integrated retrieval component.
