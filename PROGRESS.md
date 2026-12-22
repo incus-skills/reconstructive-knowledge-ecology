@@ -164,3 +164,13 @@ See [TCR-04 Files semantic-search exercise](docs/continuation/2026-12-22-tcr-04-
 - [ ] Run TCR-06 only when two implementations can be tested against the same fixtures and acceptance oracles.
 
 See [TCR-05 budgeted context exercise](docs/continuation/2026-12-22-tcr-05-budgeted-context-exercise.md). This is a partial manual pass, not implementation conformance or proof of live infrastructure state.
+
+
+## 2026-12-22 — OI-02 second-terrain availability check
+
+- [x] Check Library for an available structurally distinct source candidate (PDF, DOC/DOCX, HTML, EPUB, and conversation JSON).
+- [x] Identify that the surfaced 200-message Directed Theory of Mind JSON uses the same DeepSeek-style session envelope and message/parent_id/fragments structure; retain it as another specimen in the same source terrain, not cross-terrain evidence.
+- [x] Record that no PDF, DOC, DOCX, HTML or EPUB candidate was available in the bounded Library listing.
+- [ ] Acquire or identify an actual materially different source terrain (e.g. scientific paper or a genuinely different provider export) before making OI-02 cross-terrain claims.
+
+See the OI-02 availability check in the [operational-affordance continuation](docs/continuation/2026-12-22-operational-affordance-pipeline-and-contracts.md#oi-02-source-terrain-availability-check--2026-12-22).
