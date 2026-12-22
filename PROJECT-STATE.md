@@ -37,6 +37,18 @@ Candidate sources and processed structures are assessed against the existing top
 
 These are current architectural positions and investigation requirements, not an adopted graph ontology, schema, storage design or component decomposition.
 
+## Operational-affordance architecture and current trajectory
+
+The architecture is a non-linear network of cooperating component affordances, not a prescribed linear pipeline. One source may support multiple reconstructions; reconstructions may support multiple selections and inquiry contexts; selections may feed multiple projection specifications and target implementations; observations from a substrate may initiate further reconstruction. The decomposition identifies responsibilities and candidate contract boundaries, not fixed physical modules or a canonical processing sequence.
+
+The substrate is not synonymous with its representation. Markdown, Obsidian, graphs, LLM Wiki and other targets are possible representations or implementations. The substrate of interest is the operational capability arising from cooperating components: what can be preserved, related, navigated, retrieved, reconstructed, challenged, extended and used to continue inquiry.
+
+Component contracts must describe operational affordances, not merely data interchange. Candidate contract dimensions include structural capabilities; retrieval, backward/forward/lateral traversal and context construction; source/reconstruction/observer-position lineage; uncertainty, incompleteness and competing interpretations; candidate-observation assessment and integration; parameters, guarantees, limitations and declared losses. Configuration changes behaviour within a contract; substitution changes implementation while retaining the contract; extension or contract revision is needed for genuinely new capabilities.
+
+Retrieval supplies entry points. Reconstructability is the ability to recover task-relevant context, relationships, provenance, uncertainty, observer position and cognitive trajectory from those entry points. Context-window capacity constrains a task-relative reconstruction, not the accumulated ecology. New material is assessed against the existing topology and may be integrated wholly, partially, provisionally or withheld at contribution level.
+
+The DeepSeek v3 adapter is completed source-specific evidence, not the pipeline or a universal ontology. The Docker Meta-stack/Markdown work is an experimental terrain for discovering and testing operational requirements; Markdown is one target perturbation, not the architectural objective. The immediate next work is recorded in [the 2026-12-22 operational-affordance continuation](docs/continuation/2026-12-22-operational-affordance-pipeline-and-contracts.md). Do not reopen adapter implementation or search for a retained temporary test bundle.
+
 ## Source terrains and reconstruction boundaries
 
 The current working architecture distinguishes heterogeneous source terrains, source-specific preservation/adaptation, terrain-specific reconstruction methods, shared investigative capabilities, inquiry/context construction and target projections. [The source-terrain and intermediary-architecture investigation](docs/investigations/2026-12-21-source-terrains-reconstruction-and-intermediary-architecture.md) relates the existing [Session Thread Mining](https://github.com/incus-skills/skills-development/tree/master/session-thread-mining) and [Cross-Terrain Structural Chunking](https://github.com/incus-skills/skills-development/tree/master/cross-terrain-structural-chunking) skills to provider-native exports and the OE-owned runtime boundary.
@@ -106,6 +118,6 @@ Before specifying general source mutation permissions or implementing a source r
 ## Continuation
 
 - Continuation ingress: [docs/continuation/README.md](docs/continuation/README.md)
-- Latest trace: [2026-12-21 DeepSeek import scope correction and projection resumption](docs/continuation/2026-12-21-deepseek-import-scope-correction-and-projection-resumption.md)
+- Latest trace: [2026-12-22 operational affordances, substitutable contracts and pipeline trajectory](docs/continuation/2026-12-22-operational-affordance-pipeline-and-contracts.md)
 - Live register: [outstanding investigations and adaptive priorities](docs/investigations/2026-12-17-outstanding-investigations.md)
-- Next bounded action: continue projection-fidelity checks against the hash-verified source archive and committed importer contract. The real-archive bundle test creates and verifies output in `TemporaryDirectory`, so it is transient; no retained bundle instance is evidenced. Do not manufacture historical evidence by rerunning the importer. Bind the projection sidecar to source/member identities and continue deterministic regeneration and target-side idempotence/recovery checks. Assess reconstructive usefulness separately; resume cross-terrain comparison only after this bounded DeepSeek projection pilot.
+- Next bounded action: continue from the existing Docker Meta-stack projection/lineage specimen. Assess concrete retrieval and reconstruction tasks, backward/forward/lateral traversal, observer-position recovery, branch/alternative navigation, uncertainty and disclosure, and candidate-addition assessment. Separate target-independent operational requirements from Markdown-specific affordances and limitations. Do not restart adapter or repository archaeology, search for a retained bundle, or require a general renderer before the experiment can proceed.
