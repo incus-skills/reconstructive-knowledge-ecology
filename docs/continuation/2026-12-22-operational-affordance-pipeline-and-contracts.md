@@ -1,0 +1,118 @@
+# Continuation — operational affordances, substitutable contracts and pipeline trajectory
+
+## Observer position
+
+The current objective is to discover and implement a pipeline of independently substitutable components that can produce and maintain alternative informational substrates while preserving the ability to trace, validate, reconstruct and continue inquiry.
+
+The pipeline is not assumed to be a linear chain. It is a network of cooperating components and affordances: one source may support multiple reconstructions; a reconstruction may support multiple selections; a selection may feed multiple projection specifications and target implementations; observations from a substrate may initiate further reconstruction. Components may branch, recombine and participate in feedback.
+
+The component decomposition identifies responsibilities and candidate contract boundaries. It does not yet prescribe physical modules, services, persisted artefacts, a universal graph, canonical intermediary representation or target substrate.
+
+## Repository ingress
+
+- Repository: `incus-skills/reconstructive-knowledge-ecology`
+- Branch: `investigation/candidate-affordance-reconnaissance`
+- HEAD before this continuation: `c2d866b90dee64729afda68f549b783e153abee9`
+- This continuation updates the project state, progress, adaptive register and continuation index.
+- No adapter code, source archive, external skills repository or unrelated project repository is changed.
+
+## Architectural position now made explicit
+
+### 1. Substrate and representation
+
+A substrate is not synonymous with its representation. Markdown, Obsidian, a graph, an LLM Wiki, a database or another target may be a representation or implementation. The substrate of interest is the operational capability arising from the affordances of cooperating components and their relationships: what can be preserved, related, navigated, retrieved, reconstructed, challenged, extended and used to continue inquiry.
+
+The informational OE (OE₂) is not reducible to a particular graph or document layout. Its topology may have multiple representations and reconstructions. The OE₁ design ecology is expressed through the interfaces, relationships and contracts that make those affordances available.
+
+### 2. Reconstructability and retrieval
+
+Retrieval supplies one or more useful entry points; it does not itself deliver a sufficient context. Reconstructability is the ability to recover task-relevant context, relationships, provenance, uncertainty, observer position and cognitive trajectory from those entry points.
+
+Context construction may require backward, forward and lateral traversal. These are operational requirements, not a commitment to graph edges or a particular traversal algorithm. The context window is a budget for a task-relative reconstruction, not a limit on the accumulated ecology. Sufficiency must be assessed against the task's required RSR, with omissions, inaccessible paths and unresolved gaps disclosed.
+
+### 3. Contracts describe operational affordances
+
+Data interchange compatibility is insufficient for component substitution. A contract must describe what another component can rely upon and what operations it can perform. Candidate dimensions include:
+
+- accepted inputs, produced outputs and their semantics;
+- structural capabilities and supported relationship types;
+- retrieval, traversal and context-construction operations;
+- preservation of source, reconstruction and observer-position lineage;
+- uncertainty, incompleteness, contradiction and competing reconstructions;
+- candidate-observation assessment and integration affordances;
+- configuration parameters, invariants and guarantees;
+- limitations, declared losses, provenance and conformance evidence.
+
+Configuration changes behaviour within a contract. Substitution changes implementation while retaining the contract. Extension or contract revision is required when a genuinely new capability cannot be expressed by the existing contract. Parameters must not conceal incompatibility or silently erase distinctions.
+
+### 4. Candidate additions and topology
+
+New material is not simply appended. It is assessed against the existing information topology for correspondence, novelty, independent convergence, contradiction, divergence, structural contribution and reconstructive value. Integration may be whole, partial, provisional or withheld, at contribution level where appropriate. The source and its provenance remain addressable regardless of integration disposition. The existing topology is an evaluative reference, not an unquestionable authority.
+
+### 5. Non-linear component ecology
+
+A source may have multiple independently addressable reconstructions. A reconstruction may support multiple selections and inquiry contexts. A projection may be implemented for multiple targets. New observations from any of these may feed back into reconstruction or candidate assessment. Source, reconstruction, observer interpretation, inquiry-context and projection histories remain distinct and traceable. No single reconstruction or target is assumed canonical.
+
+## Relationship to existing work
+
+- **DeepSeek v3 adapter:** completed source-specific preservation, structural reconstruction and portable-bundle implementation, with 28 reported passing tests. It is an experimental source adapter, not the pipeline, a universal graph or a runtime. The historical bundle test uses a temporary directory; locating a retained test output is not a project prerequisite.
+- **OI-01 Docker Meta-stack specimen:** remains a useful experimental terrain for exposing source, reconstruction, lineage and projection requirements. Its 858-message branching structure (662 active-path messages, 196 connected alternatives, three multi-child parents) is evidence about this specimen, not a universal ontology.
+- **Markdown projection:** one target perturbation, not the architectural objective. Its value is to expose representational constraints, losses, navigation affordances and reconstructive strengths/weaknesses.
+- **Session Thread Mining:** conversation-specific method and observer practices.
+- **Cross-Terrain Structural Chunking (CTSC):** reusable investigative capability, not an intermediary format, universal parser or ontology. Reuse requires renewed observation in each terrain.
+- **OI-02 cross-terrain work:** remains necessary to distinguish genuinely shared affordances from terrain-specific semantics and counterexamples.
+- **OI-03 retrieval/context construction and OI-04 candidate integration:** remain substantive architecture investigations. They should inform the contract investigation rather than be treated as disconnected backlog items.
+- **DSH-free runtime:** remains a later OE₁ orchestration question. Its boundary must be derived from recurring operational capabilities and counterexamples, not assumed in advance.
+
+## Immediate continuation
+
+Resume from the existing Docker Meta-stack projection specimen and its lineage/disclosure material as an experimental perturbation. Do not restart repository archaeology, adapter inspection, bundle discovery or architecture exposition.
+
+The next useful operation is to assess the specimen in terms of operational affordances:
+
+1. What can an observer actually do from a retrieved item or branch point?
+2. What backward, forward and lateral context can be reconstructed, and what lineage/uncertainty accompanies it?
+3. Can alternative branches and competing interpretations be navigated without treating one as canonical?
+4. What does the Markdown target enable, constrain, transform or make difficult?
+5. Which of those requirements belong to a target-independent contract, and which are Markdown-specific?
+6. What happens when a new observation is related to existing material: what assessment and integration operations are needed?
+
+Use concrete specimen interactions and counterexamples. Record candidate contract clauses only when grounded in observed requirements. Do not turn the provisional decomposition into a fixed component sequence or define a universal schema. Do not build a general renderer merely to continue the pilot. Do not treat a successful file export as proof of reconstructability.
+
+The next session should produce an evidence-grounded update to the operational capability/contract analysis and the adaptive investigations register. It should leave unresolved choices visible.
+
+## Explicit non-goals for the next session
+
+- No further DeepSeek adapter investigation unless a concrete uncovered requirement appears.
+- No search for a historical portable-bundle directory or test output.
+- No adapter modification or test rerun merely to satisfy projection work.
+- No Tree Reconstruction Lab topical investigation or separate-repository work.
+- No premature selection of Markdown, Obsidian, graph storage, LLM Wiki, DSH or another target as canonical.
+- No implementation of a universal intermediary schema or runtime before recurring capabilities and counterexamples are established.
+
+## Handoff prompt
+
+You are continuing the Reconstructive Knowledge Ecology project in `incus-skills/reconstructive-knowledge-ecology`, branch `investigation/candidate-affordance-reconnaissance`.
+
+First perform normal project ingress: read `AGENTS.md`, this continuation, `PROJECT-STATE.md`, `PROGRESS.md`, the adaptive outstanding-investigations register and the referenced OI-01/OI-02/OI-03/OI-04 records. Verify the actual branch and HEAD. Do not assume the HEAD recorded in this handoff remains current.
+
+The architectural objective is to discover and implement a non-linear network of independently substitutable components, connected by parameterized contracts, whose operational affordances can produce and maintain alternative informational substrates while preserving reconstructability and continued inquiry. The substrate is not a particular representation. Markdown is one experimental target, not the destination architecture.
+
+Keep distinct:
+- source preservation;
+- terrain-specific and potentially plural reconstruction;
+- observer interpretation and observer-position lineage;
+- analytical selection;
+- inquiry/context construction;
+- target projection/materialisation;
+- validation and evaluation.
+
+Contracts must describe operational affordances, not just data interchange: structural capabilities, retrieval and traversal, context construction, provenance and observer-position lineage, uncertainty/incompleteness, candidate-observation assessment, integration, parameters, guarantees, limitations and declared losses. Configuration, substitution and extension are different operations.
+
+The DeepSeek v3 adapter is completed evidence. Do not reopen its implementation or search for a historical portable bundle. The temporary-directory test explains why its generated bundle instance is not retained. The Docker Meta-stack specimen remains useful as an experimental terrain, not as a reason to make Markdown or DeepSeek canonical.
+
+Continue substantively from the existing projection and lineage specimen. Assess what operational actions and reconstructions it affords, where it fails or constrains them, and which requirements are target-independent versus Markdown-specific. Use concrete examples, counterexamples and observer tasks. Relate findings to OI-02 cross-terrain comparison, OI-03 retrieval/context construction and OI-04 candidate integration without prematurely collapsing them into a single schema or linear pipeline.
+
+Update the investigation records and continuation trace as findings warrant. Keep the outstanding-investigations register adaptive: narrow, merge, supersede or close questions when evidence answers them; do not accumulate a rigid backlog. Do not perform repository archaeology beyond what is needed for ingress and the next concrete operation. Do not modify unrelated repositories or source specimens.
+
+The immediate deliverable is an evidence-grounded operational-affordance and contract analysis that advances the project, not another architecture proposal or a Markdown converter.
