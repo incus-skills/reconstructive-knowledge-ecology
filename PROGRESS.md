@@ -106,3 +106,18 @@ No adapter code/tests were changed or rerun. No unrelated repository or source s
 - [ ] Run TCR-06 only when a second implementation is available for matched task-level substitution assessment.
 
 The suite is a specification with manually grounded cases, not an executable harness or an implementation conformance claim. No common schema, API, runtime or component decomposition was selected. OI-02 still requires another materially distinct source terrain.
+
+
+## 2026-12-22 — candidate implementation affordance reconnaissance
+
+- [x] Inspect the verified branch tree and identify executable implementation candidates without treating documentary candidates or projection artifacts as installed components.
+- [x] Map the DeepSeek v3 adapter's actual operations and guarantees against TCR-01–TCR-06.
+- [x] Record that exact member retrieval and structural graph ingredients exist, but fragment-level resolution and explicit traversal operations are not first-class adapter operations.
+- [x] Record that claim/evidence assessment, lateral task-context retrieval and budgeted context construction have no executable candidate in this repository.
+- [x] Preserve Obsidian, LLM Wiki, Hermes and Holographic as documentary/source-inspected candidates only; no integration or provider selection is evidenced.
+- [ ] Exercise a consumer-level exact message/fragment resolution and traversal over the existing adapter outputs, without changing or rerunning the completed adapter.
+- [ ] Select and inspect an actually available independent candidate for one missing task (TCR-04 or TCR-05); if none is available, retain the capability gap rather than inventing an interface.
+- [ ] Exercise TCR-05 with controlled budgets and explicit omission/provenance reporting when an operational candidate is available.
+- [ ] Run TCR-06 only when two implementations can be tested against the same task fixtures and acceptance oracles.
+
+This is repository/source reconnaissance, not implementation conformance. No adapter code or tests were changed or rerun; no provider was installed; no runtime, universal schema, API or component decomposition was selected.
