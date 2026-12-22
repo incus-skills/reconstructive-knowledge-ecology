@@ -335,3 +335,133 @@ The next substantive experiment should test the retrieval/traversal operations a
 - Can the constructed context disclose retrieval paths, omissions, provenance and unresolved relationships under a stated task/context budget?
 
 Keep OI-01 focused on projection and lineage fidelity; OI-02 on whether operational guarantees generalise across materially different terrains; OI-03 on task-relative context construction/reconstructability; and OI-04 on candidate assessment and contribution-level integration. OI-03/OI-04 can inform OI-01; OI-02 is not a gate. Do not reopen the completed DeepSeek adapter, recreate the specimen, modify the source artifacts or investigate unrelated repositories.
+
+
+---
+
+# Retrieval, lateral-context and descendant-traversal experiment — 2026-12-22
+
+## Source and method
+
+This experiment used the original Library session JSON, not a recreated specimen or an adapter rerun.
+
+- Source member: `chat_sessions/fd900b12-c0ae-4bd4-9155-cdc3fb1faa08.json`
+- Retrieved size: 3,045,152 bytes
+- SHA-256 recomputed from the materialized bytes: `94b453b2c754c204ad3cb634939dac161d18c3af04451d67af6fe71dff96fc09`
+- Message count: 858
+- Active path recomputed by following `parent_id` from current message 858: 662 messages, matching the sidecar total.
+
+The operations were performed as source retrieval and traversal, followed by task-relative assessment. They were not tests of a newly implemented API or runtime.
+
+## 1. Fragment retrieval and claim-level assessment: message 300 / fragment 0
+
+The source locator `messages[299].fragments[0]` resolves to a `TOOL_SEARCH` fragment containing four queries and 12 results. Canonical JSON serialization (sorted keys, compact separators, UTF-8) produces SHA-256:
+
+`15a391a2bd91d474b466af34c1c7ab7fbe4686974d9083be159416f1e2664ea4`
+
+This matches the digest recorded for message 300, fragment 0 in `lineage.json`. The source payload is therefore recovered and its integrity checked against the projection's recorded digest.
+
+The payload supports an approximate package-size statement: Debian results include 217.6 kB for one architecture and 212.7 kByte for another. These are package/version/architecture-specific results; they do not establish the exact package build installed on the user's host. The payload also contains general material about slow mirrors and APT fetch performance.
+
+It does not support the response's high-confidence diagnosis that the host's delay was "almost certainly" caused by APT source configuration or network connection. No host diagnostics, APT logs, timing breakdown, lock state, DNS result or mirror measurement is present. It does not establish that fetching, rather than another installation stage, caused the delay.
+
+The remaining response claims have weaker or absent support in this payload:
+
+| Response claim or recommendation | What the retrieved payload establishes |
+|---|---|
+| Approximate package size of about 217 KB | Broadly supported by Debian package results, but not tied to the host's architecture/version |
+| Slow or unreliable mirrors can cause delays | General possibility supported; no evidence about this host's configured mirror |
+| APT source/network was almost certainly the cause | Not established; confidence exceeds the evidence |
+| Changing to a geographically closer mirror is the most reliable fix | General mirror advice appears, but no host location, current mirror or comparative measurement is available |
+| Tsinghua mirror as an example | Appears in a search result, but is not evidence of suitability for this host |
+| APT is single-threaded | Not established by the returned results |
+| Nala will significantly speed up this installation | The results include generic parallel-fetch advice, but do not substantiate this specific tool, host or outcome |
+| A proxy may be needed behind a corporate/university firewall | No relevant host evidence or clear supporting result is preserved in this payload |
+| The first two steps should resolve the issue | Not warranted by the evidence; no diagnostic test or outcome is recorded |
+
+The search fragment preserves queries and result objects, but no explicit result-to-claim links. The table is therefore a subsequent observer assessment, not a source-native attribution. Retrieval closes the missing-content gap; it does not close the evidential-support gap. The cause of the ten-minute installation delay remains unresolved.
+
+## 2. Lateral task-context retrieval: message 483
+
+Source-native facts remain:
+
+- Message 483 is at source-array index 482 and has `parent_id: 300`.
+- Message 300 is the source-native parent. This relationship is preserved.
+- Messages 479 → 480 → 481 → 482 form a separate source-native chain.
+- Messages 473–482 are off the active path; messages 483 and 484 are on it.
+- Message 483 is not a child of 482.
+
+The separate chain is nevertheless highly relevant to the task expressed at 483:
+
+- Message 474 says the infrastructure stacks are under version control and gives the Forgejo repository URL `https://git.ring-zero.co.uk/infra/forgejo`.
+- Message 479 asks about adding the running stack to Komodo.
+- Message 480 discusses registering a Git repository without taking down the running containers.
+- Message 481 asks about the Clone Path field.
+- Message 482 answers in the context of a Git Repo stack and explains the default clone location.
+- Message 483 then asks whether the "Files on Server" stack method is being used.
+
+Message 484's own `TOOL_SEARCH` fragment contains 12 results. One result from the third-party Komodo Import documentation distinguishes Files On Server folders without a `.git` directory from Git Repo folders containing `.git` (or a parent containing it); another result is a Komodo Git-integration discussion describing repository cloning. These results are not a substitute for authoritative, version-matched Komodo documentation, but they make the distinction visible in the evidence available to the responding model.
+
+The response in 484 declares Files on Server to be correct because the compose files exist on the server. It does not reconcile that recommendation with the immediately preceding Git Repo workflow or the already-created `infra/forgejo` remote repository. Its reasoning is therefore insufficient and potentially contradictory. The prior context strongly indicates Git Repo if the remote Forgejo repository is intended to remain the deployment source of truth. Files on Server remains a different possible choice if the local server directory is deliberately authoritative; mere local file presence does not decide between them. Whether the local directory itself contains a `.git` working tree is not established by the visible directory listing, which did not show hidden entries.
+
+This is a stronger lateral-context case than topical similarity alone. The relevant antecedent is an off-active-path task trajectory that materially changes how the active-path response should be assessed. The relation is observer-assessed task continuity, not source-native parentage. Do not rewrite `483.parent_id` or infer a provider-native edge from 482 to 483.
+
+## 3. Descendant retrieval across active and off-path alternatives
+
+A parent-to-children index was reconstructed from the source's `parent_id` values. Descendant traversal was then performed from both active and off-path branch children. The counts below are descendants excluding the branch child itself; nested branch descendants are included.
+
+| Branch parent | Child | Active-path membership | Descendant count | Observed trajectory |
+|---:|---:|---:|---:|---|
+| 144 | 145 | Off-path | 3 | 146 responds; 147 identifies an empty-health-status bug in the proposed deployment script; 148 gives implementation refinements |
+| 144 | 157 | Active | 701 | Continues through 158–160 and the later active trajectory |
+| 164 | 165 | Off-path | 1 | Immediate response 166 |
+| 164 | 167 | Active | 691 | Continues through 168 and the later active trajectory |
+| 300 | 301 | Off-path | 181 | 302 responds to the reported monitoring/authentication outcome; 303 continues into CrowdSec/Traefik work |
+| 300 | 483 | Active | 375 | 484 responds to the Komodo stack-method question; 485–488 continue through Run Directory and compose-file detection |
+
+These counts establish that descendant traversal can recover more than the direct children and that off-path branches can contain continuing work. The 145 branch is particularly instructive: its descendants contain a concrete implementation defect and proposed correction, not merely an alternative formulation. The 301 branch also continues beyond its initial status report.
+
+The counts are traversal results, not quality scores. The active subtrees are much larger partly because they contain later nested branch points and most of the remaining session. A larger subtree does not make its content more correct, more valuable or more authoritative. Nor does an off-path designation make a contribution disposable.
+
+## 4. Task-relative context construction and budget disclosure
+
+For the task "decide whether to register the existing Forgejo stack in Komodo as Files on Server or Git Repo", a bounded source context was assembled from messages:
+
+`474, 479, 480, 481, 482, 483, 484`
+
+The uncompressed selected text is approximately 3,070 whitespace-delimited words (22,488 characters; 23,016 UTF-8 bytes). The context preserves:
+
+- the already-created remote repository and Git-oriented deployment plan;
+- the running-stack registration question;
+- the Clone Path field and its Git Repo context;
+- the new Files on Server question;
+- the response and the search payload that should have informed it.
+
+The source-native parent locator for 483 (message 300) is retained as lineage, but the content of message 300 is omitted from this task context because its APT-installation discussion does not help decide the Forgejo stack source mode. Messages 475–478, concerning Forgejo access tokens and webhook credentials, are also omitted from this particular decision context; they can be retrieved if the task expands to private-repository authentication. The separate 473–482 chain is explicitly identified as off-active-path rather than silently promoted into the active ancestry.
+
+This is a task-relative selection, not a claim that 3,070 words is an optimal or universal budget. A smaller context could be constructed by extracting only the decisive statements and retaining locators to the full messages. Such compression would need to preserve the conflicting recommendations, their evidence and their relationship origins.
+
+## 5. Operational acceptance results
+
+| Acceptance question | Result |
+|---|---|
+| Can the observer retrieve 300/0 from its source locator and verify its digest? | Yes; source payload recovered and digest matched |
+| Can the observer assess individual response claims against the retrieved results? | Partly; broad support and unsupported claims can be distinguished, but source-native result-to-claim attribution is absent |
+| Can the observer move from 483 to the 479–482 task antecedent without changing source parentage? | Yes; lateral task continuity is recoverable while 483 → 300 remains the native parent relation |
+| Can the observer recover descendants of active and off-path alternatives? | Yes; traversal exposes the 145 and 301 off-path continuations as well as active subtrees |
+| Can the constructed context disclose its selection and omissions? | Yes for this bounded task; selection, parent locator, off-path status and omitted material are stated |
+
+The operations feed one another rather than forming a fixed sequence: retrieval of 483 exposes a task-context mismatch; that mismatch prompts lateral retrieval of 473–482; the resulting evidence changes the assessment of 484; descendant traversal then exposes further consequences on both branches. Source retrieval, reconstruction, context selection and assessment are mutually informing operations.
+
+## Boundary and next movement
+
+This is a manual source-level experiment. No adapter tests were rerun, no adapter implementation or source artifact was changed, and no new architecture document or outstanding-investigations register entry was created. The continuation trace is the only intended repository artifact for this experiment.
+
+The results sharpen the next work:
+
+- OI-01: test locator resolution, fragment integrity, source-native traversal and projection lineage as separate guarantees.
+- OI-03: test task-relative context selection, lateral retrieval, context budgets and explicit omission disclosure.
+- OI-04: assess contributions and responses against retrieved evidence while keeping unsupported, contradictory and unresolved claims distinct.
+- OI-02 remains dependent on a materially different source terrain; this DeepSeek specimen alone cannot establish cross-terrain generality.
+
+Do not turn the manually observed operations into a universal schema or fixed pipeline. A future implementation should be assessed against these concrete cases, including the failure to reconcile 484 with its off-path antecedent context.
