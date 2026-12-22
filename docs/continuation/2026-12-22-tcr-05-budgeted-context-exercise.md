@@ -145,3 +145,17 @@ This does not close the TCR-05 implementation gap. It closes a narrower evidenti
 3. Keep post-484 trajectory retrieval as a separate retrospective context, not a silent expansion of the decision-time snapshot.
 4. OI-02 still requires a materially different source terrain. No cross-terrain guarantee is inferred from this single DeepSeek session.
 5. Do not modify the completed DeepSeek adapter or the original source specimen.
+
+
+## Deterministic repeat check — 2026-12-22
+
+The selection procedure was executed twice from the same materialized source bytes, with the same atomic groups, word-count function and budget order. The two generated manifests and assembled context hashes were identical.
+
+| Budget | Context SHA-256 | Selection-manifest SHA-256 |
+|---:|---|---|
+| 100 | 4c3e909354e38573d8df1c89fd0e5ff561585febc144d0c201ba28b14db0d5af | 92f8d607bce4de54934d2952d77dd712029b40ee1e9fcfd4b2b99f3e29d4b99d |
+| 1,200 | e101d15bbb2f0a64815dbaa35036866369f1b458eaaf5be0be062d78011aff0a | cc442720f0ebd57b8fa9901d36579e78b28de4651a523fa4a939cddc30a842f8 |
+| 1,400 | a6785c91437108bb64ba40f6f18d701e87965bc22e93866a091aa669c7ba793a | 6492df0f3d0986af59c3fb522d2f25726f6d1a3e78d7ebfc8d72bb3550c71964 |
+| 2,300 | c793e81057ea9f2716b84b8a7ac871b701301de224d434b1966f69ffe33febb1 | 48c99b6528a955ec04c678e5e129368e9cbcf5361f8cf06e7498deb5fe568697 |
+
+This establishes deterministic repeatability for this consumer-side procedure and source revision. It is not an independent implementation comparison, a repository-integrated component test, or proof that the selection policy is semantically correct for other tasks.
