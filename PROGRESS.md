@@ -96,3 +96,13 @@ The current architectural position and adaptive priorities are recorded in [PROJ
 - [ ] Assess task-relative sufficiency and omission disclosure under a declared context budget.
 
 No adapter code/tests were changed or rerun. No unrelated repository or source specimen was modified.
+
+
+## 2026-12-22 — task-level conformance cases
+
+- [x] Specify a bounded, implementation-neutral conformance suite for exact evidence retrieval/integrity, claim-level evidence assessment, source-native branch/descendant traversal, lateral task-context retrieval, budgeted context/omission disclosure, and configuration/substitution guarantees. See the [task-level conformance suite](docs/continuation/2026-12-22-operational-affordance-pipeline-and-contracts.md#task-level-conformance-suite--retrieval-reconstruction-and-evidence--2026-12-22).
+- [ ] Exercise TCR-01–TCR-05 through a candidate implementation while preserving the manual source-level results as separate evidence.
+- [ ] Run TCR-05 with controlled constrained/expanded context budgets and verify reproducible selection plus explicit omission disclosure.
+- [ ] Run TCR-06 only when a second implementation is available for matched task-level substitution assessment.
+
+The suite is a specification with manually grounded cases, not an executable harness or an implementation conformance claim. No common schema, API, runtime or component decomposition was selected. OI-02 still requires another materially distinct source terrain.
