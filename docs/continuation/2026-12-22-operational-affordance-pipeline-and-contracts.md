@@ -740,3 +740,8 @@ The four declared word budgets produced:
 | 2,300 | 2,231 | Sufficient for conversation-level assessment of response 484; not proof of live host/Komodo state |
 
 This is a **partial manual TCR-05 pass**, not implementation conformance. It demonstrates reproducible selection and explicit omissions for this bounded task. It does not establish an integrated context-construction component, exact model-token budgeting, or cross-terrain generality. Search top_k is recorded separately as a retrieval parameter, not misrepresented as a context budget.
+
+
+### Deterministic repeat check
+
+The consumer-side selection procedure was run twice against the same pinned source bytes and parameters. Both runs produced identical context and selection-manifest hashes at all four budgets. The hashes and their limitation are recorded in the [TCR-05 exercise](2026-12-22-tcr-05-budgeted-context-exercise.md#deterministic-repeat-check--2026-12-22). This establishes repeatability of this one procedure, not independent implementation conformance or semantic validity of the policy across tasks.
