@@ -183,8 +183,24 @@ See the OI-02 availability check in the [operational-affordance continuation](do
 - [x] Map a provisional claim/evidence route from competing hypotheses and task design through Results/Figs 1–7, Methods constraints and Discussion qualifications.
 - [x] Preserve the acquisition boundary: publisher PDF was inspected, but no local byte copy, SHA-256, original figure pixels or PDF object inventory was obtained.
 - [ ] Acquire and hash the exact PDF bytes through a supported route; inspect original figure panels and page-region coordinates.
-- [ ] Complete one claim-to-evidence reconstruction, preserving author-authored, mechanically cross-referenced and observer-inferred relations separately.
+- [x] Complete a bounded first claim-to-evidence reconstruction, preserving author-authored, mechanically cross-referenced and observer-inferred relations separately; retain raw-data and independent-figure inspection as open.
 - [ ] Retrieve and inspect the linked Figshare data/code and supporting-information files only where they materially bear on the selected claim.
 - [ ] Compare the resulting task-level affordances with the conversation and Markdown terrains; do not infer a common schema or runtime from field-name similarity.
 
 See [OI-02 scientific-paper terrain first inspection](docs/continuation/2026-12-22-oi-02-scientific-paper-terrain-first-inspection.md). This is a partial terrain-identification/structural-inspection pass, not cross-terrain conformance.
+
+
+## 2026-12-22 — OI-02 central claim/evidence reconstruction
+
+- [x] Trace the central abstract-decision claim through the Introduction's competing hypotheses, task design and response-rule orthogonalisation, Results/Figs 1–7, Methods and Discussion.
+- [x] Distinguish task-level decision/action separation from the authors' stronger interpretation of abstract decision coding.
+- [x] Record the 537-neuron and 368-neuron pseudo-population analyses, their trial-selection rules, training/test splits, permutations and PCA construction.
+- [x] Bound the leave-one-numerosity-out result to the tested values 1, 3 and 9; do not inflate it into arbitrary numerical generalisation.
+- [x] Preserve the authors' explicit statement that a stable subspace was not investigated and the recurrent mechanism remains unresolved.
+- [x] Record pseudo-population construction as a limitation on inference about simultaneous population activity.
+- [ ] Acquire and inspect the Figshare data/code and S1–S3 supporting files; current DOI retrieval failed.
+- [ ] Inspect original high-resolution figure panels and, where feasible, independently reproduce/qualify Fig 3 and Fig 7 results.
+- [ ] Acquire a local source PDF and record byte-level identity; the attempted mirror download failed.
+- [ ] Conduct an independent second-observer reconstruction against the same source revision and acceptance questions.
+
+See [OI-02 scientific-paper terrain first inspection, sections 9–10](docs/continuation/2026-12-22-oi-02-scientific-paper-terrain-first-inspection.md). This is a source-grounded claim/evidence reconstruction from publisher PDF text, captions and extracted figure descriptions, not raw-data reanalysis or full independent figure inspection.
