@@ -102,7 +102,7 @@ No adapter code/tests were changed or rerun. No unrelated repository or source s
 
 - [x] Specify a bounded, implementation-neutral conformance suite for exact evidence retrieval/integrity, claim-level evidence assessment, source-native branch/descendant traversal, lateral task-context retrieval, budgeted context/omission disclosure, and configuration/substitution guarantees. See the [task-level conformance suite](docs/continuation/2026-12-22-operational-affordance-pipeline-and-contracts.md#task-level-conformance-suite--retrieval-reconstruction-and-evidence--2026-12-22).
 - [ ] Exercise TCR-01–TCR-05 through a candidate implementation while preserving the manual source-level results as separate evidence.
-- [ ] Run TCR-05 with controlled constrained/expanded context budgets and verify reproducible selection plus explicit omission disclosure.
+- [x] Complete a four-budget manual TCR-05 context-selection exercise with reproducible source/fragment manifest and explicit omission/sufficiency report; implementation conformance remains open.
 - [ ] Run TCR-06 only when a second implementation is available for matched task-level substitution assessment.
 
 The suite is a specification with manually grounded cases, not an executable harness or an implementation conformance claim. No common schema, API, runtime or component decomposition was selected. OI-02 still requires another materially distinct source terrain.
@@ -149,3 +149,18 @@ The consumer exercise validates source-record locator selection and traversal be
 - [ ] Run TCR-06 only when two implementations can be tested against the same fixtures and acceptance oracles.
 
 See [TCR-04 Files semantic-search exercise](docs/continuation/2026-12-22-tcr-04-files-semantic-search-exercise.md). This is a partial candidate-capability result, not full TCR-04 conformance and not evidence of a repository-integrated retrieval component.
+
+
+## 2026-12-22 — TCR-05 budgeted context and omission exercise
+
+- [x] Define a point-in-time task at message 483 with cutoff at response 484; prevent later search hits from leaking into the decision-time context.
+- [x] Apply a deterministic group-atomic selection policy to the exact source revision, preserving seed, off-active-path antecedent chain, prior source-authority context and response/evidence as separate groups.
+- [x] Run four constrained/expanded word budgets (100, 1,200, 1,400, 2,300) and record selected words, excluded groups and task-relative sufficiency.
+- [x] Verify source identity, source-array positions, parent locators and selected fragment digests; hash the bounded 474 excerpt separately from its source fragment.
+- [x] Disclose omitted 475–478, redundant 448, unselected 474 material, later 485–486/533–536, and unknown live host/Komodo state with retrieval routes or reasons.
+- [x] Distinguish Files search top_k retrieval volume from an assembled context budget.
+- [ ] Exercise an operational context-construction candidate against this selection/omission oracle; no repository-integrated candidate is evidenced.
+- [ ] Repeat the same task on a materially different source terrain for OI-02; no cross-terrain generality is inferred.
+- [ ] Run TCR-06 only when two implementations can be tested against the same fixtures and acceptance oracles.
+
+See [TCR-05 budgeted context exercise](docs/continuation/2026-12-22-tcr-05-budgeted-context-exercise.md). This is a partial manual pass, not implementation conformance or proof of live infrastructure state.
