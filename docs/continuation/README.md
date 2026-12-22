@@ -4,6 +4,7 @@ Continuation records preserve the current observer position, the evidence traver
 
 ## Latest continuation
 
+- [2026-12-22 — OI-02 scientific-paper terrain: first structural inspection](2026-12-22-oi-02-scientific-paper-terrain-first-inspection.md)
 - [2026-12-22 — Operational affordances, substitutable contracts and pipeline trajectory](2026-12-22-operational-affordance-pipeline-and-contracts.md)
 - [2026-12-22 — Operational-affordance and contract analysis](../investigations/2026-12-22-operational-affordance-and-contract-analysis.md)
 - [2026-12-21 — DeepSeek import scope correction and projection resumption](2026-12-21-deepseek-import-scope-correction-and-projection-resumption.md)
