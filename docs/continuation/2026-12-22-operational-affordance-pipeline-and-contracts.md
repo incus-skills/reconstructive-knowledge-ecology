@@ -612,3 +612,59 @@ A manual pass means the source case and expected distinction were demonstrated d
 The next operation should be implementation-neutral: use this suite to compare candidate operational affordances and identify which existing component/tool can execute each task, with what parameters and guarantees. Do not begin by selecting a common schema or assuming one component must perform every operation. If no existing candidate can execute a test, record the missing affordance and its boundary; do not fill the gap with an invented interface.
 
 TCR-01–05 can be used to inspect one candidate implementation against the existing specimen. TCR-06 remains open until a second implementation can be compared under the same task conditions. OI-02 remains separate: another source terrain is still required before claiming cross-terrain generality.
+
+
+## Candidate implementation reconnaissance — TCR-01 to TCR-05 — 2026-12-22
+
+### Scope and inspected revision
+
+Inspected the repository tree and candidate implementation/documentation at branch commit `49fc30a097818c2581317eff3a645512a576f17b`. This was source and documentation inspection only. No adapter code or tests were changed or rerun, no provider was installed, and no new source specimen was created.
+
+The repository tree contains one executable implementation package: `implementations/deepseek-v3-adapter/`. The Markdown projection and lineage sidecar used by the conformance cases are experimental artifacts, not an operational context-construction component. The candidate register names Obsidian, LLM Wiki, Hermes, a generic harness memory provider and a reconstruction foundation, but does not establish any of them as installed or integrated components.
+
+### Executable candidate: DeepSeek v3 source adapter
+
+The package README and implementation expose these independently callable operations:
+
+- `read_archive(path)`: validates and reads the supported v3 ZIP archive, retaining parsed source records and source identity. It does not reconstruct relationships.
+- `read_member_bytes(source, member_name)`: returns exact member bytes after rechecking archive size/digest and the member digest against the captured inventory.
+- `reconstruct_structure(source)`: derives source-order, parent/child, branch, active/off-path and fragment-inventory views without modifying source records.
+- `inspect_archive(path)`: composes source reading and structural reconstruction.
+- `import_bundle(path, destination)`: creates a portable bundle containing an exact source ZIP copy, manifest and separately derived structure index; refuses overwrite/conflict and supports same-source idempotence.
+
+The adapter's source identity is archive byte size and SHA-256, with member path, size, CRC and SHA-256 in the member inventory. Message IDs, parent IDs, source-array order and ordered fragments remain in parsed source records. The graph index is explicitly derived and separate. The bundle records adapter and bundle versions. The adapter is read-only with respect to the original source archive.
+
+The implementation's graph reconstruction validates a single root, parent references, cycles, root connectivity and a current-message pointer that resolves to a leaf. It preserves source-array child ordering and derives the active path by walking backward from the source current-message pointer. It does not infer semantic or lateral relationships.
+
+### Mapping against the conformance tasks
+
+| Task | Existing adapter affordance | Boundary / missing guarantee | Reconnaissance disposition |
+|---|---|---|---|
+| TCR-01 exact fragment retrieval | `read_member_bytes` retrieves and verifies exact source-member bytes; source member inventory records digests. Parsed session records retain fragment arrays. | No first-class operation resolves a message/fragment locator to a fragment payload and returns it with a task-level retrieval record. A caller must parse/select within the returned member. The adapter's byte/digest guarantees do not themselves establish that the requested fragment was selected. | Partial capability match; no TCR-01 implementation pass claimed. |
+| TCR-02 claim/evidence assessment | Source records and typed fragments remain available; unknown fragment types are retained and inventoried. | No claim inventory, evidence-to-claim attribution, support assessment, observer provenance or uncertainty classification. Correctly outside a source reader's demonstrated responsibilities. | Not implemented. Requires a separate assessment affordance; no candidate implementation in this repository. |
+| TCR-03 source-native branch/descendant traversal | `SessionGraph` exposes ordered `parent_by_id`, `children_by_parent`, roots, branch parents, active path and off-active-path IDs. | No traversal/query API for ancestor, descendant, sibling or bounded neighbourhood retrieval. Callers can inspect the maps, but must implement traversal and preserve its operation provenance themselves. Only source-native parentage is represented. | Structural ingredients present; operational traversal only partially exposed. |
+| TCR-04 lateral task-context retrieval | Source-native records and graph views provide seeds and ancestry/branch facts. | No lateral relation store, semantic/topic search, observer-assessed link, relation-origin model or cross-branch task retrieval. | Not implemented. |
+| TCR-05 budgeted context construction and omission disclosure | Source and structure can be read separately; original bytes and derived structure remain available in the bundle. | No task/RSR input, context budget, route-selection policy, context manifest, inclusion/exclusion reason, omitted/unavailable distinction, sufficiency result or reproducibility record. | Not implemented. |
+| TCR-06 substitution | Package is isolated and has a defined source-specific boundary. | No second implementation exercised against the same tasks and acceptance oracles. | Not testable; no substitution claim. |
+
+### Other candidates and documentary evidence
+
+- **Obsidian / filesystem:** documented local file and vault affordances, including read/write and visibility boundaries. No installed vault or OE integration is evidenced here. File access does not supply stable source revision identity, task-relative traversal or context construction by itself.
+- **LLM Wiki:** prior source inspection documents raw-file ingestion and derived summary pages, with basename/path and source-list limitations. No current implementation in this repository and no TCR-01–05 conformance run.
+- **Hermes:** the inspected host contract supplies a provider lifecycle and context injection/persistence extension point. It is a host contract, not an OE reconstructive runtime or source-evidence interface.
+- **Holographic memory provider:** prior source inspection documents `prefetch`, `sync_turn`, scoped/versioned fact storage and provider-local provenance. It was inspected as a sample only, not installed or integrated. Its fact recall is not exact source-fragment retrieval, full historical archive traversal, lateral reconstruction or budgeted task-context construction.
+- **Markdown projection and lineage sidecar:** these are usable fixtures for observer/conformance experiments, not an implementation that can dynamically resolve, traverse or assemble context. The sidecar's locator/digest metadata should not be mistaken for retrieval capability.
+
+These candidates occupy different operational boundaries. Combining their descriptions into one notional pipeline would overstate what is executable and conceal the absence of an integrated operational path.
+
+### Candidate topology exposed by this pass
+
+The only executable path presently evidenced in this repository is source-specific acquisition/validation, exact source-member access, and derived structural indexing for DeepSeek v3. The subsequent operations in TCR-02, TCR-04 and TCR-05 have no executable candidate here; TCR-03 has structural data but no dedicated traversal operation. Existing documentary candidates suggest possible context and persistence affordances, but no installed provider or matched integration establishes that they can close these gaps.
+
+This is a capability inventory, not a proposed linear pipeline or component decomposition. A future composition may be branching, iterative or distributed. In particular, reconstruction may reveal a need for further retrieval, and retrieved material may revise reconstruction; neither direction is implemented by the adapter.
+
+### Next bounded empirical movement
+
+Do not extend the DeepSeek adapter to absorb these missing responsibilities. It is already complete within its source-specific boundary. The next useful experiment is to choose an independently available operational candidate for one missing task (most usefully TCR-05 context retrieval/construction or TCR-04 lateral discovery), inspect its actual version and callable interface, and exercise it against the existing task fixture while recording parameters, outputs, omissions and provenance. If no candidate is actually available, preserve the gap rather than designing an API to fill it.
+
+TCR-01 can be advanced only by a thin consumer-level exercise that resolves the exact message/fragment inside the member returned by the adapter; this must remain distinct from changing or rerunning the adapter. TCR-03 can similarly be exercised by a consumer traversal over the existing graph maps, with traversal behaviour and provenance recorded separately. TCR-02, TCR-04 and TCR-05 remain unimplemented in the repository. OI-02 still requires another materially distinct source terrain before shared runtime capabilities can be inferred.
