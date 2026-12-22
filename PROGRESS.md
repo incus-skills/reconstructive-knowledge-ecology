@@ -121,3 +121,18 @@ The suite is a specification with manually grounded cases, not an executable har
 - [ ] Run TCR-06 only when two implementations can be tested against the same task fixtures and acceptance oracles.
 
 This is repository/source reconnaissance, not implementation conformance. No adapter code or tests were changed or rerun; no provider was installed; no runtime, universal schema, API or component decomposition was selected.
+
+
+## 2026-12-22 — consumer-level locator and traversal exercise
+
+- [x] Materialize and inspect the exact DeepSeek session JSON source record from Library; verify its recorded source SHA-256.
+- [x] Resolve message 300 fragment 0 through a consumer-side message-ID/fragment-index lookup; retrieve the TOOL_SEARCH payload and independently recompute the expected canonical digest.
+- [x] Exercise ordered direct-child and recursive-descendant traversal over source-native parent links for branch parents 144, 164 and 300 and representative descendants 145, 165, 301 and 483.
+- [x] Record the boundary: the original ZIP and live adapter objects were not available in the active runtime, so this is a source-record consumer exercise, not an adapter integration test.
+- [x] Check for an integrated operational candidate for TCR-04/TCR-05; none was evidenced in the inspected repository, so no interface was invented.
+- [ ] Exercise the consumer against a live adapter `SourceArchive`/`SessionGraph` or bundle when the exact archive/runtime is available.
+- [ ] Identify and inspect an actually available independent operational candidate for lateral discovery or budgeted context construction.
+- [ ] Implement/execute TCR-02, TCR-04 and TCR-05 only when an appropriate operational candidate exists; preserve their distinct responsibilities.
+- [ ] Run TCR-06 only when two implementations can be tested against the same fixtures and acceptance oracles.
+
+The consumer exercise validates source-record locator selection and traversal behaviour, but it does not promote these into adapter methods or claim end-to-end integration. No adapter code or tests were changed or rerun.
