@@ -564,7 +564,7 @@ A test run must identify its task, source/revision, starting seeds, parameter va
 
 **Failure conditions:** Silently dropping contradictory or load-bearing context; treating omission as source absence; reporting sufficiency solely from token/word count or hop count; or losing source locators during compression.
 
-**Manual evidence:** Partial pass. A bounded 474/479–484 selection and its omissions were identified. A controlled budget sweep, reproducibility test and explicit machine-readable omission report have not yet been executed.
+**Manual evidence:** Partial pass. A four-budget, group-atomic context-selection sweep, source/fragment manifest and explicit omission report are now recorded in the TCR-05 exercise. Repository-integrated execution, exact model-token budgeting and independent implementation re-execution remain untested.
 
 ### TCR-06 — Preserve guarantees across configuration and implementation substitution
 
@@ -602,7 +602,7 @@ This separation allows reconstruction to prompt retrieval and retrieval to revis
 | TCR-02 Claim-level evidence assessment | Partial | No source-native result-to-claim attribution; preserve observer assessment |
 | TCR-03 Branch and descendant traversal | Pass for inspected cases | Exercise through a candidate implementation and broader failure cases |
 | TCR-04 Lateral task-context retrieval | Pass for inspected case | Generalise beyond this one lateral relation |
-| TCR-05 Budgeted context and omission disclosure | Partial | Controlled budget sweep, reproducibility and explicit omission report |
+| TCR-05 Budgeted context and omission disclosure | Partial manual pass | Repository-integrated context construction, exact model-token budgeting and independent implementation re-execution |
 | TCR-06 Configuration/substitution conformance | Not yet testable | Requires at least two candidate implementations and matched task runs |
 
 A manual pass means the source case and expected distinction were demonstrated during investigation. It does not mean an implementation or contract has passed conformance.
@@ -720,3 +720,23 @@ No independent operational candidate for lateral task-context discovery or budge
 | TCR-06 | No second implementation | Not testable |
 
 The exercise narrows the gap: message/fragment resolution and source-native traversal are straightforward consumer operations over the preserved record shape. It does not establish that these should become adapter methods, nor does it resolve provenance of consumer operations, task-relative selection, lateral discovery, evidence assessment or omission reporting. Those remain separate capabilities and questions.
+
+
+---
+
+## TCR-05 budgeted context and omission exercise — 2026-12-22
+
+The separate [TCR-05 budgeted context exercise](2026-12-22-tcr-05-budgeted-context-exercise.md) records a controlled point-in-time context reconstruction for the Komodo stack-source decision at message 483, with a cutoff at its response in message 484.
+
+The source revision was reverified (3,045,152 bytes; SHA-256 94b453b2c754c204ad3cb634939dac161d18c3af04451d67af6fe71dff96fc09). A deterministic, group-atomic policy selected the seed, complete 479–482 antecedent chain, bounded earlier source-authority context from 447/474, and 484 search/response evidence. Parent locators and fragment digests remain explicit. Later messages surfaced by search (485–486 and 533–536) were excluded by the point-in-time cutoff, not silently merged into the decision context.
+
+The four declared word budgets produced:
+
+| Budget | Selected words | Sufficiency |
+|---:|---:|---|
+| 100 | 14 | Seed only; insufficient |
+| 1,200 | 1,132 | Seed and antecedent; insufficient for source-of-truth decision |
+| 1,400 | 1,275 | User intent and prior remote-repository context; insufficient to assess response 484 |
+| 2,300 | 2,231 | Sufficient for conversation-level assessment of response 484; not proof of live host/Komodo state |
+
+This is a **partial manual TCR-05 pass**, not implementation conformance. It demonstrates reproducible selection and explicit omissions for this bounded task. It does not establish an integrated context-construction component, exact model-token budgeting, or cross-terrain generality. Search top_k is recorded separately as a retrieval parameter, not misrepresented as a context budget.
