@@ -668,3 +668,55 @@ This is a capability inventory, not a proposed linear pipeline or component deco
 Do not extend the DeepSeek adapter to absorb these missing responsibilities. It is already complete within its source-specific boundary. The next useful experiment is to choose an independently available operational candidate for one missing task (most usefully TCR-05 context retrieval/construction or TCR-04 lateral discovery), inspect its actual version and callable interface, and exercise it against the existing task fixture while recording parameters, outputs, omissions and provenance. If no candidate is actually available, preserve the gap rather than designing an API to fill it.
 
 TCR-01 can be advanced only by a thin consumer-level exercise that resolves the exact message/fragment inside the member returned by the adapter; this must remain distinct from changing or rerunning the adapter. TCR-03 can similarly be exercised by a consumer traversal over the existing graph maps, with traversal behaviour and provenance recorded separately. TCR-02, TCR-04 and TCR-05 remain unimplemented in the repository. OI-02 still requires another materially distinct source terrain before shared runtime capabilities can be inferred.
+
+
+## Consumer-level locator and traversal exercise — 2026-12-22
+
+### Input and execution boundary
+
+A small, independent consumer exercise was run against the Library-materialized DeepSeek session JSON (3,045,152 bytes; SHA-256 `94b453b2c754c204ad3cb634939dac161d18c3af04451d67af6fe71dff96fc09`). The exercise parsed the session's `messages` array, indexed records by message ID, resolved fragment indices within each record, and built an ordered child index from `parent_id`. It did not modify or rerun the adapter.
+
+**Boundary qualification:** the original ZIP archive and an instantiated adapter `SourceArchive`/`SessionGraph` object were not available in the active runtime. Therefore this is a consumer-level exercise over the exact parsed source session record—the record shape retained by the adapter—not an integration run against a live adapter object or a bundle. It demonstrates the consumer logic and source facts, not end-to-end adapter invocation.
+
+### TCR-01 — exact message/fragment resolution
+
+The consumer resolved message 300, fragment 0 and returned the actual `TOOL_SEARCH` payload with keys `type, queries, results, status`. It independently canonicalized the fragment as sorted-key, compact UTF-8 JSON and computed:
+
+`15a391a2bd91d474b466af34c1c7ab7fbe4686974d9083be159416f1e2664ea4`
+
+This matches the expected digest recorded in TCR-01 and the lineage sidecar. It also resolved message 300 fragment 1 as `RESPONSE`, and message 301/0 and 483/0 as `REQUEST`.
+
+**Disposition:** consumer-level pass for exact locator selection and digest agreement against the materialized source record. Source identity and locator can be carried by the consumer. Not an adapter integration pass; not evidence that the adapter itself exposes this locator-resolution operation.
+
+### TCR-03 — ordered branch and descendant traversal
+
+The consumer derived child lists by iterating the source message array and appending each child to its parent's list. Results:
+
+- `children(144) = [145, 149, 151, 153, 155, 157]`
+- `children(164) = [165, 167]`
+- `children(300) = [301, 483]`
+- Descendants of 145: `[146, 147, 148]` (3)
+- Descendants of 165: `[166]` (1)
+- Descendants of 301: 181; initial sequence `302–313`, final sequence `480–482`
+- Descendants of 483: 375; initial sequence `484–495`, final sequence `856–858`
+
+The 301/483 descendant sets remain separately retrievable despite their off-path/active-path distinction. The consumer does not interpret active-path status as authority. The source-native parentage of 483 remains 300; the lateral task relevance of 479–482 is not encoded or inferred by this traversal.
+
+**Disposition:** consumer-level pass for ordered direct-child and recursive-descendant traversal over the source record. This is a caller-side traversal over source-native parent links, not a new adapter operation and not a test of adapter object integration.
+
+### TCR-04/TCR-05 candidate availability check
+
+No independent operational candidate for lateral task-context discovery or budgeted context construction was found integrated in the inspected repository. The available Markdown/lineage artifacts are static experimental inputs; the documentary Obsidian, LLM Wiki and Hermes/Holographic references do not establish an installed callable component in this repository. No candidate was therefore invoked for TCR-04 or TCR-05, and no interface was invented to simulate one.
+
+### Revised disposition
+
+| Test | Evidence added | Status after this exercise |
+|---|---|---|
+| TCR-01 | Exact 300/0 payload resolved; canonical digest matches expected value | Consumer-level source-record pass; adapter integration untested |
+| TCR-02 | None | Partial manual assessment; no claim/evidence assessment component |
+| TCR-03 | Ordered child and recursive descendant traversal over source records | Consumer-level source-record pass; adapter integration untested |
+| TCR-04 | Candidate availability checked; no operational candidate found | Not implemented |
+| TCR-05 | Candidate availability checked; no operational candidate found | Not implemented |
+| TCR-06 | No second implementation | Not testable |
+
+The exercise narrows the gap: message/fragment resolution and source-native traversal are straightforward consumer operations over the preserved record shape. It does not establish that these should become adapter methods, nor does it resolve provenance of consumer operations, task-relative selection, lateral discovery, evidence assessment or omission reporting. Those remain separate capabilities and questions.
