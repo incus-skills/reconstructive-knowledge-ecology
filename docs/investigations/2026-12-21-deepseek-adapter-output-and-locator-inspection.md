@@ -81,8 +81,23 @@ The local draft's branch-300 interpretation is already corrected. Its earlier pr
 
 This validation is artifact-level checking of the projection draft, not a rerun of the adapter test suite and not proof of byte-for-byte regeneration by the adapter.
 
-## Current evidence gap and next bounded action
+## Importer execution and persistence evidence
 
-The repository deliberately does not commit the real ZIP. The current working runtime and Library listing contain the original ZIP and the Docker session JSON, but no existing portable bundle directory or `bundle.json`/`structure.json` files were available for byte-level inspection. Therefore the serializer contract is established from the committed implementation, while the persisted bundle instance itself has not been independently verified in this session.
+The supplied historical reference correctly reports `import_bundle()` as implemented and included in the tested adapter milestone. Inspection of the committed implementation confirms that it creates `source.zip`, `bundle.json` and `structure.json`; stages output beside the destination; verifies the copied source; commits by directory rename; and supports same-source idempotence, no-overwrite conflicts and staging recovery.
 
-Next: locate and inspect the already-created portable bundle read-only. Verify its manifest and structure digests against the files, source archive SHA-256, ordered member inventory, source-message order and graph fields. Do not regenerate, overwrite, mutate or test-import the bundle. Once its actual files are available, bind the projection sidecar to those observed artifact identities. No adapter modification or adapter test rerun is warranted for the locator gap.
+The tests establish that this operation executes. In particular, `RealExportBundleAcceptanceTests.test_real_archive_import_bundle_is_byte_exact_and_reproducible` calls `import_bundle()` twice against the real archive, reads and checks the three output files, and verifies the source digest, 54-member inventory, 51 sessions, 7,714 messages and 412 off-active-path messages. Crucially, the test places its destination inside `tempfile.TemporaryDirectory()`. The directory is removed when the test exits. Thus the reported passing test establishes **successful transient bundle creation and re-import within the test**, not persistence of a retrievable bundle instance.
+
+The Library search performed during this continuation surfaced the Markdown projection and lineage drafts, but no portable bundle files or execution record identifying a retained destination. The user's account search also found sessions mentioning `structure.json` and `bundle.json` without corresponding file references in those sessions or their DOM. These observations do not prove that no bundle was ever created elsewhere; they do mean that no persisted instance is currently evidenced by the inspected repository, test, Library or session-reference evidence.
+
+The evidential states are therefore:
+
+| State | Finding |
+|---|---|
+| Designed output | Established by the importer contract |
+| Implemented operation | Established by committed `import_bundle()` |
+| Executed operation | Established for the real archive by the acceptance test; output is temporary |
+| Persisted/retrievable instance | Not evidenced |
+
+## Next bounded action
+
+Do not search indefinitely for an assumed existing bundle and do not rerun the importer to manufacture historical evidence. Proceed with the projection contract using the hash-verified original archive, the inspected adapter implementation and the already validated source-relative locators. Treat `source.zip`/`bundle.json`/`structure.json` as the adapter's portable-ingestion contract, not as an observed persisted artifact instance. If a retained bundle is later located, its actual bytes can be verified as an additional evidence item. No adapter modification or adapter test rerun is warranted.
