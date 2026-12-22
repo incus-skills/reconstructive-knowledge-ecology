@@ -4,6 +4,7 @@ Continuation records preserve the current observer position, the evidence traver
 
 ## Latest continuation
 
+- [2026-12-22 — Operational affordances, substitutable contracts and pipeline trajectory](2026-12-22-operational-affordance-pipeline-and-contracts.md)
 - [2026-12-21 — DeepSeek import scope correction and projection resumption](2026-12-21-deepseek-import-scope-correction-and-projection-resumption.md)
 - [2026-12-21 — Comparative capability matrix and reconstruction lineage](2026-12-21-comparative-capability-matrix-and-reconstruction-lineage.md)
 - [2026-12-21 — Source terrains, reconstruction methods and intermediary architecture](2026-12-21-source-terrains-reconstruction-and-intermediary-architecture.md)
