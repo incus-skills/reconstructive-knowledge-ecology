@@ -64,6 +64,32 @@ A source may have multiple independently addressable reconstructions. A reconstr
 - **OI-03 retrieval/context construction and OI-04 candidate integration:** remain substantive architecture investigations. They should inform the contract investigation rather than be treated as disconnected backlog items.
 - **DSH-free runtime:** remains a later OE₁ orchestration question. Its boundary must be derived from recurring operational capabilities and counterexamples, not assumed in advance.
 
+## Perturbation refinement — substrate, topology and contract affordances
+
+The subsequent discussion reinforces the architectural position above; it does not replace the experimental trajectory or establish a new fixed architecture.
+
+### Substrate is an operational ecology, not a representation
+
+The substrate of interest is the operational capability arising from cooperating component affordances and their interfaces. A graph/node structure is one possible representation, not the underlying architecture. Markdown, Obsidian, LLM Wiki, databases and other targets are likewise possible representations or implementations; none is selected as canonical. The design objective is to discover components and parameterized contracts that can produce, maintain and support alternative substrates.
+
+### Topology is not assumed to be a single graph
+
+The accumulated OE₂ may have multiple representations and plural, independently addressable reconstructions. Its structural relationships must support recovery of sufficient RSR to reconstruct observer position and cognitive trajectory. New material can alter how existing material is understood; it is not merely appended as another node. Any graph vocabulary used in a specimen is a representational aid, not an ontological commitment.
+
+### Retrieval is an entry point; reconstructability is the capability
+
+Search/retrieval supplies one or more starting points. From them, a component or cooperating set of components must afford task-relative recovery of context through backward, forward and lateral relationships, within a bounded context budget. The budget constrains the constructed context, not the accumulated ecology. Acceptance must ask whether relevant provenance, alternatives, uncertainty, observer position and trajectory can be reconstructed—not merely whether an item can be found or exported.
+
+### Contracts specify operational affordances
+
+Data interchange alone does not establish compatibility or substitutability. Contracts must state what operations are available and what another component may rely on: structural capabilities; navigation/traversal and context construction; preservation of source, reconstruction and observer-position lineage; uncertainty and incomplete/competing interpretations; candidate assessment and integration; parameters, invariants, guarantees, limitations and declared losses. Configuration changes behaviour within a contract; substitution changes implementation while retaining it; extension or contract revision is required for a capability the contract cannot express. Parameters must not disguise incompatibility.
+
+### Candidate additions are topology assessments
+
+A new source or observation must be assessed against the existing topology for correspondence, novelty, independent convergence, contradiction, divergence, structural contribution and reconstructive value. Possible dispositions include whole or partial contribution-level integration, provisional retention, or withholding integration. Source identity and provenance remain addressable in every case. The existing topology is an evaluative reference, not an unquestionable authority.
+
+These refinements strengthen the acceptance criteria for the ongoing Docker Meta-stack experiment. They do not make DeepSeek or Markdown architectural objectives, and they do not require a linear pipeline. Component boundaries remain hypotheses to be tested through concrete operational tasks and counterexamples.
+
 ## Immediate continuation
 
 Resume from the existing Docker Meta-stack projection specimen and its lineage/disclosure material as an experimental perturbation. Do not restart repository archaeology, adapter inspection, bundle discovery or architecture exposition.
