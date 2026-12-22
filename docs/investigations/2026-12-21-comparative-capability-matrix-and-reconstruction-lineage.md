@@ -115,3 +115,18 @@ A bounded argument/evidence path is now identifiable: competing hypotheses in th
 This is a **partial terrain-identification and structural-inspection pass**, not yet a completed claim/evidence reconstruction. The PDF was not locally downloaded or hashed; the extracted visual descriptions are derived reading aids, not original panel images. Exact PDF page-region locators, figure pixels, underlying Figshare data and supporting-information files remain uninspected. See [the OI-02 first-inspection trace](../continuation/2026-12-22-oi-02-scientific-paper-terrain-first-inspection.md).
 
 The paper strengthens the case for testing task-level cross-terrain affordances—source identity/revision, source-relative location, evidence-object relations, method/qualification lineage and observer interpretation—without equating PDF hierarchy with message ancestry or presuming a common graph/schema.
+
+
+## 8. OI-02 paper claim/evidence trace — 2026-12-22
+
+The PLOS Biology specimen now has a bounded claim/evidence reconstruction, rather than only a structural inspection. The central abstract-decision claim is traced across Introduction hypotheses; task timing and inverted response-rule design; single-unit PEV and population decoding (Figs 2–5); PCA number/decision subspaces (Fig 6); sequence-versus-decision and leave-one-numerosity-out tests (Fig 7); Methods and Discussion qualifications.
+
+This exercise exposes several terrain-specific requirements:
+
+- A claim can depend on non-contiguous and non-hierarchical evidence objects: task schematic, result paragraph, figure panel, methods procedure, statistical test and interpretive qualification.
+- Evidence provenance must include analysis population construction. Here, the 537- and 368-neuron populations are pseudo-populations assembled from recordings across separate sessions, not simultaneously recorded populations.
+- A "held-out" test needs its withheld domain stated. Here, each of three numerosities (1, 3, 9) is withheld in turn; this is not evidence for unrestricted generalisation to arbitrary numbers.
+- A dimensionality claim needs its construction stated. Here, the reported three-PC analysis uses condition-mean vectors and accounts for an average 65% of variance in those means; the authors did not test a stable subspace.
+- Author-authored cross-references, methods dependencies and observer-inferred claim-support links must remain distinct.
+
+The PDF text, captions and extracted visual descriptions were available; original high-resolution panels, Figshare files and a local byte-identified PDF were not acquired. This is a bounded first reconstruction, not raw-data reanalysis, replication or full cross-terrain conformance. Full trace: [OI-02 scientific-paper terrain first inspection](../continuation/2026-12-22-oi-02-scientific-paper-terrain-first-inspection.md#9-central-abstract-decision-claim-claimevidence-trace-2026-12-22).
