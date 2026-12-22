@@ -769,3 +769,12 @@ The bounded Library check recorded above found no scientific paper. A subsequent
 This is not a contradiction of the earlier Library result: the specimen was not present in the bounded Library search and was instead identified through publisher-hosted public access. The PDF was inspected through the document-reading path but not downloaded into the working container; no byte hash, original panel image inspection or PDF object inventory is claimed.
 
 The next task is one bounded claim/evidence reconstruction across the Introduction, task design, Results/figures, Methods and Discussion, keeping author-authored, mechanically cross-referenced and observer-inferred relations distinct. See [OI-02 scientific-paper terrain: first structural inspection](2026-12-22-oi-02-scientific-paper-terrain-first-inspection.md) and the updated [comparative capability matrix](../investigations/2026-12-21-comparative-capability-matrix-and-reconstruction-lineage.md).
+
+
+---
+
+## OI-02 claim/evidence reconstruction update — 2026-12-22
+
+A bounded claim/evidence trace for the PLOS Biology scientific-paper specimen is now recorded. It links the central abstract-decision claim to competing hypotheses, the sequential task and inverted response cue, single-unit and population results, Figs 1–7, PCA and decoding methods, and Discussion qualifications. It explicitly distinguishes the 537/368-neuron pseudo-populations from simultaneous recordings; limits the leave-one-numerosity-out result to the tested 1/3/9 values; and preserves the authors' statement that stable subspace existence was not investigated.
+
+This exposes a concrete cross-terrain affordance: claim assessment requires cross-modal and cross-section evidence navigation with relation origin and methodological constraints retained. It does not establish a universal graph/schema. The publisher PDF text/captions were inspected, but original panels, Figshare data and a local hashed PDF were not acquired. The claim trace is a bounded reconstruction, not raw-data reanalysis or independent replication. See [the detailed claim/evidence trace](2026-12-22-oi-02-scientific-paper-terrain-first-inspection.md#9-central-abstract-decision-claim-claimevidence-trace-2026-12-22).
