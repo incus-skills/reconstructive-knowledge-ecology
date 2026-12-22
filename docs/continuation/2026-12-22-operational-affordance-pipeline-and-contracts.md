@@ -745,3 +745,16 @@ This is a **partial manual TCR-05 pass**, not implementation conformance. It dem
 ### Deterministic repeat check
 
 The consumer-side selection procedure was run twice against the same pinned source bytes and parameters. Both runs produced identical context and selection-manifest hashes at all four budgets. The hashes and their limitation are recorded in the [TCR-05 exercise](2026-12-22-tcr-05-budgeted-context-exercise.md#deterministic-repeat-check--2026-12-22). This establishes repeatability of this one procedure, not independent implementation conformance or semantic validity of the policy across tasks.
+
+
+## OI-02 source-terrain availability check — 2026-12-22
+
+A bounded Library metadata/search check was made for a materially distinct source terrain after the TCR-05 exercise:
+
+- No PDF files were returned by a recursive Library listing filtered to PDF.
+- No DOC, DOCX, HTML or EPUB files were returned by the corresponding recursive listing.
+- Semantic search surfaced another JSON conversation file, f418cbee-af38-4a2a-997c-bbe7f81cd97d.json (1,103,449 bytes), titled “Directed Theory of Mind Concept Refinement”, with 200 messages. Its visible record has the same DeepSeek-style session envelope and message/parent_id/fragments structure as the Docker Meta-stack specimen.
+
+The second JSON is another conversation instance, not evidence of a structurally distinct source format. It is therefore not admitted as the OI-02 cross-terrain specimen. The search also did not establish an actual ChatGPT export or scientific paper in the currently searchable Library material.
+
+**Disposition:** no suitable second terrain was available in this bounded check. OI-02 remains open; do not relabel a second specimen in the same source format as cross-terrain evidence. A future actual paper or materially different provider/source export is still required.
