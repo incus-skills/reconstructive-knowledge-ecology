@@ -1,5 +1,7 @@
 # Continuation — operational affordances, substitutable contracts and pipeline trajectory
 
+> **Continuation priority superseded (2026-12-23):** This record remains valid as evidence from the operational-affordance experiment, but its former framing of the immediate project objective and next session is no longer governing. The primary objective is the DeepSeek v3 Docker Meta-stack specimen end-to-end. Use [the 2026-12-23 DeepSeek end-to-end objective and continuation correction](2026-12-23-deepseek-end-to-end-objective-and-continuation-correction.md) for current orientation and next action. Do not resume this record's historical handoff as the project goal.
+
 ## Observer position
 
 The current objective is to discover and implement a pipeline of independently substitutable components that can produce and maintain alternative informational substrates while preserving the ability to trace, validate, reconstruct and continue inquiry.
