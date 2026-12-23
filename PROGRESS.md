@@ -204,3 +204,16 @@ See [OI-02 scientific-paper terrain first inspection](docs/continuation/2026-12-
 - [ ] Conduct an independent second-observer reconstruction against the same source revision and acceptance questions.
 
 See [OI-02 scientific-paper terrain first inspection, sections 9–10](docs/continuation/2026-12-22-oi-02-scientific-paper-terrain-first-inspection.md). This is a source-grounded claim/evidence reconstruction from publisher PDF text, captions and extracted figure descriptions, not raw-data reanalysis or full independent figure inspection.
+
+## 2026-12-23 — Primary objective and continuation hierarchy correction
+
+- [x] Reassert the DeepSeek v3 Docker Meta-stack export as the primary end-to-end specimen and acceptance terrain.
+- [x] Distinguish the primary objective from supporting terrain/method investigations: flattened conversational transcripts (Session Thread Mining), flattened non-transcript documents (Cross-Terrain Structural Chunking), and structurally explicit conversation exports (approach remains to be investigated).
+- [x] Preserve the three-level distinction between source-native textual structure, observer-reconstructed cognitive structure and inferred cognitive trajectory.
+- [x] Record that the scientific-paper terrain is a comparative method experiment, not a replacement project objective; supporting work must state how it advances or challenges the DeepSeek end-to-end objective.
+- [x] Establish continuation ingress requirements so clean sessions restore the primary objective before resuming local work.
+- [ ] Resume the DeepSeek specimen at the next uncompleted end-to-end acceptance gap; do not default to more repository archaeology or another terrain survey.
+- [ ] Build an evidence-linked end-to-end status map showing which capabilities are demonstrated, partially demonstrated, absent or unresolved for the DeepSeek specimen.
+- [ ] Determine the next concrete operation from that map and execute it against the existing specimen without reopening completed adapter work absent a specific gap.
+
+See [2026-12-23 DeepSeek end-to-end objective and continuation correction](docs/continuation/2026-12-23-deepseek-end-to-end-objective-and-continuation-correction.md). This correction changes investigation priority and continuation discipline; it does not claim the end-to-end objective is complete or select a linear pipeline/schema.
