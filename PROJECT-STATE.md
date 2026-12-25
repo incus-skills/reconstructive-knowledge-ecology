@@ -22,12 +22,22 @@ Investigate and develop a design ecology whose component affordances, interfaces
 The project distinguishes textual structure from cognitive structure.
 
 - **RAG provides textual structure:** it organises, indexes, retrieves, ranks and synthesises textual evidence.
-- **A/B is the source transcript:** A is the question and B is the answer in each turn of a flattened, turn-by-turn transcript.
-- **C is an independent agent session:** it ingests the A/B transcript in chunked form from a distinct observer position. Through its own successive responses, C builds a new cognitive structure and establishes an inferred cognitive trajectory.
+- **A/B is a flattened representation:** A is the question and B is the answer in each turn. It applies directly to Perplexity AI chat exports as currently understood, but must not be assumed to describe every provider's native export.
+- **C is an independent agent session:** it ingests source material in chunked form through a source-appropriate process, from a distinct observer position. Through its own successive responses, C builds a new cognitive structure and establishes an inferred cognitive trajectory.
 
-The goal is a cognitive structure that produces an inferable continuing cognitive trajectory. C's reconstruction is an inference from its observer position, not an unmediated record of the original participants' internal cognitive states. Preserve the A/B source, chunk lineage, C session and evolving C responses as distinct but related records.
+The goal is a cognitive structure that produces an inferable continuing cognitive trajectory. C's reconstruction is an inference from its observer position, not an unmediated record of the original participants' internal cognitive states.
 
-RAG and C's cognitive reconstruction are complementary. RAG makes textual evidence discoverable; C builds an inferential structure that makes relationships and trajectory available for continued inference. Retrieved associations are not automatically established cognitive relationships, and C's interpretations must remain distinguishable from source evidence. See docs/architecture/textual-and-cognitive-structure.md.
+## Source export and chunking status
+
+No general chunking/reconstruction approach has yet been selected for semi-structured ChatGPT and DeepSeek session exports.
+
+- Perplexity: the A/B flattened question/answer representation applies directly to the reviewed export form, subject to preservation and validation of source provenance.
+- ChatGPT: the native export is not a flat A/B transcript. Its semi-structured mapping and branching data require source-specific processing investigation. The recent branching perturbation identifies repeated content at both turn and shared-branch-prefix levels, including branches-of-branches, as a deduplication concern.
+- DeepSeek: source structure and appropriate reconstruction/chunking remain to be investigated.
+
+Do not conflate the ChatGPT export-processing perturbation with a decision to redefine A/B or adopt a universal DAG representation. Parent/current-node reconstruction, cross-session identity matching and graph-based deduplication are candidate techniques to test against actual fixtures, not settled architecture. Preserve provider-native source records and provenance.
+
+See docs/architecture/textual-and-cognitive-structure.md.
 
 ## Candidates and reference approaches
 
