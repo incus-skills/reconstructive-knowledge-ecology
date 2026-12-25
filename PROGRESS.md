@@ -9,9 +9,14 @@
 - [x] Submodule admission deferred pending evidence.
 - [x] Perplexity history-export approach added to the source-ingestion reference register and reviewed from its README and architecture documentation.
 - [x] Project-level distinction recorded between RAG textual structure and cognitive-structure reconstruction.
-- [x] A/B/C roles clarified: A = question, B = answer in each turn of the flattened source transcript; C = independent agent session ingesting transcript chunks from a distinct observer position.
+- [x] A/B/C roles clarified: A = question, B = answer in a flattened representation where supported; C = independent agent session ingesting source material from a distinct observer position.
 - [x] Goal recorded: C's successive responses build a new cognitive structure and establish an inferred cognitive trajectory that makes continued inference possible.
-- [ ] Specify and test transcript chunking, lineage and continuity across C-agent ingestion.
+- [x] Source-specific status distinguished: Perplexity supports the A/B flattened representation; ChatGPT and DeepSeek semi-structured export reconstruction/chunking remain open.
+- [x] ChatGPT branching perturbation recorded as an export-processing deduplication concern at both turn and repeated shared-branch-prefix levels, including nested branches.
+- [ ] Compare ChatGPT and DeepSeek native export structures using actual fixtures; determine appropriate reconstruction and chunking strategies.
+- [ ] Test ChatGPT turn-level and cross-branch shared-prefix deduplication without conflating identical content with identical message identity.
+- [ ] Determine whether and where a flattened A/B representation is useful for semi-structured providers.
+- [ ] Specify and test chunking, lineage and continuity across C-agent ingestion.
 - [ ] Investigate how RAG retrieval interacts with, supports and is constrained by C's reconstructed cognitive structure.
 - [ ] Develop position-specific ingress surfaces from actual investigative needs.
 - [ ] Compare source-ingestion approaches, including DeepSeek, ChatGPT and Perplexity session exports.
@@ -22,6 +27,6 @@
 
 ## Current stopping point
 
-The A/B/C distinction has been clarified: A/B denotes question/answer turns in the flattened source transcript; C is a separate agent session that ingests chunked transcript material from a distinct observer position and builds a new cognitive structure through its own responses. This is a working conceptual model, not a validated implementation contract.
+The A/B/C conceptual model remains intact, but the source-to-A/B transformation is provider-dependent. Perplexity's reviewed export supports the flattened A/B representation directly. ChatGPT's semi-structured export requires investigation of parsing, branch-aware repeated-content deduplication and materialisation. DeepSeek's export structure and appropriate processing remain undetermined. No general chunking/reconstruction strategy for semi-structured chat exports has been selected.
 
-Next: investigate how chunk boundaries, source-turn lineage, ingestion order and C-session continuity affect the inferred cognitive trajectory. Keep C's inferences distinct from A/B source evidence and use RAG as a complementary textual retrieval structure.
+Next: inspect representative native export fixtures from ChatGPT and DeepSeek, record their structural affordances and losses, and compare candidate transformations before choosing a chunking approach. Treat the ChatGPT branching observation as a perturbation to test, not as an adopted graph architecture.
